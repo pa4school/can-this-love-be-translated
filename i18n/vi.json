@@ -141,7 +141,7 @@
     "scenes": "Cảnh phim",
     "episodes": "Các tập",
     "stills": "Ảnh trích xuất",
-    "foundation": ""
+    "foundation": "Hồ sơ nền"
   },
   "notes": {
     "intro": "Ghi chú làm việc, xếp theo thứ tự ghi chép. Giữ câu chữ sát với ghi chú gốc.",
@@ -227,11 +227,11 @@
     "coverage": "Độ phủ dữ liệu",
     "scenesCount": "Cảnh phim",
     "stillsCount": "Ảnh trích xuất",
-    "foundationDetail": "",
-    "featuredStills": "",
-    "allStills": "",
-    "noSceneStill": "",
-    "formatNote": ""
+    "foundationDetail": "Chi tiết hồ sơ nền",
+    "featuredStills": "Ảnh tiêu biểu",
+    "allStills": "Tất cả ảnh tĩnh",
+    "noSceneStill": "Không có liên kết cảnh: mốc thời gian và chú thích lấy từ tên tệp",
+    "formatNote": "Định dạng tệp"
   },
   "places": {
     "title": "Địa điểm và Bản đồ",
@@ -500,12 +500,12 @@
       },
       {
         "id": "f-enoshima",
-        "name": "",
-        "region": "",
+        "name": "Enoshima: Cảng Katase và bờ biển quanh đảo",
+        "region": "Fujisawa, Kanagawa, Nhật Bản",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Cụm cảnh gặp gỡ đầu tiên của hai nhân vật chính diễn ra quanh Enoshima; tại Cảng Katase, Mu-hee đăng ảnh của Ho-jin lên Instagram với ngọn hải đăng trắng phía sau. Quá trình quay có sự phối hợp của Enoden, Sở Cứu hỏa Thành phố Fujisawa và Ủy ban Điện ảnh Shonan Fujisawa. Nguồn: JoongAng Ilbo, 2026-02-20.",
         "episodes": [
           1
         ],
@@ -522,12 +522,12 @@
       },
       {
         "id": "f-kamakura",
-        "name": "",
-        "region": "",
+        "name": "Kamakura: Đền Goryo và đường ngang tàu Enoden Gokurakuji",
+        "region": "Kamakura, Kanagawa, Nhật Bản",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Tuyến đường sắt Enoden, đoạn giao cắt nhỏ và khu vực Đền Goryo / Gokurakuji gắn với các nhịp đi bộ trong ngày ở Nhật Bản. Nguồn: JoongAng Ilbo, 2026-02-20.",
         "episodes": [
           1
         ],
@@ -544,12 +544,12 @@
       },
       {
         "id": "f-tokyo-opera-city-galleria",
-        "name": "",
-        "region": "",
+        "name": "Tokyo Opera City / Galleria",
+        "region": "Tokyo, Nhật Bản",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Khán phòng nơi Ho-jin làm phiên dịch viên trực tiếp cho nữ tiểu thuyết gia Hàn Quốc, xác lập công việc thường ngày của anh chỉ trong một khung hình. Được ghi tên trong danh mục địa điểm Nhật Bản ở phần credit Tập 1 (đã kiểm chứng theo luồng). Nguồn: Credit phim (Tập 1), qua bài viết địa điểm của JoongAng Ilbo, 2026-02-20.",
         "episodes": [
           1
         ],
@@ -566,12 +566,12 @@
       },
       {
         "id": "f-civita-di-bagnoregio",
-        "name": "",
-        "region": "",
+        "name": "Civita di Bagnoregio",
+        "region": "Bagnoregio, Lazio, Ý",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Một nửa của bối cảnh lâu đài ghép trong Tập 1 (cắt chéo với pháo đài Montalcino): cây cầu, thị trấn trên đỉnh đồi và tường thành nơi đoàn phim của Mu-hee quay. Nguồn: JoongAng Ilbo, 2026-02-20.",
         "episodes": [
           1
         ],
@@ -588,12 +588,12 @@
       },
       {
         "id": "f-montalcino-fortress-fortezza-di-montalcino",
-        "name": "",
-        "region": "",
+        "name": "Pháo đài Montalcino (Fortezza di Montalcino)",
+        "region": "Montalcino, Siena, Ý",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Pháo đài thế kỷ 14 được cắt ghép chéo với Civita di Bagnoregio thành một bối cảnh lâu đài hư cấu duy nhất của loạt phim; tổ quay Tuscany đã ghi hình tại Siena, Montalcino và Florence trong một tuần vào tháng 11–12/2024. Nguồn: Toscana Film Commission, 2025-12-11.",
         "episodes": [
           1
         ],
@@ -610,12 +610,12 @@
       },
       {
         "id": "f-siena-and-florence-tuscany-unit",
-        "name": "",
-        "region": "",
+        "name": "Siena và Florence (tổ quay Tuscany)",
+        "region": "Siena / Florence, Tuscany, Ý",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Các địa điểm của tổ quay Tuscany được nêu tên cùng Montalcino; chưa tách cảnh cụ thể ở cấp nguồn chính thống. [Status: unverified in the dossier.] Nguồn: Toscana Film Commission, 2025-12-11.",
         "episodes": [],
         "scene_ids": [],
         "coordinates": null,
@@ -630,12 +630,12 @@
       },
       {
         "id": "f-lougheed-house",
-        "name": "",
-        "region": "",
+        "name": "Lougheed House",
+        "region": "Calgary, Alberta, Canada",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Dinh thự đá sa thạch năm 1891 nơi Mu-hee, Ho-jin và ê-kíp truyền hình lưu lại khi vừa đến Canada. Nguồn: Travel Alberta (cẩm nang địa điểm quay chính thức), 2026-01-30.",
         "episodes": [],
         "scene_ids": [],
         "coordinates": null,
@@ -650,12 +650,12 @@
       },
       {
         "id": "f-heritage-park-historical-village",
-        "name": "",
-        "region": "",
+        "name": "Làng Lịch sử Heritage Park",
+        "region": "Calgary, Alberta, Canada",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Nơi Mu-hee và Hiro \"chính thức\" gặp nhau trong chương trình hẹn hò, gắn với nhịp cảnh bóng bay. Nguồn: Travel Alberta (cẩm nang địa điểm quay chính thức), 2026-01-30.",
         "episodes": [],
         "scene_ids": [],
         "coordinates": null,
@@ -670,12 +670,12 @@
       },
       {
         "id": "f-rotary-park-mt-pleasant-viewpoint-crescent-heights",
-        "name": "",
-        "region": "",
+        "name": "Công viên Rotary / Điểm ngắm cảnh Mt. Pleasant, Crescent Heights",
+        "region": "Calgary, Alberta, Canada",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Điểm trò chuyện của Ho-jin và Mu-hee nhìn xuống toàn thành phố. Nguồn: Travel Alberta (cẩm nang địa điểm quay chính thức), 2026-01-30.",
         "episodes": [],
         "scene_ids": [],
         "coordinates": null,
@@ -690,12 +690,12 @@
       },
       {
         "id": "f-quarry-lake-canmore",
-        "name": "",
-        "region": "",
+        "name": "Hồ Quarry, Canmore",
+        "region": "Canmore, Alberta, Canada",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Cảnh nụ hôn đầu tiên của hai nhân vật chính được quay tại Hồ Quarry. Nguồn: JoongAng Ilbo, 2026-02-20.",
         "episodes": [],
         "scene_ids": [],
         "coordinates": null,
@@ -710,12 +710,12 @@
       },
       {
         "id": "f-banff",
-        "name": "",
-        "region": "",
+        "name": "Banff: Vườn Cascade of Time và cầu đi bộ",
+        "region": "Banff, Alberta, Canada",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Các điểm quay của tổ Banff trong đợt ghi hình tại Alberta. Nguồn: Cochrane Eagle, 2024-10-09.",
         "episodes": [],
         "scene_ids": [],
         "coordinates": null,
@@ -730,12 +730,12 @@
       },
       {
         "id": "f-horseshoe-canyon-drumheller-badlands",
-        "name": "",
-        "region": "",
+        "name": "Hẻm núi Horseshoe (vùng đất xấu Drumheller)",
+        "region": "Drumheller, Alberta, Canada",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Dùng để quay các cảnh chương trình hẹn hò ở vùng đất xấu. Nguồn: Korea Times, 2026-01-30.",
         "episodes": [],
         "scene_ids": [],
         "coordinates": null,
@@ -750,12 +750,12 @@
       },
       {
         "id": "f-upper-kananaskis-lake",
-        "name": "",
-        "region": "",
+        "name": "Hồ Upper Kananaskis: cảnh cực quang (ứng viên A)",
+        "region": "Kananaskis, Alberta, Canada",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Được JoongAng Ilbo và Calgary Herald xác định là bối cảnh quay cảnh cực quang; Go Youn-jung kể đoàn phim đã thấy cực quang thật vào đêm quay tại Kananaskis. MÂU THUẪN với thông tin Hồ Louise của Korea Times, ghi nhận là chưa ngã ngũ. [Status: unverified in the dossier.] [Aurora location conflict — recorded unresolved.] Nguồn: JoongAng Ilbo, 2026-02-20.",
         "episodes": [],
         "scene_ids": [],
         "coordinates": null,
@@ -770,12 +770,12 @@
       },
       {
         "id": "f-lake-louise",
-        "name": "",
-        "region": "",
+        "name": "Hồ Louise: cảnh cực quang (ứng viên B)",
+        "region": "Vườn Quốc gia Banff, Alberta, Canada",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Được danh sách địa điểm của Korea Times nêu là nơi quay cảnh cực quang và cũng nhắc lại chuyện thấy cực quang thật. MÂU THUẪN với JoongAng Ilbo / Calgary Herald (Hồ Upper Kananaskis), ghi nhận là chưa ngã ngũ. [Status: unverified in the dossier.] [Aurora location conflict — recorded unresolved.] Nguồn: Korea Times, 2026-01-30.",
         "episodes": [],
         "scene_ids": [],
         "coordinates": null,
@@ -790,12 +790,12 @@
       },
       {
         "id": "f-lotte-world-aquarium",
-        "name": "",
-        "region": "",
+        "name": "Thủy cung Lotte World",
+        "region": "Seoul, Hàn Quốc",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Cảnh thủy cung ở tập cuối: Ho-jin nhắm mắt nói trước bể cá lớn trong khi Mu-hee lắng nghe, quay lưng về phía máy quay. Nguồn: Credit cuối Tập 12 (danh sách địa điểm), đã kiểm chứng theo luồng 2026-11-30.",
         "episodes": [
           12
         ],
@@ -812,12 +812,12 @@
       },
       {
         "id": "f-88-grilled-fish-88",
-        "name": "",
-        "region": "",
+        "name": "Nhà hàng cá nướng 88 (88생선구이)",
+        "region": "Sokcho (theo phần cảm ơn hợp tác du lịch TP Sokcho ở credit; tên thị trấn không nêu trên màn hình), Hàn Quốc",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Quán cá nướng nơi Mu-hee ăn cùng bạn bè ở tập cuối, bàn ăn trong chuyến đi biển. Tập phim không nêu tên thị trấn trên màn hình; credit cảm ơn cơ quan du lịch TP Sokcho. Nguồn: Credit cuối Tập 12 (danh sách địa điểm), đã kiểm chứng theo luồng 2026-11-30.",
         "episodes": [
           12
         ],
@@ -834,12 +834,12 @@
       },
       {
         "id": "f-aloha-boxing-gym",
-        "name": "",
-        "region": "",
+        "name": "Phòng tập Boxing Aloha",
+        "region": "Seoul (chưa xác minh), Hàn Quốc",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Bối cảnh khép lại tuyến của Hiro: anh tập luyện tại đây trong tập cuối và nhận tin Mu-hee tỉnh lại qua điện thoại. Nguồn: Credit cuối Tập 12 (danh sách địa điểm), đã kiểm chứng theo luồng 2026-11-30.",
         "episodes": [
           12
         ],
@@ -856,12 +856,12 @@
       },
       {
         "id": "f-the-dark-sky-observatory-finale",
-        "name": "",
-        "region": "",
+        "name": "Đài quan sát bầu trời đêm (tập cuối)",
+        "region": "Hàn Quốc (không nêu tên điểm trên màn hình; credit cảm ơn nhiều địa điểm tại Hàn Quốc), Hàn Quốc",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "",
+        "description": "Bối cảnh cuối cùng của loạt phim: đài quan sát bầu trời tối nơi hai nhân vật chính ngồi trên băng ghế dưới mái vòm ở cú máy tự sự cuối cùng, bên dưới Dải Ngân Hà. Địa điểm không được nêu tên trên màn hình và không gán đoán ứng viên nào. Nguồn: Credit cuối Tập 12 (danh sách địa điểm), đã kiểm chứng theo luồng 2026-11-30.",
         "episodes": [
           12
         ],
@@ -4608,8 +4608,8 @@
   },
   "stills": {
     "title": "Ảnh trích xuất thật",
-    "intro": "",
-    "source_note": "",
+    "intro": "Đủ 158 ảnh trích xuất thật từ ghi chú (kèm bảng tổng hợp khung hình toàn loạt phim), tải từ kho lưu trữ qua GitHub API. 24 ảnh tiêu biểu (2 ảnh mỗi tập) là bộ tuyển chọn; mọi ảnh đều duyệt được theo tập và liên kết tới cảnh phim tương ứng nếu có. 24 ảnh không có liên kết JSON cảnh phim sẽ lấy mốc thời gian và chú thích từ tên tệp.",
+    "source_note": "Nguồn: phuanh004/film-craft-lab, camera-movement/notes/can-this-love-be-translated/stills/. Lưu ý: 27 trong số 158 ảnh là PNG thật; 131 ảnh còn lại là dữ liệu JPEG mang đuôi .png trong kho (đã kiểm tra bằng magic bytes) và được giữ nguyên tên tệp gốc, không mã hóa lại.",
     "items": [
       {
         "file": "ep01-0110-civita-bridge.png",
@@ -4625,7 +4625,7 @@
         "episode": 1,
         "scene_id": null,
         "timestamp_start": "0:02:32",
-        "beat": "",
+        "beat": "Xe điều khiển",
         "format": "png",
         "local_path": "assets/real-stills/ep01-0232-control-truck.png",
         "beat_source": "filename"
@@ -4635,7 +4635,7 @@
         "episode": 1,
         "scene_id": "ctlt-ep01-0826-tokyo-card-cut",
         "timestamp_start": "0:08:26",
-        "beat": "",
+        "beat": "Đoạn hồi tưởng có được tấm bưu thiếp mà Ý chưa từng nhận.",
         "format": "png",
         "local_path": "assets/real-stills/ep01-0826-japan-card.png"
       },
@@ -4644,7 +4644,7 @@
         "episode": 1,
         "scene_id": "ctlt-ep01-1650-counter-twoshot-locked",
         "timestamp_start": "0:16:50",
-        "beat": "",
+        "beat": "Cuộc gặp đầu tiên được ghi hình như một buổi phỏng vấn trên máy quay cố định.",
         "format": "png",
         "local_path": "assets/real-stills/ep01-1834-first-twoshot.png"
       },
@@ -4653,7 +4653,7 @@
         "episode": 1,
         "scene_id": "ctlt-ep01-2717-threeway-between",
         "timestamp_start": "0:27:17",
-        "beat": "",
+        "beat": "Trạng thái ở giữa được dựng thành bố cục khung hình.",
         "format": "png",
         "local_path": "assets/real-stills/ep01-2715-threeway.png"
       },
@@ -4662,7 +4662,7 @@
         "episode": 1,
         "scene_id": "ctlt-ep01-3145-embrace-shielding",
         "timestamp_start": "0:31:45",
-        "beat": "",
+        "beat": "Cái chạm đầu tiên là một lá chắn, quay bằng các khung hình khóa tĩnh.",
         "format": "png",
         "local_path": "assets/real-stills/ep01-3128-embrace.png"
       },
@@ -4671,7 +4671,7 @@
         "episode": 1,
         "scene_id": "ctlt-ep01-4215-bench-wide-brief",
         "timestamp_start": "0:42:15",
-        "beat": "",
+        "beat": "Tấm bưu thiếp chỉ được liếc qua chứ không giữ lại.",
         "format": "png",
         "local_path": "assets/real-stills/ep01-4213-bench-fuji.png"
       },
@@ -4680,7 +4680,7 @@
         "episode": 1,
         "scene_id": null,
         "timestamp_start": "0:52:34",
-        "beat": "",
+        "beat": "Dây cáp",
         "format": "png",
         "local_path": "assets/real-stills/ep01-5234-wire.png",
         "beat_source": "filename"
@@ -4699,7 +4699,7 @@
         "episode": 1,
         "scene_id": "ctlt-ep01-5648-red-glass-and-final",
         "timestamp_start": "0:56:48",
-        "beat": "",
+        "beat": "Hai nhân vật chính khép lại trong hai khung hình khóa tĩnh tách biệt, mỗi người một chiếc điện thoại.",
         "format": "png",
         "local_path": "assets/real-stills/ep01-5646-red-glass.png"
       },
@@ -4708,7 +4708,7 @@
         "episode": 1,
         "scene_id": null,
         "timestamp_start": "0:56:59",
-        "beat": "",
+        "beat": "Tin nhắn người hâm mộ",
         "format": "png",
         "local_path": "assets/real-stills/ep01-5659-fan-messages.png",
         "beat_source": "filename"
@@ -4718,7 +4718,7 @@
         "episode": 1,
         "scene_id": "ctlt-ep01-5718-credits-static-cards",
         "timestamp_start": "0:57:18",
-        "beat": "",
+        "beat": "Phần credit dạng thẻ tĩnh, cắt dựng như mọi cảnh khác.",
         "format": "png",
         "local_path": "assets/real-stills/ep01-5715-title-card.png"
       },
@@ -4736,7 +4736,7 @@
         "episode": 2,
         "scene_id": "ctlt-ep02-0118-glass-flash",
         "timestamp_start": "0:01:18",
-        "beat": "",
+        "beat": "Ngay cả trong ký ức, anh vẫn ở sau lớp kính.",
         "format": "png",
         "local_path": "assets/real-stills/ep02-0118-shop-glass.png"
       },
@@ -4745,7 +4745,7 @@
         "episode": 2,
         "scene_id": null,
         "timestamp_start": "0:03:55",
-        "beat": "",
+        "beat": "Cận cảnh bài đăng",
         "format": "png",
         "local_path": "assets/real-stills/ep02-0355-post-closeup.png",
         "beat_source": "filename"
@@ -4755,7 +4755,7 @@
         "episode": 2,
         "scene_id": "ctlt-ep02-0537-alley-stare",
         "timestamp_start": "0:03:34",
-        "beat": "",
+        "beat": "Lối đi của nhân vật bị cắt ngang rồi dừng hẳn.",
         "format": "png",
         "local_path": "assets/real-stills/ep02-0533-neon-alley.png"
       },
@@ -4764,7 +4764,7 @@
         "episode": 2,
         "scene_id": "ctlt-ep02-0845-dressing-room-correction",
         "timestamp_start": "0:08:45",
-        "beat": "",
+        "beat": "Đính chính: cái giữ đầy dịu dàng là bàn tay cô đặt trên ngực mình.",
         "format": "png",
         "local_path": "assets/real-stills/ep02-0841-dressing-room.png"
       },
@@ -4773,7 +4773,7 @@
         "episode": 2,
         "scene_id": "ctlt-ep02-1505-bar-overlay-take",
         "timestamp_start": "0:15:05",
-        "beat": "",
+        "beat": "Bảng tin mạng xã hội chen vào một cú máy liền mạch.",
         "format": "png",
         "local_path": "assets/real-stills/ep02-1500-bar-post.png"
       },
@@ -4782,7 +4782,7 @@
         "episode": 2,
         "scene_id": null,
         "timestamp_start": "0:17:29",
-        "beat": "",
+        "beat": "Buổi chụp hình",
         "format": "png",
         "local_path": "assets/real-stills/ep02-1729-photoshoot.png",
         "beat_source": "filename"
@@ -4792,7 +4792,7 @@
         "episode": 2,
         "scene_id": "ctlt-ep02-2538-interview-absence",
         "timestamp_start": "0:25:38",
-        "beat": "",
+        "beat": "Sự vắng mặt được bao phủ: dựng phim liên tục quay lại nơi anh đang chờ.",
         "format": "png",
         "local_path": "assets/real-stills/ep02-2804-interview-set.png"
       },
@@ -4801,7 +4801,7 @@
         "episode": 2,
         "scene_id": "ctlt-ep02-3405-her-held-closeup",
         "timestamp_start": "0:34:05",
-        "beat": "",
+        "beat": "Câu cuối bữa tối là cú giữ máy 30 giây trên gương mặt cô.",
         "format": "png",
         "local_path": "assets/real-stills/ep02-3203-dinner.png"
       },
@@ -4819,7 +4819,7 @@
         "episode": 2,
         "scene_id": "ctlt-ep02-3514-reaching-hand",
         "timestamp_start": "0:35:14",
-        "beat": "",
+        "beat": "Cái chạm suýt thành, hoàn tất ngay trong một cú máy.",
         "format": "png",
         "local_path": "assets/real-stills/ep02-3514-reaching-hand.png"
       },
@@ -4828,7 +4828,7 @@
         "episode": 2,
         "scene_id": "ctlt-ep02-3716-ward-frame",
         "timestamp_start": "0:37:16",
-        "beat": "",
+        "beat": "Phòng bệnh là hiện tại; mọi thứ khác là điều đang được nhớ lại trong đó.",
         "format": "png",
         "local_path": "assets/real-stills/ep02-3804-hospital.png"
       },
@@ -4837,7 +4837,7 @@
         "episode": 2,
         "scene_id": "ctlt-ep02-4606-night-street-holds",
         "timestamp_start": "0:45:46",
-        "beat": "",
+        "beat": "Cuộc trò chuyện được giữ từng phút một.",
         "format": "png",
         "local_path": "assets/real-stills/ep02-4526-night-street.png"
       },
@@ -4846,7 +4846,7 @@
         "episode": 2,
         "scene_id": "ctlt-ep02-6153-standoff",
         "timestamp_start": "1:01:53",
-        "beat": "",
+        "beat": "Rào cản ngôn ngữ đo bằng số đầu người.",
         "format": "png",
         "local_path": "assets/real-stills/ep02-6153-standoff.png"
       },
@@ -4855,7 +4855,7 @@
         "episode": 2,
         "scene_id": "ctlt-ep02-6311-final-profile",
         "timestamp_start": "1:02:15",
-        "beat": "",
+        "beat": "Cách nhau vài inch nhưng không bao giờ chung nét; gương mặt cuối là của anh, khoảng 10 giây.",
         "format": "png",
         "local_path": "assets/real-stills/ep02-6315-final-profile.png"
       },
@@ -4873,7 +4873,7 @@
         "episode": 3,
         "scene_id": "ctlt-ep03-0504-checkerboard-hold",
         "timestamp_start": "0:05:04",
-        "beat": "",
+        "beat": "Dáng vẻ của danh tiếng, chạy trong một khung hình tĩnh liền mạch.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-0506-checkerboard.png"
       },
@@ -4882,7 +4882,7 @@
         "episode": 3,
         "scene_id": null,
         "timestamp_start": "0:08:16",
-        "beat": "",
+        "beat": "Áo khoác da",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-0816-leather-jacket.png",
         "beat_source": "filename"
@@ -4901,7 +4901,7 @@
         "episode": 3,
         "scene_id": "ctlt-ep03-1146-vending-return",
         "timestamp_start": "0:11:46",
-        "beat": "",
+        "beat": "Sự tĩnh lặng nhờ lặp lại: khung hình được dạy trước rồi mới dùng.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-1433-night-street.png"
       },
@@ -4910,7 +4910,7 @@
         "episode": 3,
         "scene_id": "ctlt-ep03-1646-look-back-alternation",
         "timestamp_start": "0:16:46",
-        "beat": "",
+        "beat": "Cái ngoái nhìn lại, trao hai lần ở hai cỡ cảnh.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-1742-look-back.png"
       },
@@ -4919,7 +4919,7 @@
         "episode": 3,
         "scene_id": null,
         "timestamp_start": "0:20:54",
-        "beat": "",
+        "beat": "Cuộc họp",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-2054-meeting.png",
         "beat_source": "filename"
@@ -4929,7 +4929,7 @@
         "episode": 3,
         "scene_id": "ctlt-ep03-2644-between-returns",
         "timestamp_start": "0:26:44",
-        "beat": "",
+        "beat": "Trạng thái ở giữa, giữ thành nhịp điệu.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-2658-between.png"
       },
@@ -4938,7 +4938,7 @@
         "episode": 3,
         "scene_id": "ctlt-ep03-3004-viewfinder",
         "timestamp_start": "0:30:04",
-        "beat": "",
+        "beat": "Được phỏng vấn như một bản ghi hình, đúng một cú máy duy nhất.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-3004-viewfinder.png"
       },
@@ -4947,7 +4947,7 @@
         "episode": 3,
         "scene_id": "ctlt-ep03-3313-verdict-alternation",
         "timestamp_start": "0:32:53",
-        "beat": "",
+        "beat": "Lời phán quyết, được lắng nghe qua từng phần 9 giây.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-3310-verdict.png"
       },
@@ -4956,7 +4956,7 @@
         "episode": 3,
         "scene_id": "ctlt-ep03-3351-terrace-coverage",
         "timestamp_start": "0:33:51",
-        "beat": "",
+        "beat": "Cách nhau hai mét trong khung toàn khóa tĩnh; các cú máy đơn học cách nghiêng lại gần.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-3617-terrace.png"
       },
@@ -4965,7 +4965,7 @@
         "episode": 3,
         "scene_id": "ctlt-ep03-4040-elevator-collapse",
         "timestamp_start": "0:39:27",
-        "beat": "",
+        "beat": "Hình thái thứ ba của cú ngã: sự suy sụp, giữ máy từ trên cao.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-4237-corridor.png"
       },
@@ -4974,7 +4974,7 @@
         "episode": 3,
         "scene_id": "ctlt-ep03-4303-younghwan-study",
         "timestamp_start": "0:43:03",
-        "beat": "",
+        "beat": "Quá khứ, toàn khung và đứng yên.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-4548-younghwan-study.png"
       },
@@ -4983,7 +4983,7 @@
         "episode": 3,
         "scene_id": "ctlt-ep03-4813-palace-wall-track",
         "timestamp_start": "0:48:08",
-        "beat": "",
+        "beat": "Máy quay đi cùng họ: cú bấm máy theo chân (tracking) đầu tiên của loạt phim, dành cho sự đồng hành.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-4854-palace-wall.png"
       },
@@ -4992,7 +4992,7 @@
         "episode": 3,
         "scene_id": "ctlt-ep03-5257-ending-aurora",
         "timestamp_start": "0:52:02",
-        "beat": "",
+        "beat": "Không phải gương mặt anh, mà là bầu trời họ đã hẹn cùng ngắm.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-5301-final-closeup.png"
       },
@@ -5001,7 +5001,7 @@
         "episode": 3,
         "scene_id": null,
         "timestamp_start": "0:53:53",
-        "beat": "",
+        "beat": "Thẻ tiêu đề",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-5353-title-card.png",
         "beat_source": "filename"
@@ -5020,7 +5020,7 @@
         "episode": 4,
         "scene_id": "ctlt-ep04-0218-banff-aerial",
         "timestamp_start": "0:02:11",
-        "beat": "",
+        "beat": "Banff mở ra từ trên không; không gian được ưu tiên chuyển động.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep04-0031-banff-walk.png"
       },
@@ -5029,7 +5029,7 @@
         "episode": 4,
         "scene_id": null,
         "timestamp_start": "0:00:35",
-        "beat": "",
+        "beat": "Phỏng vấn Ho-jin",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep04-0035-interview-hojin.png",
         "beat_source": "filename"
@@ -5039,7 +5039,7 @@
         "episode": 4,
         "scene_id": null,
         "timestamp_start": "1:00:34",
-        "beat": "",
+        "beat": "Phòng chờ",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep04-10034-lounge.png",
         "beat_source": "filename"
@@ -5049,7 +5049,7 @@
         "episode": 4,
         "scene_id": "ctlt-ep04-6124-hiro-room-focus",
         "timestamp_start": "1:01:24",
-        "beat": "",
+        "beat": "Tiêu điểm được dẫn giữa ba người trong cùng một căn phòng.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep04-10136-hiro-robe.png"
       },
@@ -5058,7 +5058,7 @@
         "episode": 4,
         "scene_id": "ctlt-ep04-0740-filter-closeup-return",
         "timestamp_start": "0:07:09",
-        "beat": "",
+        "beat": "Một lời từ chối, trong bố cục mà tập phim liên tục quay trở lại.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep04-1026-listening.png"
       },
@@ -5067,7 +5067,7 @@
         "episode": 4,
         "scene_id": null,
         "timestamp_start": "1:03:03",
-        "beat": "",
+        "beat": "Cử chỉ khi phỏng vấn",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep04-10303-interview-gesture.png",
         "beat_source": "filename"
@@ -5077,7 +5077,7 @@
         "episode": 4,
         "scene_id": "ctlt-ep04-6410-final-shot-depth",
         "timestamp_start": "1:04:10",
-        "beat": "",
+        "beat": "Hai góc nghiêng sắc nét; cảm nhận của cô, mờ nhòa, nằm giữa hai người.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep04-10417-final-shot.png"
       },
@@ -5086,7 +5086,7 @@
         "episode": 4,
         "scene_id": "ctlt-ep04-2042-night-conversation",
         "timestamp_start": "0:20:42",
-        "beat": "",
+        "beat": "Năm phút cắt qua lại, không phải cú giữ máy chín phút.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep04-2046-night-twoshot.png"
       },
@@ -5104,7 +5104,7 @@
         "episode": 4,
         "scene_id": null,
         "timestamp_start": "0:40:31",
-        "beat": "",
+        "beat": "Tiệm kẹo",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep04-4031-candy-shop.png",
         "beat_source": "filename"
@@ -5114,7 +5114,7 @@
         "episode": 4,
         "scene_id": "ctlt-ep04-5059-insert-not-observed",
         "timestamp_start": "0:50:41",
-        "beat": "",
+        "beat": "Một nhận định về sự vắng mặt, giới hạn đúng khung giờ và nhịp cắt.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep04-5059-interview-soft.png"
       },
@@ -5123,7 +5123,7 @@
         "episode": 5,
         "scene_id": "ctlt-ep05-0541-clover-macro",
         "timestamp_start": "0:05:41",
-        "beat": "",
+        "beat": "Vật thể, ở đúng địa chỉ thật của nó.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-0000-clover.png"
       },
@@ -5141,7 +5141,7 @@
         "episode": 5,
         "scene_id": "ctlt-ep05-0340-park-walk-track",
         "timestamp_start": "0:03:38",
-        "beat": "",
+        "beat": "Máy quay lại chi dùng chuyển động, cho công việc và bước đi.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-0524-park-clover.png"
       },
@@ -5150,7 +5150,7 @@
         "episode": 5,
         "scene_id": null,
         "timestamp_start": "0:06:16",
-        "beat": "",
+        "beat": "Phòng thú tội",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-0616-confessional.png",
         "beat_source": "filename"
@@ -5160,7 +5160,7 @@
         "episode": 5,
         "scene_id": "ctlt-ep05-0715-lobby-medium",
         "timestamp_start": "0:07:15",
-        "beat": "",
+        "beat": "Cú giữ máy trở lại cỡ trung, một lần nữa.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-0806-lobby.png"
       },
@@ -5169,7 +5169,7 @@
         "episode": 5,
         "scene_id": "ctlt-ep05-1838-sleeping-beat",
         "timestamp_start": "0:18:38",
-        "beat": "",
+        "beat": "Sự tĩnh lặng được gán cho người quan sát.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-1849-sleeping.png"
       },
@@ -5178,7 +5178,7 @@
         "episode": 5,
         "scene_id": "ctlt-ep05-2055-diner-coverage",
         "timestamp_start": "0:20:55",
-        "beat": "",
+        "beat": "Cà phê, trong ba cú máy khóa tĩnh.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-2125-diner.png"
       },
@@ -5187,7 +5187,7 @@
         "episode": 5,
         "scene_id": "ctlt-ep05-3123-calgary-street",
         "timestamp_start": "0:31:18",
-        "beat": "",
+        "beat": "Một người thứ ba bằng xương bằng thịt, đặt mờ ở hậu cảnh.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-3118-calgary-street.png"
       },
@@ -5196,7 +5196,7 @@
         "episode": 5,
         "scene_id": "ctlt-ep05-4515-reflection-insert",
         "timestamp_start": "0:45:15",
-        "beat": "",
+        "beat": "Vật thể sắc nét; người đàn ông chỉ là hình phản chiếu.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-4518-reflection.png"
       },
@@ -5205,7 +5205,7 @@
         "episode": 5,
         "scene_id": "ctlt-ep05-5307-papago-ecu",
         "timestamp_start": "0:52:55",
-        "beat": "",
+        "beat": "Tin nhắn chưa gửi, được giữ khung như một gương mặt.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-5307-papago.png"
       },
@@ -5223,7 +5223,7 @@
         "episode": 5,
         "scene_id": null,
         "timestamp_start": "0:56:38",
-        "beat": "",
+        "beat": "Đôi tay",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-5638-hands.png",
         "beat_source": "filename"
@@ -5233,7 +5233,7 @@
         "episode": 5,
         "scene_id": "ctlt-ep05-5743-sleeping-return",
         "timestamp_start": "0:57:43",
-        "beat": "",
+        "beat": "Cùng một khung hình, bàn tay đã nâng lên.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-5743-sleeping-return.png"
       },
@@ -5242,7 +5242,7 @@
         "episode": 5,
         "scene_id": "ctlt-ep05-5938-double-exposure",
         "timestamp_start": "0:59:38",
-        "beat": "",
+        "beat": "Cắt ra từ cảnh toàn rồi chồng lớp trở lại lên trên nó.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-5835-lake-wide.png"
       },
@@ -5251,7 +5251,7 @@
         "episode": 5,
         "scene_id": "ctlt-ep05-5827-lake-wide-returns",
         "timestamp_start": "0:58:27",
-        "beat": "",
+        "beat": "Sự vắng mặt được tạo nên bởi nhát cắt dựng.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-5930-lake-alone.png"
       },
@@ -5260,7 +5260,7 @@
         "episode": 5,
         "scene_id": "ctlt-ep05-6025-final-shot-cut-to-black",
         "timestamp_start": "1:00:25",
-        "beat": "",
+        "beat": "Cỏ bốn lá dưới ánh đèn pin; rồi màn đen bằng nhát cắt.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-6047-final-shot.png"
       },
@@ -5269,7 +5269,7 @@
         "episode": 6,
         "scene_id": null,
         "timestamp_start": "0:00:12",
-        "beat": "",
+        "beat": "Toàn cảnh cực quang",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep06-0012-aurora-wide.png",
         "beat_source": "filename"
@@ -5288,7 +5288,7 @@
         "episode": 6,
         "scene_id": null,
         "timestamp_start": "0:04:28",
-        "beat": "",
+        "beat": "Ngưỡng cửa nhà gỗ",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep06-0428-cabin-doorway.png",
         "beat_source": "filename"
@@ -5298,7 +5298,7 @@
         "episode": 6,
         "scene_id": null,
         "timestamp_start": "0:09:40",
-        "beat": "",
+        "beat": "Bóng dáng máy quay",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep06-0940-camera-figure.png",
         "beat_source": "filename"
@@ -5308,7 +5308,7 @@
         "episode": 6,
         "scene_id": "ctlt-ep06-5944-concert",
         "timestamp_start": "0:58:51",
-        "beat": "",
+        "beat": "Hành lang được giữ tĩnh; rồi một lối ra qua khung cửa.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep06-10023-concert.png"
       },
@@ -5317,7 +5317,7 @@
         "episode": 6,
         "scene_id": "ctlt-ep06-6347-final-shot-flystream",
         "timestamp_start": "1:03:30",
-        "beat": "",
+        "beat": "[Bản ghi FlyStream, qua bản đồ Storytelling] Cú máy cuối: bố cục được đáp lời.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep06-10347-final-embrace.png"
       },
@@ -5326,7 +5326,7 @@
         "episode": 6,
         "scene_id": null,
         "timestamp_start": "0:14:51",
-        "beat": "",
+        "beat": "Trên phim trường",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep06-1451-on-set.png",
         "beat_source": "filename"
@@ -5336,7 +5336,7 @@
         "episode": 6,
         "scene_id": "ctlt-ep06-1619-walks-locked",
         "timestamp_start": "0:16:19",
-        "beat": "",
+        "beat": "Tay trong tay, bước ra xa khỏi một máy quay đứng yên.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep06-1939-lake-profile.png"
       },
@@ -5345,7 +5345,7 @@
         "episode": 6,
         "scene_id": "ctlt-ep06-2013-pub-contact",
         "timestamp_start": "0:20:07",
-        "beat": "",
+        "beat": "Bàn tay chạm xuống, ngay trong các cú máy đối đáp bình thường.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep06-2011-pub-contact.png"
       },
@@ -5354,7 +5354,7 @@
         "episode": 6,
         "scene_id": "ctlt-ep06-2457-listening-closeup",
         "timestamp_start": "0:24:57",
-        "beat": "",
+        "beat": "Lắng nghe, trong cùng căn phòng với điểm chạm.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep06-2522-fairy-lights.png"
       },
@@ -5363,7 +5363,7 @@
         "episode": 6,
         "scene_id": "ctlt-ep06-3052-bedroom-alone",
         "timestamp_start": "0:28:30",
-        "beat": "",
+        "beat": "Một mình trong phòng; có bạn đồng hành trên màn hình.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep06-3044-bedroom.png"
       },
@@ -5381,7 +5381,7 @@
         "episode": 6,
         "scene_id": "ctlt-ep06-4109-airport-seat",
         "timestamp_start": "0:41:09",
-        "beat": "",
+        "beat": "Một chiếc ghế trống nằm giữa hai người.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep06-4115-airport-seat.png"
       },
@@ -5390,7 +5390,7 @@
         "episode": 6,
         "scene_id": "ctlt-ep06-4609-theatre",
         "timestamp_start": "0:45:35",
-        "beat": "",
+        "beat": "Một mình trong rạp; bố cục nằm trên màn ảnh.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep06-4626-theatre.png"
       },
@@ -5399,7 +5399,7 @@
         "episode": 6,
         "scene_id": "ctlt-ep06-4824-crosswalk-farewell",
         "timestamp_start": "0:48:24",
-        "beat": "",
+        "beat": "Cuộc chia tay bằng hai cú đơn đối diện nhau, rồi một bóng người rời đi.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep06-5136-autumn.png"
       },
@@ -5417,7 +5417,7 @@
         "episode": 7,
         "scene_id": "ctlt-ep07-0131-vigil-wide",
         "timestamp_start": "0:01:31",
-        "beat": "",
+        "beat": "Sự canh giữ lặng lẽ của một máy quay bất động.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep07-0124-living-room.png"
       },
@@ -5426,7 +5426,7 @@
         "episode": 7,
         "scene_id": "ctlt-ep07-0651-head-back",
         "timestamp_start": "0:05:10",
-        "beat": "",
+        "beat": "Một tư thế giữ nguyên, đi qua các cỡ khung ngày càng siết chặt.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep07-0652-head-back.png"
       },
@@ -5435,7 +5435,7 @@
         "episode": 7,
         "scene_id": "ctlt-ep07-0100-edit-room",
         "timestamp_start": "1:00:19",
-        "beat": "",
+        "beat": "Những người khác, xử lý cô như những thước phim.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep07-10019-edit-room.png"
       },
@@ -5444,7 +5444,7 @@
         "episode": 7,
         "scene_id": "ctlt-ep07-0103-jar",
         "timestamp_start": "1:01:03",
-        "beat": "",
+        "beat": "Một người đàn ông, một căn phòng, một chiếc hũ: sự tĩnh lặng có vòng cung nhỏ bên trong.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep07-10104-jar.png"
       },
@@ -5453,7 +5453,7 @@
         "episode": 7,
         "scene_id": "ctlt-ep07-0104-film-within",
         "timestamp_start": "1:00:39",
-        "beat": "",
+        "beat": "Bộ phim lồng trong phim nói đúng thứ ngữ pháp của chính loạt phim.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep07-10419-film-frame.png"
       },
@@ -5471,7 +5471,7 @@
         "episode": 7,
         "scene_id": null,
         "timestamp_start": "0:18:23",
-        "beat": "",
+        "beat": "Mu-hee tại buổi hòa nhạc",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep07-1823-concert-muhee.png",
         "beat_source": "filename"
@@ -5481,7 +5481,7 @@
         "episode": 7,
         "scene_id": "ctlt-ep07-2506-kitchen-ots",
         "timestamp_start": "0:25:06",
-        "beat": "",
+        "beat": "Nửa mét băng qua gian bếp.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep07-2501-kitchen.png"
       },
@@ -5490,7 +5490,7 @@
         "episode": 7,
         "scene_id": "ctlt-ep07-3201-stairs-descent",
         "timestamp_start": "0:32:01",
-        "beat": "",
+        "beat": "Một sự tiếp cận không phải đẩy máy (push-in), đã được kiểm chứng.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep07-3154-stairs.png"
       },
@@ -5499,7 +5499,7 @@
         "episode": 7,
         "scene_id": "ctlt-ep07-3653-book",
         "timestamp_start": "0:36:53",
-        "beat": "",
+        "beat": "Đọc tiểu thuyết gia, trong một sự tĩnh lặng quay trở lại.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep07-3654-book.png"
       },
@@ -5508,7 +5508,7 @@
         "episode": 7,
         "scene_id": "ctlt-ep07-4725-gift-wide",
         "timestamp_start": "0:47:23",
-        "beat": "",
+        "beat": "Một mình với món quà, kèm một đính chính chi tiết.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep07-4722-gift.png"
       },
@@ -5517,7 +5517,7 @@
         "episode": 7,
         "scene_id": "ctlt-ep07-5152-doorway-unobserved",
         "timestamp_start": "0:51:52",
-        "beat": "",
+        "beat": "Một cú máy đã ghi bản đồ nhưng lần xem này không tái hiện.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep07-5207-doorway.png"
       },
@@ -5526,7 +5526,7 @@
         "episode": 7,
         "scene_id": "ctlt-ep07-5712-photo-shoot",
         "timestamp_start": "0:56:58",
-        "beat": "",
+        "beat": "Cùng một bố cục, hai gương mặt đổi bằng nhát cắt.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep07-5710-photo-shoot.png"
       },
@@ -5544,7 +5544,7 @@
         "episode": 8,
         "scene_id": "ctlt-ep08-0502-confrontation",
         "timestamp_start": "5:02",
-        "beat": "",
+        "beat": "Cuộc đối chất: nụ cười căng thẳng cận cảnh trước kính màu, rồi cú hai người, rồi cảnh toàn từ phía sau hướng về bàn thờ.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep08-0500-confrontation.png"
       },
@@ -5562,7 +5562,7 @@
         "episode": 8,
         "scene_id": "ctlt-ep08-1955-cafe",
         "timestamp_start": "19:55",
-        "beat": "",
+        "beat": "Ho-jin ngồi một mình ở quán cà phê ban ngày, khoanh tay, tách trà chưa chạm; cắt xen cảnh toàn phòng bệnh.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep08-1923-cafe.png"
       },
@@ -5571,7 +5571,7 @@
         "episode": 8,
         "scene_id": "ctlt-ep08-2609-close-your-eyes",
         "timestamp_start": "26:09",
-        "beat": "",
+        "beat": "Mô-típ \"nhắm mắt lại\": nhắm rồi mở ra là thấy anh ở đó, dựng hai lần bằng nhát cắt trên mí mắt.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep08-2425-closeup.png"
       },
@@ -5580,7 +5580,7 @@
         "episode": 8,
         "scene_id": "ctlt-ep08-3524-third-meal",
         "timestamp_start": "34:44",
-        "beat": "",
+        "beat": "Bữa ăn ven sông: quay cận khóa tĩnh; cú hai người tại bàn chỉ kéo dài khoảng sáu giây.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep08-3515-restaurant.png"
       },
@@ -5589,7 +5589,7 @@
         "episode": 8,
         "scene_id": "ctlt-ep08-4048-italy-enters",
         "timestamp_start": "40:28",
-        "beat": "",
+        "beat": "Ý mở màn: Mu-hee một mình trên sân thượng Siena, đường chân trời phía sau, tấm bưu thiếp trong khung khóa tĩnh.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep08-4020-siena-terrace.png"
       },
@@ -5598,7 +5598,7 @@
         "episode": 8,
         "scene_id": "ctlt-ep08-4900-lounge",
         "timestamp_start": "48:41",
-        "beat": "",
+        "beat": "Sảnh khách sạn: áo kẻ hồng và ngọc trai đối diện áo khoác nâu nhạt qua chiếc bàn, ly rượu ở giữa.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep08-4835-lounge.png"
       },
@@ -5607,7 +5607,7 @@
         "episode": 8,
         "scene_id": "ctlt-ep08-5355-steps",
         "timestamp_start": "53:55",
-        "beat": "",
+        "beat": "Pizza trên bậc thềm Siena: lát bánh đưa ra, không được nhận, rồi rút lại, gói trong một cú hai người khóa tĩnh.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep08-5350-pizza-steps.png"
       },
@@ -5616,7 +5616,7 @@
         "episode": 8,
         "scene_id": "ctlt-ep08-5913-piazza-bell",
         "timestamp_start": "59:09",
-        "beat": "",
+        "beat": "Tam giác quảng trường và tiếng chuông: cảnh toàn giữ khoảng mười giây, rồi dựng phim tháo rời sơ đồ từng người một.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep08-5905-piazza.png"
       },
@@ -5625,7 +5625,7 @@
         "episode": 9,
         "scene_id": null,
         "timestamp_start": "0:00:00",
-        "beat": "",
+        "beat": "Những cánh cửa",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep09-0000-doors.png",
         "beat_source": "filename"
@@ -5644,7 +5644,7 @@
         "episode": 9,
         "scene_id": "ctlt-ep09-0121-gallery",
         "timestamp_start": "1:18",
-        "beat": "",
+        "beat": "Phòng trưng bày: nhà hát được theo dõi qua màn hình, sự trung gian hiện ra như một bức tường màn ảnh.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep09-0118-gallery.png"
       },
@@ -5653,7 +5653,7 @@
         "episode": 9,
         "scene_id": "ctlt-ep09-0255-opera-seats",
         "timestamp_start": "2:55",
-        "beat": "",
+        "beat": "Trên hàng ghế: cú hai người cận giữ khoảng 24 giây, rồi cú đơn của cô giữ quá 23 giây.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep09-0254-opera-seats.png"
       },
@@ -5662,7 +5662,7 @@
         "episode": 9,
         "scene_id": "ctlt-ep09-0435-flashback",
         "timestamp_start": "4:25",
-        "beat": "",
+        "beat": "Hồi tưởng tuổi thơ: phòng tatami, vương miện, chiếc máy ảnh trên bàn, quá khứ trong các bố cục khóa tĩnh.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep09-0636-tatami.png"
       },
@@ -5680,7 +5680,7 @@
         "episode": 9,
         "scene_id": "ctlt-ep09-1955-descent",
         "timestamp_start": "19:42",
-        "beat": "",
+        "beat": "Bước xuống của cô: cầu thang đá dài, một mình trong cảnh toàn khóa tĩnh, hậu cảnh bất biến là bằng chứng.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep09-2001-steps.png"
       },
@@ -5689,7 +5689,7 @@
         "episode": 9,
         "scene_id": "ctlt-ep09-2232-terrace",
         "timestamp_start": "22:32",
-        "beat": "",
+        "beat": "Sân thượng lúc chạng vạng xanh: cú hai người trước, rồi các nỗi cô độc, sự tách biệt tạo ra bằng cắt luân phiên.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep09-2249-terrace.png"
       },
@@ -5698,7 +5698,7 @@
         "episode": 9,
         "scene_id": "ctlt-ep09-2540-note",
         "timestamp_start": "25:40",
-        "beat": "",
+        "beat": "Mảnh giấy: tay cô trên tấm thẻ, tay anh trên mặt bàn, khoảng trống của bảng theo dõi chạm, giữ khoảng 5 giây.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep09-2540-cafe-card.png"
       },
@@ -5707,7 +5707,7 @@
         "episode": 9,
         "scene_id": "ctlt-ep09-2813-armchairs-unobserved",
         "timestamp_start": "28:13",
-        "beat": "",
+        "beat": "Cảnh ghế bành (theo bản đồ): hai nhân vật chính ngồi cạnh nhau trên ghế bành có khoảng trống ở giữa, đối diện người thứ ba, KHÔNG TÁI HIỆN trong hai lượt xem của luồng này.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep09-2813-armchairs.png"
       },
@@ -5716,7 +5716,7 @@
         "episode": 9,
         "scene_id": "ctlt-ep09-3311-steps-conversation",
         "timestamp_start": "33:11",
-        "beat": "",
+        "beat": "Cuộc trò chuyện trên bậc thềm nhà thờ: lời tỏ tình tiếp nối ngoài trời, kết thúc khi đứng đối mặt nhau.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep09-3037-bridge.png"
       },
@@ -5725,7 +5725,7 @@
         "episode": 9,
         "scene_id": "ctlt-ep09-3633-contact",
         "timestamp_start": "36:33",
-        "beat": "",
+        "beat": "ĐIỂM CHẠM: cái ôm đầu tiên của hai nhân vật chính từ Tập 6, ghép từ năm cú khóa tĩnh kèm cảnh cắt xen bữa tối ở giữa.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep09-3628-contact.png"
       },
@@ -5734,7 +5734,7 @@
         "episode": 9,
         "scene_id": "ctlt-ep09-4201-teal-twoshot",
         "timestamp_start": "42:01",
-        "beat": "",
+        "beat": "Cú hai người tông xanh ngọc: sau điểm chạm, khoảng cách 0,5m mỉm cười, và người đàn ông mặc đồ xanh lá vẫn còn tranh luận.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep09-4144-teal-twoshot.png"
       },
@@ -5743,7 +5743,7 @@
         "episode": 9,
         "scene_id": "ctlt-ep09-5219-tear",
         "timestamp_start": "52:19",
-        "beat": "",
+        "beat": "Giọt nước mắt của cô: đặc tả giữ khoảng 20 giây, rồi bóng dáng cô trước cực quang.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep09-5219-tear.png"
       },
@@ -5752,7 +5752,7 @@
         "episode": 9,
         "scene_id": "ctlt-ep09-5844-farewell",
         "timestamp_start": "57:30",
-        "beat": "",
+        "beat": "Lời từ biệt của Do Ra-mi: lời giáo điều được nói ra, cái ôm bắt đầu nhưng không bao giờ kết thúc trên màn ảnh.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep09-5732-his-closeup.png"
       },
@@ -5770,7 +5770,7 @@
         "episode": 10,
         "scene_id": "ctlt-ep10-1718-notebook-unobserved",
         "timestamp_start": "17:18",
-        "beat": "",
+        "beat": "Nhịp cảnh sổ tay (theo bản đồ): Mu-hee viết ở bàn ngoài trời, KHÔNG TÁI HIỆN trong lượt xem này.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep10-1718-notebook.png"
       },
@@ -5779,7 +5779,7 @@
         "episode": 10,
         "scene_id": "ctlt-ep10-2739-sofa",
         "timestamp_start": "27:39",
-        "beat": "",
+        "beat": "Ghế sofa hoa: cô lắng nghe, lưng anh, chiếc ghế đối thoại tại hầm rượu.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep10-2739-sofa.png"
       },
@@ -5788,7 +5788,7 @@
         "episode": 10,
         "scene_id": "ctlt-ep10-3320-mother",
         "timestamp_start": "33:20",
-        "beat": "",
+        "beat": "Cận cảnh giữ máy của người mẹ: chiếc ghế người nghe được truyền lại, với lưng con trai ở tiền cảnh.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep10-3256-mother.png"
       },
@@ -5797,7 +5797,7 @@
         "episode": 10,
         "scene_id": "ctlt-ep10-3715-bridge",
         "timestamp_start": "37:15",
-        "beat": "",
+        "beat": "CÂY CẦU: một khung hình khóa tĩnh quay trở lại, nơi khoảng cách một sải tay khép lại thành cái ôm và giữ yên.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep10-3708-bridge.png"
       },
@@ -5806,7 +5806,7 @@
         "episode": 10,
         "scene_id": "ctlt-ep10-5130-booth",
         "timestamp_start": "51:30",
-        "beat": "",
+        "beat": "BUỒNG DỊCH ĐƯỢC KHÔI PHỤC: chức năng quay lại qua các mặt phẳng nét, cùng cú cận cảnh lắng nghe dài 98 giây.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep10-5506-terrace.png"
       },
@@ -5815,7 +5815,7 @@
         "episode": 10,
         "scene_id": "ctlt-ep10-6044-corridor",
         "timestamp_start": "60:44",
-        "beat": "",
+        "beat": "Hành lang: tờ chương trình, lời đính chính đôi giày nói với tấm lưng cô, và những gương mặt giữ nguyên trong khoảng lặng.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep10-6019-programme.png"
       },
@@ -5824,7 +5824,7 @@
         "episode": 10,
         "scene_id": "ctlt-ep10-6531-desaturated",
         "timestamp_start": "65:31",
-        "beat": "",
+        "beat": "Trường đoạn khử bão hòa: bức tường, cầu thang, cảnh toàn quảng trường, và một cặp đôi xuất hiện bên trong đó.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep10-6535-desaturated.png"
       },
@@ -5833,7 +5833,7 @@
         "episode": 10,
         "scene_id": null,
         "timestamp_start": "0:70:49",
-        "beat": "",
+        "beat": "Cú toàn cảnh xa",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep10-7049-long-shot.png",
         "beat_source": "filename"
@@ -5852,7 +5852,7 @@
         "episode": 10,
         "scene_id": "ctlt-ep10-7748-final-wide-unobserved",
         "timestamp_start": "76:54",
-        "beat": "",
+        "beat": "CÁI KẾT SAU KHI PHÂN XỬ: trường đoạn nụ hôn đã chốt; cảnh toàn thị trấn giữ nguyên như sự khác biệt giữa hai nguồn.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep10-7748-final-embrace.png"
       },
@@ -5870,7 +5870,7 @@
         "episode": 11,
         "scene_id": "ctlt-ep11-1100-black-frame",
         "timestamp_start": "10:59",
-        "beat": "",
+        "beat": "Kiểm tra khung hình đen: khung hình đen nghi vấn quanh 11:00 trên bản đồ thực chất là cú quay sàn nhà tăng sáng tối đa, không phải mờ dần (fade).",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep11-0955-dark-floor.png"
       },
@@ -5879,7 +5879,7 @@
         "episode": 11,
         "scene_id": "ctlt-ep11-0913-dark-room",
         "timestamp_start": "9:13",
-        "beat": "",
+        "beat": "CĂN PHÒNG TỐI: mất điện, ánh sáng điện thoại, và khoảng cách khép lại thành nụ hôn trong bóng tối.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep11-1055-phone-light.png"
       },
@@ -5888,7 +5888,7 @@
         "episode": 11,
         "scene_id": "ctlt-ep11-2019-blanket-unobserved",
         "timestamp_start": "20:19",
-        "beat": "",
+        "beat": "CHIẾC CHĂN: không tái hiện trong hai lượt tìm kiếm; ảnh tĩnh trên bản đồ vẫn được giữ.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep11-2019-blanket.png"
       },
@@ -5906,7 +5906,7 @@
         "episode": 11,
         "scene_id": "ctlt-ep11-4112-monologue",
         "timestamp_start": "41:12",
-        "beat": "",
+        "beat": "ĐỘC THOẠI: một cú cận cảnh khóa tĩnh, nhắm mắt, giữ ít nhất 8 phút 48 giây, cú giữ máy dài nhất loạt phim.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep11-4112-fraud-or-liar.png"
       },
@@ -5924,7 +5924,7 @@
         "episode": 12,
         "scene_id": "ctlt-ep12-0337-train",
         "timestamp_start": "3:37",
-        "beat": "",
+        "beat": "Con tàu quay trở lại: ngồi cạnh nhau trong sắc xanh lạnh, bằng chứng bê bối được xử lý như công việc hậu cần.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-0230-train.png"
       },
@@ -5933,7 +5933,7 @@
         "episode": 12,
         "scene_id": "ctlt-ep12-0502-aquarium",
         "timestamp_start": "5:02",
-        "beat": "",
+        "beat": "Thủy cung: lời nói khi nhắm mắt của anh trước bể cá, qua các cú đơn và cú hai người.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-0700-aquarium.png"
       },
@@ -5942,7 +5942,7 @@
         "episode": 12,
         "scene_id": "ctlt-ep12-1533-lift",
         "timestamp_start": "15:33",
-        "beat": "",
+        "beat": "CÚ NHẤC BỔNG: sự tiếp xúc như trò đùa trong một cú trung cảnh, phần đặt xuống bị giấu đi.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-1430-lift.png"
       },
@@ -5951,7 +5951,7 @@
         "episode": 12,
         "scene_id": "ctlt-ep12-1829-proposal",
         "timestamp_start": "18:29",
-        "beat": "",
+        "beat": "Lời cầu hôn: băng ghế của hai nhân vật chính trong các cú đơn, khoảnh khắc của cặp đôi khác đặt ngoài vùng nét.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-1900-proposal.png"
       },
@@ -5960,7 +5960,7 @@
         "episode": 12,
         "scene_id": "ctlt-ep12-2305-therapy",
         "timestamp_start": "22:55",
-        "beat": "",
+        "beat": "Tuyến tâm lý học được trả lời: chiếc ghế đỏ, trong cú giữ máy giản dị nhất loạt phim.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-2300-therapy.png"
       },
@@ -5969,7 +5969,7 @@
         "episode": 12,
         "scene_id": "ctlt-ep12-2631-mother",
         "timestamp_start": "26:28",
-        "beat": "",
+        "beat": "NGƯỜI MẸ: dàn dựng chiều sâu cho bóng ma bằng gương mặt thật, mẹ sắc nét con mờ nhòa rồi đảo nét.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-2730-mother.png"
       },
@@ -5978,7 +5978,7 @@
         "episode": 12,
         "scene_id": null,
         "timestamp_start": "0:32:00",
-        "beat": "",
+        "beat": "Cô bé Mu-hee",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-3200-little-muhee.png",
         "beat_source": "filename"
@@ -5988,7 +5988,7 @@
         "episode": 12,
         "scene_id": "ctlt-ep12-3236-child-fade",
         "timestamp_start": "32:36",
-        "beat": "",
+        "beat": "CÚ MỜ DẦN (FADE): lần thứ hai được xác thực trong loạt phim, chiếc bánh sinh nhật tối dần qua từng khung hình rồi tắt hẳn.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-3300-crying-ecu.png"
       },
@@ -5997,7 +5997,7 @@
         "episode": 12,
         "scene_id": "ctlt-ep12-3450-waking",
         "timestamp_start": "34:42",
-        "beat": "",
+        "beat": "Tỉnh giấc: cú góc nhìn thứ nhất (POV) thứ hai của loạt phim, từ trên giường nhìn lên những người đang cúi xuống.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-3500-hospital.png"
       },
@@ -6006,7 +6006,7 @@
         "episode": 12,
         "scene_id": "ctlt-ep12-3823-sofa",
         "timestamp_start": "38:23",
-        "beat": "",
+        "beat": "GHẾ SOFA: cái ôm trong cỡ cận trên nguồn phát này, cú đơn của cô giữ khoảng 100 giây; cảnh toàn khung cửa ở bản nguồn khác.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-4030-sofa-embrace.png"
       },
@@ -6015,7 +6015,7 @@
         "episode": 12,
         "scene_id": "ctlt-ep12-4211-video-call",
         "timestamp_start": "42:01",
-        "beat": "",
+        "beat": "CUỘC GỌI VIDEO: hình thái cuối cùng của buồng dịch, màn hình sắc nét, phiên dịch viên thành lớp tiền cảnh mờ.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-4200-video-call.png"
       },
@@ -6024,7 +6024,7 @@
         "episode": 12,
         "scene_id": null,
         "timestamp_start": "0:55:30",
-        "beat": "",
+        "beat": "Cỏ bốn lá",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-5530-clover.png",
         "beat_source": "filename"
@@ -6034,7 +6034,7 @@
         "episode": 12,
         "scene_id": "ctlt-ep12-5646-foreheads",
         "timestamp_start": "56:35",
-        "beat": "",
+        "beat": "TRÁN CHẠM TRÁN: bố cục căn phòng tối quay trở lại, nụ hôn lắng xuống thành hai vầng trán tựa vào nhau, rồi cảnh toàn mái vòm.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-5630-foreheads.png"
       },
@@ -6052,7 +6052,7 @@
         "episode": 12,
         "scene_id": null,
         "timestamp_start": "0:58:10",
-        "beat": "",
+        "beat": "Thẻ tiêu đề",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-5810-title-card.png",
         "beat_source": "filename"
@@ -6069,122 +6069,122 @@
     ]
   },
   "foundation": {
-    "title": "",
-    "intro": "",
-    "source_note": "",
+    "title": "Hồ sơ nền",
+    "intro": "Hồ sơ sản xuất đằng sau loạt phim: ai thực hiện, quay ở đâu, được đón nhận thế nào, trích từ tầng hồ sơ nền của film-craft-lab (hồ sơ #85, mở cổng 2026-11-30). Trích dẫn trung thực kèm nguồn và ngày tháng; không tự bịa.",
+    "source_note": "Nguồn: foundation/can-this-love-be-translated.md, foundation/locations/can-this-love-be-translated.locations.json, foundation/people/hong-sisters.md (phuanh004/film-craft-lab).",
     "metadata": {
-      "title": "",
-      "directors": "",
-      "writers": "",
-      "studios": "",
-      "composer": "",
-      "source_material": "",
-      "episodes": "",
-      "episode_1_runtime": "",
-      "release": "",
-      "ratings": "",
-      "directors_value": "",
-      "writers_value": "",
-      "studios_value": "",
-      "composer_value": "",
-      "source_material_value": "",
+      "title": "Thông tin sản xuất",
+      "directors": "Đạo diễn",
+      "writers": "Biên kịch",
+      "studios": "Đơn vị sản xuất",
+      "composer": "Âm nhạc",
+      "source_material": "Tác phẩm gốc",
+      "episodes": "Số tập",
+      "episode_1_runtime": "Thời lượng Tập 1",
+      "release": "Phát hành",
+      "ratings": "Phân loại độ tuổi",
+      "directors_value": "Yoo Young-eun (đủ 12 tập)",
+      "writers_value": "Hong Jung-eun & Hong Mi-ran (chị em Hong)",
+      "studios_value": "Imaginus · Trii Studio · Studio Sot",
+      "composer_value": "Choi In-hee (giám đốc âm nhạc)",
+      "source_material_value": "Kịch bản gốc (không chuyển thể)",
       "episodes_value": "12",
-      "episode_1_runtime_value": "",
-      "release_value": "",
-      "ratings_value": ""
+      "episode_1_runtime_value": "1:02:01 (đã kiểm chứng trên trình phát)",
+      "release_value": "Phát hành trọn bộ 12 tập trên Netflix ngày 16/01/2026 trên toàn cầu (khoảng 190 quốc gia)",
+      "ratings_value": "Hàn Quốc 15+ (Cine21); Mỹ TV-MA (trang Netflix)"
     },
     "production": {
-      "title": "",
-      "development_title": "",
+      "title": "Thông tin quá trình sản xuất",
+      "development_title": "Phát triển & viết kịch bản",
       "development": [
-        "",
-        "",
-        ""
+        "Dự án khởi động năm 2019 với tên \"이 사람 통역이 되나요\" (Người này có phiên dịch được không?), là phim truyền hình tvN từng thảo luận với đạo diễn Park Jun-hwa, rồi tạm dừng thời kỳ COVID khi kế hoạch quay ở nước ngoài bị hoãn. Dự án tái khởi động năm 2023 dưới Trii Studio; chị em Hong viết dưới nhãn Studio Sot, cả hai đều trực thuộc Imaginus do cựu lãnh đạo Studio Dragon Choi Jin-hee sáng lập theo mô hình các nhãn sáng tạo nội dung còn Imaginus lo kinh doanh, đầu tư và quản lý. (News1, 2019-12-05; Newsen, 2019-12-06; Sports Chosun, 2020-07-07; Cine21, 2024-03-08)",
+        "Netflix xác nhận sản xuất ngày 27/06/2024 khi tên phim vẫn là bản dự kiến. Loạt phim là kịch bản gốc, không phải tác phẩm chuyển thể. (Yonhap, 2024-06-27)",
+        "Biên kịch: Hong Jung-eun và Hong Mi-ran (chị em Hong). Đạo diễn: Yoo Young-eun (Bloody Heart), cầm trịch cả 12 tập. Buổi họp báo ra mắt diễn ra ngày 13/01/2026 tại Josun Palace, Gangnam, Seoul. (Yonhap, 2024-06-27; cơ sở dữ liệu Cine21; Sports Chosun / SBS News, 2026-01-13)"
       ],
-      "writers_concept_title": "",
-      "writers_concept": "",
-      "companies_title": "",
-      "companies": "",
-      "cast": "",
-      "preparation_title": "",
-      "preparation": "",
-      "filming": "",
-      "locations_title": "",
-      "locations_summary": "",
-      "craft_title": "",
-      "craft": ""
+      "writers_concept_title": "Ý tưởng của hai biên kịch",
+      "writers_concept": "Chia sẻ chính thức của hai biên kịch (Q&A ngày 2026-01-19): ý tưởng bắt đầu từ \"mối quan hệ phụ thuộc mật độ cao\" của người phiên dịch viên, khi ngôn từ bất lực thì ta buộc phải tin cậy tuyệt đối vào một người, với thông điệp tình yêu cũng là giao tiếp; tên phim được chọn vì chứa đựng các từ khóa cốt lõi. Ho-jin được viết như người giao tiếp \"đường thẳng\", còn Mu-hee theo \"đường cong\". Cấu trúc bốn quốc gia được định sẵn từ giai đoạn lên kế hoạch: Kamakura là lần đầu gặp gỡ; Canada có cực quang, trải nghiệm hiếm làm bước ngoặt lớn của mối quan hệ; Ý là nơi tình cảm đạt đỉnh, chọn vì không khí lãng mạn của lâu đài cổ. Sau khi Kim Seon-ho nhận vai, họ viết kịch bản dựa trên hình dung về diễn xuất của anh; năng lượng tươi sáng của Go Youn-jung trong Alchemy of Souls: Light and Shadow thuyết phục họ chọn cô vào vai Mu-hee (lần hợp tác thứ hai). Đây là loạt phim Netflix đầu tiên của chị em Hong. (YTN, 2026-01-19) Về lâu đài ở Ý: \"vì đó là cảnh tình cảm lên đến đỉnh điểm, chúng tôi chọn tòa lâu đài cổ có không khí lãng mạn nhất.\" (JoongAng Ilbo, 2026-02-20)",
+      "companies_title": "Đơn vị & dàn diễn viên",
+      "companies": "Đơn vị: Imaginus + Trii Studio + Studio Sot. Giám đốc sản xuất Choi Jin-hee, Kim Jin-yi và Park Joo-yeon; nhà sản xuất Lee Yong-soo và Lee Hyung-young (theo credit phim; xác nhận báo chí chính thống một phần). (Yonhap, 2024-06-27; Cine21, 2024-03-08)",
+      "cast": "Dàn diễn viên chính, xác nhận ngày 27/06/2024: Kim Seon-ho (phiên dịch viên Joo Ho-jin), Go Youn-jung (Cha Mu-hee), Sota Fukushi (Hiro Kurosawa), Lee E-dam (Shin Ji-seon), Choi Woo-sung (Kim Yong-woo). (Yonhap, 2024-06-27) Việc tuyển Sota Fukushi là dấu mốc đầu tiên: anh ký hợp đồng trực tiếp với Trii Studio, được đưa tin là diễn viên Nhật Bản đầu tiên ký trực tiếp với công ty sản xuất Hàn Quốc cho một phim Netflix Hàn Quốc; đây là vai chính phim Hàn đầu tiên của anh, được công ty chủ quản giới thiệu là tuyến ba vai chính. (Cinema Today, 2024-06-27; thông báo chính thức Ken-On, 2024-06-27)",
+      "preparation_title": "Chuẩn bị & ghi hình",
+      "preparation": "Kim Seon-ho chuẩn bị trong bốn tháng trước khi bấm máy, học ngoại ngữ và gặp gỡ các phiên dịch viên thực thụ; trong phim Ho-jin nói sáu ngôn ngữ (Hàn, Anh, Nhật, Trung, Pháp, Ý). (Korea Times, 2026-01-22; Sports Chosun, 2026-01-13)",
+      "filming": "Quá trình ghi hình chính diễn ra từ tháng 6/2024 đến tháng 2/2025 tại Hàn Quốc, Nhật Bản, Canada và Ý. (Các ngày khởi quay/đóng máy cụ thể lưu truyền trên mạng dựa vào nguồn ngoài nhóm chính thống, xem mục Khoảng trống.) Các đơn vị phối hợp theo credit Tập 1: Tổ Nhật Bản JEFFI COMPANY; Tổ Ý Keystone Films và Pinella Productions S.R.L.",
+      "locations_title": "Địa điểm: tóm tắt sản xuất",
+      "locations_summary": "Nhật Bản (lần đầu gặp): Kamakura và Enoshima, TP Fujisawa, gồm tuyến đường sắt Enoden và điểm giao cắt, Đền Goryo, khu Gokurakuji, Cảng Katase. Ghi hình với sự hỗ trợ của Enoden, Sở Cứu hỏa TP Fujisawa và Ủy ban Điện ảnh Shonan Fujisawa. (JoongAng Ilbo, 2026-02-20; Asahi Shimbun, 2026). Canada (bước ngoặt): tổ quay Alberta hoạt động dưới tên Sailor Films Inc. (khoảng 150 người), niêm yết từ 18/08 đến 25/11/2024, bấm máy 23/09–11/10/2024. Các điểm tại Calgary theo cẩm nang Travel Alberta: Lougheed House, Heritage Park, Rotary Park / Crescent Heights, Crossroads Market, cầu Centre Street, đại lộ Stephen. Cảnh nụ hôn đầu quay tại Hồ Quarry, Canmore; ngoài ra còn quay tại Banff (vườn Cascade of Time, cầu đi bộ) và hẻm núi Horseshoe vùng Drumheller. Đoàn phim ghi nhận đã nhìn thấy cực quang hai lần khi quay. (Directors Guild of Canada; Travel Alberta; JoongAng Ilbo, 2026-02-20; Cochrane Eagle, 2024-10-09; Korea Times, 2026-01-30; Sports Chosun, 2026-01-13). Ý (đỉnh cao lãng mạn): bối cảnh lâu đài Tập 1 là phép cắt ghép giữa pháo đài Montalcino (Tuscany) và Civita di Bagnoregio (Lazio) thành một lâu đài hư cấu. Tổ Tuscany quay tại Siena, Montalcino và Florence một tuần vào tháng 11–12/2024. (JoongAng Ilbo, 2026-02-20; Toscana Film Commission, 2025-12-11). Hàn Quốc: sản xuất trong nước tập trung tại Seoul; danh sách điểm quay nội địa chỉ lưu hành ở các nguồn không chính thống (xem Khoảng trống).",
+      "craft_title": "Đội ngũ kỹ thuật & âm nhạc",
+      "craft": "Giám đốc âm nhạc: Choi In-hee, cùng Oh Hye-ju, Lee So-ri, Im Hyun-ji và Kim Hyun-ju; nhà sản xuất OST Ma Ju-hee (MaOSTro), Studio MaumC. Album nhạc phim chính thức (31 ca khúc) phát hành ngày 16/01/2026 (YG PLUS / Netflix Music). Các ca khúc có lời gồm \"Love Language\" (Kim Min-seok), \"Dance Alone\" (Zior Park), \"Daydream\" (Wendy) và \"Someday\" (Siyeon), khớp với danh sách bài hát trong credit cuối Tập 1 (đã kiểm chứng theo luồng). (Bugs, 2026-01-16). Quay phim: Keeha Choi và Kim Young-jin; dựng phim: Kim Hyang-sook theo credit chính thức của phim; chưa tìm thấy bài báo chính thống trích dẫn các vị trí này (xem Khoảng trống). Thiết kế mỹ thuật: chưa thấy ghi nhận ở các nguồn đã kiểm tra."
     },
     "reception": {
-      "title": "",
-      "gate_note": "",
-      "charts_title": "",
+      "title": "Đón nhận",
+      "gate_note": "ĐÃ MỞ CỔNG (2026-11-30): toàn bộ các luồng nghiên cứu cho tựa phim này đã hoàn tất (#21 / #22 / #27 đều status:done), nên dữ liệu đón nhận được phép đưa vào hồ sơ. Nguồn: bài viết Wikipedia về phim (tổng hợp dữ liệu Netflix Tudum và báo chí), tổng kết K-drama 2026 của whats-on-netflix và báo chí chuyên ngành Hàn Quốc.",
+      "charts_title": "Thành tích bảng xếp hạng",
       "charts": [
-        "",
-        "",
-        ""
+        "Phát hành toàn cầu trên Netflix ngày 16/01/2026 trọn mùa. Phim ra mắt ở vị trí #2 bảng xếp hạng Top 10 chương trình không nói tiếng Anh toàn cầu của Netflix trong tuần đầu tiên (ba ngày): 53,2 triệu giờ xem / 4,0 triệu lượt xem, vào Top 10 tại 36 quốc gia; sau đó vươn lên #1 hai tuần liên tiếp (19–25/01 và 26/01–01/02/2026), đạt đỉnh 118 triệu giờ xem / 9,0 triệu lượt xem ở tuần thứ hai, #1 tại 15 quốc gia và Top 10 tại 60 quốc gia. Phim trụ năm tuần trong Top 10 toàn cầu.",
+        "Lũy kế: 271 triệu giờ xem / 20,6 triệu lượt xem trong bảy tuần đầu; trong báo cáo tương tác nửa đầu năm 2026 của Netflix, phim xếp thứ 19 toàn cầu và thứ 2 trong nhóm nội dung Hàn Quốc (28,6 triệu lượt xem / 377,7 triệu giờ xem). Trong các K-drama mới năm 2026, phim nằm trong top 3 về lượt xem và thứ 2 về số giờ xem đối với phim phát hành trọn mùa.",
+        "Mức độ chờ đón trước khi phát hành rất cao: khảo sát ý định xem của Consumer Insight đạt 21%, dẫn đầu với khoảng cách lớn vào ngày trước khi lên sóng."
       ],
-      "reviews_title": "",
-      "reviews": "",
-      "awards_title": "",
-      "awards": "",
-      "afterlife_title": "",
-      "afterlife": ""
+      "reviews_title": "Phản hồi giới phê bình & khán giả",
+      "reviews": "Nhìn chung nhận đánh giá tích cực. Điểm được khen nhiều: chủ đề trung tâm (mỗi người đều có một ngôn ngữ riêng), đạo diễn và quay phim, cùng phản ứng hóa học và diễn xuất của hai diễn viên chính, được xem là vai diễn để đời của cả hai và giúp mở rộng đáng kể lượng khán giả toàn cầu. Điểm bị phê bình nhiều: nhịp phim và sự chao đảo giữa hài lãng mạn và tâm lý nặng, phản ánh rõ trong phản ứng trái chiều của khán giả về tuyến Do Ra-mi, từ \"một cái ôm ấm áp\" đến những góc nhìn khắt khe.",
+      "awards_title": "Giải thưởng & đề cử",
+      "awards": "Đề cử đáng chú ý: Đạo diễn xuất sắc nhất tại Giải Nghệ thuật Baeksang lần thứ 62; Kim Seon-ho được đề cử Nam diễn viên chính xuất sắc nhất tại Blue Dragon Series Awards; cùng nhiều đề cử khác tại KISF Global OTT Awards và Seoul International Drama Awards cho diễn viên và nhạc phim.",
+      "afterlife_title": "Sức sống sau phát sóng",
+      "afterlife": "Netflix Hàn Quốc chọn đây là một trong những IP tiêu biểu nhân kỷ niệm 10 năm tại Hàn Quốc, đưa vào danh sách Best 10 của số đặc biệt Cine21; một ca khúc nhạc phim được trình diễn cùng màn pháo hoa đặc biệt tại Lễ hội Thế giới Seoul (05/09/2026), và hình ảnh phim xuất hiện trên sản phẩm hợp tác cùng Musinsa và GS25. (Các luồng nghiên cứu ghi nhận sự trùng hợp thú vị: nữ chính chưa bao giờ thấy pháo hoa trong phim, nhưng nhạc phim lại vang lên dưới màn pháo hoa thật.)"
     },
     "gaps": {
-      "title": "",
-      "intro": "",
+      "title": "Khoảng trống dữ liệu",
+      "intro": "Những điểm hồ sơ chưa thể xác minh. Đây là các câu hỏi mở, không phải sự thật đã chốt.",
       "items": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Ngày khởi quay và đóng máy chính xác (lưu truyền 15/06/2024 và 05/02/2025) chỉ dựa trên nguồn ngoài nhóm chính thống; mốc tháng 6/2024 đến tháng 2/2025 thống nhất qua nhiều nguồn.",
+        "Không có bảng thời lượng từng tập chính thức từ nguồn chính thống; thời lượng được kiểm chứng từng tập theo luồng nghiên cứu.",
+        "Chưa tìm thấy ghi nhận vị trí thiết kế mỹ thuật ở các nguồn đã kiểm tra.",
+        "Thông tin quay phim và dựng phim lấy từ credit của chính loạt phim; chưa tìm thấy bài báo chính thống trích dẫn.",
+        "Địa điểm quay cảnh cực quang: Hồ Upper Kananaskis hay Hồ Louise, các nguồn chính thống mâu thuẫn nhau và chưa ngã ngũ.",
+        "Ngày quay của tổ Nhật Bản, các điểm tại Ý ngoài Tuscany/Civita (Perugia, Rome) và danh sách điểm quay nội địa Hàn Quốc chỉ dựa vào cẩm nang ngoài nhóm chính thống.",
+        "Chi tiết giai đoạn tạm dừng 2019–2023 (tên dự kiến trung gian, kế hoạch quay ở Trung Quốc) chỉ từ nguồn tóm tắt thứ cấp; việc gắn với tvN năm 2019 và hoãn do COVID có nguồn trực tiếp.",
+        "Không có nguồn chính thống nào công bố kinh phí sản xuất hay danh sách ngôn ngữ phụ đề/lồng tiếng chính thức.",
+        "Một số nguồn xác nhận tồn tại (bài Calgary Herald, hồ sơ DGC, các bài Tudum) được trích theo tiêu đề/ngày tháng nhưng chưa lấy được URL trực tiếp trong lượt rà soát này (bài Herald có tường thu phí)."
       ]
     },
     "aurora": {
-      "title": "",
-      "note": "",
-      "candidate_a": "",
-      "candidate_b": "",
+      "title": "Hồ cực quang: mâu thuẫn chưa ngã ngũ",
+      "note": "JoongAng Ilbo và Calgary Herald đặt cảnh cực quang tại Hồ Upper Kananaskis; danh sách của Korea Times lại ghi Hồ Louise. Cả hai đều thuộc nguồn uy tín nhưng mâu thuẫn nhau; tệp địa điểm giữ cả hai ứng viên kèm gắn cờ. (JoongAng Ilbo, 2026-02-20; Calgary Herald, 2026-01-29; Korea Times, 2026-01-30)",
+      "candidate_a": "Hồ Upper Kananaskis (JoongAng Ilbo, 2026-02-20; Calgary Herald, 2026-01-29)",
+      "candidate_b": "Hồ Louise (Korea Times, 2026-01-30)",
       "status": "unresolved"
     },
     "people": {
-      "title": "",
-      "name": "",
+      "title": "Nhân vật hậu trường: hai biên kịch",
+      "name": "Hong Jung-eun & Hong Mi-ran (chị em Hong)",
       "korean": "홍정은 & 홍미란, 홍자매",
-      "role": "",
-      "who": "",
-      "filmography_title": "",
+      "role": "Biên kịch",
+      "who": "Hai chị em viết kịch bản chung hơn hai thập kỷ; tính đến 2019 họ đã đồng sáng tác 15 năm. Hong Jung-eun từng có ba năm làm biên kịch chương trình giải trí truyền hình. Nhãn sáng tác của họ là Studio Sot, thuộc Imaginus. (Phỏng vấn Korea JoongAng Daily, 2019; Cine21, 2024-03-08)",
+      "filmography_title": "Tác phẩm tiêu biểu (cơ sở dữ liệu Cine21)",
       "filmography": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Cô Nàng Đanh Đá (Sassy Girl Chun-hyang, 2005)",
+        "Cô Em Họ Bất Đắc Dĩ (My Girl, 2005)",
+        "Cặp Đôi Rắc Rối (Couple or Trouble, 2006)",
+        "Hong Gil-dong (2008)",
+        "Cô Nàng Đẹp Trai (You're Beautiful, 2009)",
+        "Bạn Gái Tôi Là Hồ Ly (My Girlfriend Is a Gumiho, 2010)",
+        "Mối Tình Bất Diệt (The Greatest Love, 2011)",
+        "Hoán Đổi Linh Hồn (Big, 2012)",
+        "Mặt Trời Của Chàng Joo (Master's Sun, 2013)",
+        "Cuộc Đời Như Mơ (Warm and Cozy, 2015)",
+        "Hoa Du Ký (A Korean Odyssey, 2017–18)",
+        "Khách Sạn Ma Quái (Hotel del Luna, 2019)",
+        "Hoàn Hồn (Alchemy of Souls, 2022)",
+        "Hoàn Hồn: Ánh Sáng Và Bóng Tối (Alchemy of Souls: Light and Shadow, 2022–23)",
+        "Can This Love Be Translated? (2026)"
       ],
-      "method_title": "",
-      "method": "",
-      "in_this_series_title": "",
-      "in_this_series": ""
+      "method_title": "Phương pháp & chất liệu quen thuộc",
+      "method": "\"Bộ ba hồn ma\" của riêng họ: Bạn Gái Tôi Là Hồ Ly (2010) → Mặt Trời Của Chàng Joo (2013) → Khách Sạn Ma Quái (2019), trong đó Khách Sạn Ma Quái khởi nguồn từ bản nháp đầu tiên của Mặt Trời Của Chàng Joo. (Korea JoongAng Daily, 2019). Hợp tác lâu năm với đạo diễn Park Jun-hwa (đạo diễn Hoàn Hồn), người từng gắn với phiên bản tvN 2019 của Can This Love Be Translated? trước khi dự án tạm dừng và tái khởi động với đạo diễn Yoo Young-eun. (News1 / Newsen, 2019; Cine21, 2024-03-08)",
+      "in_this_series_title": "Trong loạt phim này",
+      "in_this_series": "Can This Love Be Translated? (2026): hồ sơ foundation/can-this-love-be-translated.md (#85); các nghiên cứu #22 (Kể chuyện), #21 (Chuyển động máy quay), #27 (Tấu hài). Thiết kế chủ ý từ Q&A chính thức (YTN, 2026-01-19): tiền đề \"mối quan hệ phụ thuộc mật độ cao\" của phiên dịch viên; Ho-jin viết theo kiểu giao tiếp \"đường thẳng\", Mu-hee theo \"đường cong\"; cấu trúc bốn quốc gia (Kamakura = gặp lần đầu, cực quang Canada = bước ngoặt, Ý = đỉnh cao lãng mạn). Đây là loạt phim Netflix gốc đầu tiên của hai chị em."
     },
     "locations": {
-      "title": "",
-      "intro": "",
-      "conflict_note": ""
+      "title": "Bối cảnh quay",
+      "intro": "18 bối cảnh quay thật trích từ tệp địa điểm hồ sơ nền. Tọa độ đều để trống (null) vì không có nguồn chính thống nào cung cấp và dự án không tự đoán ghim. Liên kết bản đồ là tìm kiếm theo tên địa điểm.",
+      "conflict_note": "Địa điểm quay cảnh cực quang đang có mâu thuẫn giữa các nguồn chính thống (Hồ Upper Kananaskis vs. Hồ Louise) và được giữ nguyên cả hai ứng viên kèm gắn cờ chưa ngã ngũ."
     }
   }
 }
