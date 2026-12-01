@@ -72,60 +72,36 @@
     "title": "Các kiểu chuyển động",
     "types": [
       {
-        "example": "[FROM NOTES] Cảnh phim và mốc thời gian.",
         "id": "static",
+        "group": "locked",
         "title": "Máy tĩnh (static)",
         "what": "Khóa cố định máy quay. Không quay lia ngang (pan), không nghiêng dọc (tilt), không đẩy máy (dolly).",
-        "why": "[FROM NOTES] Tác dụng của khung hình khóa tĩnh trong cảnh này."
+        "why": "",
+        "example": ""
       },
       {
-        "example": "[FROM NOTES] Cảnh phim và mốc thời gian.",
-        "id": "pan",
-        "title": "Quay lia ngang (pan)",
-        "what": "Máy quay xoay trái hoặc phải trên một trục cố định.",
-        "why": "[FROM NOTES] Tác dụng của cú lia ngang (pan) trong cảnh này."
-      },
-      {
-        "example": "[FROM NOTES] Cảnh phim và mốc thời gian.",
-        "id": "tilt",
-        "title": "Quay nghiêng dọc (tilt)",
-        "what": "Máy quay xoay lên hoặc xuống trên một trục cố định.",
-        "why": "[FROM NOTES] Tác dụng của cú nghiêng dọc (tilt) trong cảnh này."
-      },
-      {
-        "example": "[FROM NOTES] Cảnh phim và mốc thời gian.",
         "id": "dolly",
+        "group": "moving",
         "title": "Đẩy máy (dolly / push-in)",
         "what": "Máy quay tiến lại gần hoặc lùi ra xa chủ thể trên đường ray hoặc bánh xe.",
-        "why": "[FROM NOTES] Tác dụng của cú đẩy vào (push-in) hoặc kéo lùi (pull-back) trong cảnh này."
+        "why": "",
+        "example": ""
       },
       {
-        "example": "[FROM NOTES] Cảnh phim và mốc thời gian.",
         "id": "tracking",
+        "group": "moving",
         "title": "Quay bám theo (tracking)",
         "what": "Máy quay di chuyển cùng chủ thể, giữ nguyên khoảng cách và bố cục khung hình.",
-        "why": "[FROM NOTES] Tác dụng của cú quay bám theo (tracking) trong cảnh này."
+        "why": "",
+        "example": ""
       },
       {
-        "example": "[FROM NOTES] Cảnh phim và mốc thời gian.",
-        "id": "handheld",
-        "title": "Cầm tay (handheld)",
-        "what": "Máy quay được cầm trực tiếp bằng tay, thấy rõ độ rung và nhịp thở.",
-        "why": "[FROM NOTES] Tác dụng của cú quay cầm tay (handheld) trong cảnh này."
-      },
-      {
-        "example": "[FROM NOTES] Cảnh phim và mốc thời gian.",
-        "id": "crane",
-        "title": "Cần cẩu / nâng máy (crane / rise)",
-        "what": "Máy quay nâng lên hoặc hạ xuống, thay đổi độ cao và tỉ lệ khung hình.",
-        "why": "[FROM NOTES] Tác dụng của cú nâng lên hoặc hạ xuống trong cảnh này."
-      },
-      {
-        "example": "[FROM NOTES] Cảnh phim và mốc thời gian.",
-        "id": "zoom",
-        "title": "Thu phóng (zoom)",
-        "what": "Thay đổi tiêu cự mà không di chuyển máy quay.",
-        "why": "[FROM NOTES] Tác dụng của cú thu phóng (zoom) trong cảnh này, và điểm khác biệt với đẩy máy (dolly) trong bộ phim này."
+        "id": "aerial",
+        "group": "moving",
+        "title": "",
+        "what": "",
+        "why": "",
+        "example": ""
       }
     ]
   },
@@ -146,27 +122,27 @@
   "notes": {
     "intro": "Ghi chú làm việc, xếp theo thứ tự ghi chép. Giữ câu chữ sát với ghi chú gốc.",
     "items": [
-      "[FROM NOTES] Ghi chú 1.",
-      "[FROM NOTES] Ghi chú 2.",
-      "[FROM NOTES] Ghi chú 3."
+      "",
+      "",
+      ""
     ],
     "title": "Ghi chú"
   },
   "overview": {
-    "body": "[FROM NOTES] Một đoạn văn: phim này nói về điều gì trong một hoặc hai câu, và vì sao chuyển động máy quay của phim đáng để nghiên cứu. Không tự bịa chi tiết cốt truyện ngoài ghi chú.",
+    "body": "",
     "cards": [
       {
-        "body": "[FROM NOTES] Tiền đề phim trong một câu.",
+        "body": "",
         "id": "premise",
         "title": "Tiền đề"
       },
       {
-        "body": "[FROM NOTES] Luận điểm chính mà nghiên cứu này rút ra về chuyển động máy quay trong phim.",
+        "body": "",
         "id": "movement-thesis",
         "title": "Luận điểm chuyển động"
       },
       {
-        "body": "[FROM NOTES] Ba điểm cần chú ý khi xem lại.",
+        "body": "",
         "id": "watch-for",
         "title": "Điểm cần chú ý"
       }
@@ -174,28 +150,28 @@
     "title": "Tổng quan"
   },
   "shots": {
-    "intro": "[FROM NOTES] Giới thiệu ngắn. Mỗi cảnh quay dưới đây cần có dẫn chiếu cảnh từ ghi chú trước khi được tính là đã nghiên cứu.",
+    "intro": "",
     "items": [
       {
         "id": "shot-01",
-        "movement": "[FROM NOTES] Kiểu chuyển động",
-        "reading": "[FROM NOTES] Ý nghĩa của chuyển động trong cảnh quay này.",
-        "scene": "[FROM NOTES] Tập / cảnh / mốc thời gian",
-        "title": "[FROM NOTES] Tiêu đề cảnh quay 1"
+        "movement": "",
+        "reading": "",
+        "scene": "",
+        "title": ""
       },
       {
         "id": "shot-02",
-        "movement": "[FROM NOTES] Kiểu chuyển động",
-        "reading": "[FROM NOTES] Ý nghĩa của chuyển động trong cảnh quay này.",
-        "scene": "[FROM NOTES] Tập / cảnh / mốc thời gian",
-        "title": "[FROM NOTES] Tiêu đề cảnh quay 2"
+        "movement": "",
+        "reading": "",
+        "scene": "",
+        "title": ""
       },
       {
         "id": "shot-03",
-        "movement": "[FROM NOTES] Kiểu chuyển động",
-        "reading": "[FROM NOTES] Ý nghĩa của chuyển động trong cảnh quay này.",
-        "scene": "[FROM NOTES] Tập / cảnh / mốc thời gian",
-        "title": "[FROM NOTES] Tiêu đề cảnh quay 3"
+        "movement": "",
+        "reading": "",
+        "scene": "",
+        "title": ""
       }
     ],
     "title": "Các cảnh quay cần nghiên cứu"

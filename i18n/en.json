@@ -1,7 +1,7 @@
 {
   "_meta": {
     "locale": "en",
-    "note": "English is the source of truth. Vietnamese is generated from this file. Do not change keys. Content marked [FROM NOTES] must be filled from the repo notes once the clone is approved, not invented.",
+    "note": "English is the source of truth. Vietnamese is generated from this file. Do not change keys. Scaffold placeholders were filled from the repo notes in v12; movement types without a verified scene in the notes were removed, not invented.",
     "source": "film-craft-lab/camera-movement/notes, Can This Love Be Translated case study",
     "status": "complete-en-source, with episodes/scenes/places/stills sections from the real notes"
   },
@@ -72,60 +72,36 @@
     "title": "Movement types",
     "types": [
       {
-        "example": "[FROM NOTES] Scene and timestamp.",
         "id": "static",
+        "group": "locked",
         "title": "Static",
         "what": "Camera locked off. No pan, tilt, or dolly.",
-        "why": "[FROM NOTES] What a locked frame does here."
+        "why": "A locked frame makes the actors do the moving — and makes duration the argument: the hold, not the move, carries the feeling. The series spends time instead of movement, holding locked frames past comfort on faces, on listening, on a hand deciding whether to land.",
+        "example": "Ep 10, 51:30 — the booth restored: a 98-second listening close-up inside locked coverage (scene ctlt-ep10-5130-booth)."
       },
       {
-        "example": "[FROM NOTES] Scene and timestamp.",
-        "id": "pan",
-        "title": "Pan",
-        "what": "Camera rotates left or right on a fixed axis.",
-        "why": "[FROM NOTES] What a pan does here."
-      },
-      {
-        "example": "[FROM NOTES] Scene and timestamp.",
-        "id": "tilt",
-        "title": "Tilt",
-        "what": "Camera rotates up or down on a fixed axis.",
-        "why": "[FROM NOTES] What a tilt does here."
-      },
-      {
-        "example": "[FROM NOTES] Scene and timestamp.",
         "id": "dolly",
+        "group": "moving",
         "title": "Dolly / push-in",
         "what": "Camera moves toward or away from the subject on a track or wheels.",
-        "why": "[FROM NOTES] What a push-in or pull-back does here."
+        "why": "The push-in is the camera learning to lean: after three episodes of cutting to faces, the singles begin, gently, to lean in — a new habit, spent only on singles, never on the shared frame.",
+        "example": "Ep 3, 33:51 — the terrace coverage: slow push-ins on his singles (34:08→34:18) and hers (37:39→37:48) inside an otherwise locked wide (scene ctlt-ep03-3351-terrace-coverage)."
       },
       {
-        "example": "[FROM NOTES] Scene and timestamp.",
         "id": "tracking",
+        "group": "moving",
         "title": "Tracking",
         "what": "Camera moves with a subject, holding distance and framing.",
-        "why": "[FROM NOTES] What tracking does here."
+        "why": "The series hoards movement and spends it on togetherness: the track arrives only when the leads walk side by side in a shared direction — the movement budget, saved across three episodes, finally spent on two people walking together.",
+        "example": "Ep 3, 48:08 — the palace-wall walk: the camera walks with them, the series' first track, spent on togetherness (scene ctlt-ep03-4813-palace-wall-track)."
       },
       {
-        "example": "[FROM NOTES] Scene and timestamp.",
-        "id": "handheld",
-        "title": "Handheld",
-        "what": "Camera carried by hand, with visible shake and breathing.",
-        "why": "[FROM NOTES] What handheld does here."
-      },
-      {
-        "example": "[FROM NOTES] Scene and timestamp.",
-        "id": "crane",
-        "title": "Crane / rise",
-        "what": "Camera rises or falls, changing height and scale.",
-        "why": "[FROM NOTES] What a rise or fall does here."
-      },
-      {
-        "example": "[FROM NOTES] Scene and timestamp.",
-        "id": "zoom",
-        "title": "Zoom",
-        "what": "Focal length changes without moving the camera.",
-        "why": "[FROM NOTES] What a zoom does here, and how it differs from a dolly in this title."
+        "id": "aerial",
+        "group": "moving",
+        "title": "Aerial drift",
+        "what": "A slow drift from above — an aerial rig descending and pushing forward over a place.",
+        "why": "The place gets the moving shot, not the people: Civita's entrance drifts, Banff's descends — and Siena's, by contrast, sits still and lets her move inside it.",
+        "example": "Ep 1, 0:53 — the Civita aerial: a slow drift over the bridge to Civita di Bagnoregio, the episode's only verified move in its first half hour (scene ctlt-ep01-0053-civita-aerial-drift)."
       }
     ]
   },
@@ -146,27 +122,27 @@
   "notes": {
     "intro": "Working notes, in the order they were taken. Keep the wording close to the source notes.",
     "items": [
-      "[FROM NOTES] Note 1.",
-      "[FROM NOTES] Note 2.",
-      "[FROM NOTES] Note 3."
+      "Series census, final: two fades (Ep 1 and Ep 12 — both spent on a self going dark), one superimposition (Ep 5), zero dissolves in twelve episodes.",
+      "Focus never racks inside a shot anywhere in the pass — emphasis moves by cut, and the sharp plane is given to the watcher, not the watched (Ep 5, 5:26).",
+      "The film-within (Ep 7) does not move differently: every sampled setup is locked and every join a hard cut, in the film material and the outer series alike."
     ],
     "title": "Notes"
   },
   "overview": {
-    "body": "[FROM NOTES] One paragraph: what this title is about, in one or two sentences, and why its camera movement is worth studying. Do not invent plot details beyond the notes.",
+    "body": "Can This Love Be Translated? is a Netflix romance about Joo Ho-jin, a professional interpreter, and Cha Mu-hee, the woman he interprets for — a story about mediation, told across Korea, Japan, Canada and Italy. Its camera is worth studying because it almost never moves: it locks off, holds, and lets focus change by cut, so meaning arrives the way translation does — late, and through someone else's position in the frame.",
     "cards": [
       {
-        "body": "[FROM NOTES] Premise in one sentence.",
+        "body": "A professional interpreter who speaks six languages falls for the woman he interprets for, and the series follows them across Korea, Japan, Canada and Italy.",
         "id": "premise",
         "title": "Premise"
       },
       {
-        "body": "[FROM NOTES] The one claim this case study makes about movement in this title.",
+        "body": "The camera is locked, and focus changes by cut. Across twelve episodes there are two fades, one superimposition and zero dissolves — and verified camera movement appears in only five episodes (1, 3, 5, 9 and 10).",
         "id": "movement-thesis",
         "title": "Movement thesis"
       },
       {
-        "body": "[FROM NOTES] Three things to watch for on a rewatch.",
+        "body": "1) The opening Civita aerial (Ep 1, 0:53) — the series' only verified move in the first half hour, spent on place, not people. 2) The palace-wall track (Ep 3, 48:08) — the first track in the series, spent on the leads walking side by side. 3) The envoy's monologue (Ep 11, 41:12–50:00) — one locked close-up, eyes closed, held at least 8:48, the series' longest hold.",
         "id": "watch-for",
         "title": "Watch for"
       }
@@ -174,28 +150,28 @@
     "title": "Overview"
   },
   "shots": {
-    "intro": "[FROM NOTES] Short intro. Each shot below needs a scene reference from the notes before it counts as studied.",
+    "intro": "Three shots that carry the series' grammar: one drift, one track, one hold — each with its scene reference from the notes.",
     "items": [
       {
         "id": "shot-01",
-        "movement": "[FROM NOTES] Movement type",
-        "reading": "[FROM NOTES] What the movement means in this shot.",
-        "scene": "[FROM NOTES] Episode / scene / timestamp",
-        "title": "[FROM NOTES] Shot 1 title"
+        "title": "The Civita aerial",
+        "scene": "Ep 1 · 0:53–1:22 · scene ctlt-ep01-0053-civita-aerial-drift",
+        "movement": "Slow aerial drift",
+        "reading": "The series spends its one move in the first half hour on place, not people — the postcard breathes before the workplace is revealed."
       },
       {
         "id": "shot-02",
-        "movement": "[FROM NOTES] Movement type",
-        "reading": "[FROM NOTES] What the movement means in this shot.",
-        "scene": "[FROM NOTES] Episode / scene / timestamp",
-        "title": "[FROM NOTES] Shot 2 title"
+        "title": "The palace-wall track",
+        "scene": "Ep 3 · 48:08–52:02 · scene ctlt-ep03-4813-palace-wall-track",
+        "movement": "Tracking (lateral, then backward)",
+        "reading": "The first track in the series, spent on the leads walking side by side in a shared direction — movement is hoarded for togetherness."
       },
       {
         "id": "shot-03",
-        "movement": "[FROM NOTES] Movement type",
-        "reading": "[FROM NOTES] What the movement means in this shot.",
-        "scene": "[FROM NOTES] Episode / scene / timestamp",
-        "title": "[FROM NOTES] Shot 3 title"
+        "title": "The monologue hold",
+        "scene": "Ep 11 · 41:12–50:00 · scene ctlt-ep11-4112-monologue",
+        "movement": "Locked close-up",
+        "reading": "One locked close-up, eyes closed, held at least 8:48 — the series' longest hold, spent on a speech, not a move."
       }
     ],
     "title": "Shots to study"
