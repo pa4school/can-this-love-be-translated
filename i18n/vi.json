@@ -140,7 +140,8 @@
     "maps": "Bản đồ",
     "scenes": "Cảnh phim",
     "episodes": "Các tập",
-    "stills": "Ảnh trích xuất"
+    "stills": "Ảnh trích xuất",
+    "foundation": ""
   },
   "notes": {
     "intro": "Ghi chú làm việc, xếp theo thứ tự ghi chép. Giữ câu chữ sát với ghi chú gốc.",
@@ -225,7 +226,12 @@
     "schematicNote": "Mục lục địa điểm dạng sơ đồ, không theo tỉ lệ. Không vẽ bản đồ thế giới, không tự bịa địa lý.",
     "coverage": "Độ phủ dữ liệu",
     "scenesCount": "Cảnh phim",
-    "stillsCount": "Ảnh trích xuất"
+    "stillsCount": "Ảnh trích xuất",
+    "foundationDetail": "",
+    "featuredStills": "",
+    "allStills": "",
+    "noSceneStill": "",
+    "formatNote": ""
   },
   "places": {
     "title": "Địa điểm và Bản đồ",
@@ -491,6 +497,384 @@
         "coordinates": null,
         "region_group": "Hàn Quốc",
         "label": "Sông Hàn"
+      },
+      {
+        "id": "f-enoshima",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [
+          1
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "江の島・片瀬漁港",
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Katase%20Port%20Enoshima%20Fujisawa",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-kamakura",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [
+          1
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "御霊神社・極楽寺",
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Goryo%20Shrine%20Kamakura",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-tokyo-opera-city-galleria",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [
+          1
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "東京オペラシティ",
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Opera%20City",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-civita-di-bagnoregio",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [
+          1
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Civita%20di%20Bagnoregio",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-montalcino-fortress-fortezza-di-montalcino",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [
+          1
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "Fortezza di Montalcino",
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Fortezza%20di%20Montalcino",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-siena-and-florence-tuscany-unit",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "unverified",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Siena%20Italy",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-lougheed-house",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Lougheed%20House%20Calgary",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-heritage-park-historical-village",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Heritage%20Park%20Calgary",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-rotary-park-mt-pleasant-viewpoint-crescent-heights",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Rotary%20Park%20Crescent%20Heights%20Calgary",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-quarry-lake-canmore",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Quarry%20Lake%20Canmore",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-banff",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Cascade%20of%20Time%20Garden%20Banff",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-horseshoe-canyon-drumheller-badlands",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Horseshoe%20Canyon%20Drumheller",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-upper-kananaskis-lake",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "unverified",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Upper%20Kananaskis%20Lake",
+        "conflict": true,
+        "spoiler": true
+      },
+      {
+        "id": "f-lake-louise",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "unverified",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Lake%20Louise%20Alberta",
+        "conflict": true,
+        "spoiler": true
+      },
+      {
+        "id": "f-lotte-world-aquarium",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [
+          12
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "롯데월드 아쿠아리움",
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Lotte%20World%20Aquarium%20Seoul",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-88-grilled-fish-88",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [
+          12
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "88생선구이",
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=88%EC%83%9D%EC%84%A0%EA%B5%AC%EC%9D%B4",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-aloha-boxing-gym",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [
+          12
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "알로하복싱짐",
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Aloha%20Boxing%20Gym%20Korea",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-the-dark-sky-observatory-finale",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "filming-location",
+        "description": "",
+        "episodes": [
+          12
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "천문대",
+        "marker": null,
+        "marker_color": null,
+        "icon": "pin",
+        "status": "open",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=dark%20sky%20observatory%20Korea",
+        "conflict": false,
+        "spoiler": false
       }
     ],
     "walks": [
@@ -4224,8 +4608,8 @@
   },
   "stills": {
     "title": "Ảnh trích xuất thật",
-    "intro": "25 ảnh trích xuất thật được tuyển chọn từ ghi chú (2 ảnh mỗi tập, kèm một bảng tổng hợp khung hình). Tải từ kho lưu trữ qua GitHub API. Đường dẫn kho riêng tư không mở công khai được nên trang dùng bản sao lưu cục bộ.",
-    "source_note": "Nguồn: phuanh004/film-craft-lab, camera-movement/notes/can-this-love-be-translated/stills/. Lưu ý: chỉ ảnh của tập 1 và tập 2 là PNG thật. Các tệp còn lại là dữ liệu JPEG mang đuôi .png trong kho lưu trữ.",
+    "intro": "",
+    "source_note": "",
     "items": [
       {
         "file": "ep01-0110-civita-bridge.png",
@@ -4237,6 +4621,71 @@
         "local_path": "assets/real-stills/ep01-0110-civita-bridge.png"
       },
       {
+        "file": "ep01-0232-control-truck.png",
+        "episode": 1,
+        "scene_id": null,
+        "timestamp_start": "0:02:32",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep01-0232-control-truck.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep01-0826-japan-card.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-0826-tokyo-card-cut",
+        "timestamp_start": "0:08:26",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep01-0826-japan-card.png"
+      },
+      {
+        "file": "ep01-1834-first-twoshot.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-1650-counter-twoshot-locked",
+        "timestamp_start": "0:16:50",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep01-1834-first-twoshot.png"
+      },
+      {
+        "file": "ep01-2715-threeway.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-2717-threeway-between",
+        "timestamp_start": "0:27:17",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep01-2715-threeway.png"
+      },
+      {
+        "file": "ep01-3128-embrace.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-3145-embrace-shielding",
+        "timestamp_start": "0:31:45",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep01-3128-embrace.png"
+      },
+      {
+        "file": "ep01-4213-bench-fuji.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-4215-bench-wide-brief",
+        "timestamp_start": "0:42:15",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep01-4213-bench-fuji.png"
+      },
+      {
+        "file": "ep01-5234-wire.png",
+        "episode": 1,
+        "scene_id": null,
+        "timestamp_start": "0:52:34",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep01-5234-wire.png",
+        "beat_source": "filename"
+      },
+      {
         "file": "ep01-5315-fall-closeup.png",
         "episode": 1,
         "scene_id": "ctlt-ep01-5201-fall-coverage",
@@ -4244,6 +4693,34 @@
         "beat": "Biến cố được quay thành từng mảnh, còn khoảnh khắc xảy ra bị giấu đi.",
         "format": "png",
         "local_path": "assets/real-stills/ep01-5315-fall-closeup.png"
+      },
+      {
+        "file": "ep01-5646-red-glass.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-5648-red-glass-and-final",
+        "timestamp_start": "0:56:48",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep01-5646-red-glass.png"
+      },
+      {
+        "file": "ep01-5659-fan-messages.png",
+        "episode": 1,
+        "scene_id": null,
+        "timestamp_start": "0:56:59",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep01-5659-fan-messages.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep01-5715-title-card.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-5718-credits-static-cards",
+        "timestamp_start": "0:57:18",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep01-5715-title-card.png"
       },
       {
         "file": "ep02-0024-airport-trolley.png",
@@ -4255,6 +4732,80 @@
         "local_path": "assets/real-stills/ep02-0024-airport-trolley.png"
       },
       {
+        "file": "ep02-0118-shop-glass.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-0118-glass-flash",
+        "timestamp_start": "0:01:18",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep02-0118-shop-glass.png"
+      },
+      {
+        "file": "ep02-0355-post-closeup.png",
+        "episode": 2,
+        "scene_id": null,
+        "timestamp_start": "0:03:55",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep02-0355-post-closeup.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep02-0533-neon-alley.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-0537-alley-stare",
+        "timestamp_start": "0:03:34",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep02-0533-neon-alley.png"
+      },
+      {
+        "file": "ep02-0841-dressing-room.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-0845-dressing-room-correction",
+        "timestamp_start": "0:08:45",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep02-0841-dressing-room.png"
+      },
+      {
+        "file": "ep02-1500-bar-post.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-1505-bar-overlay-take",
+        "timestamp_start": "0:15:05",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep02-1500-bar-post.png"
+      },
+      {
+        "file": "ep02-1729-photoshoot.png",
+        "episode": 2,
+        "scene_id": null,
+        "timestamp_start": "0:17:29",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep02-1729-photoshoot.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep02-2804-interview-set.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-2538-interview-absence",
+        "timestamp_start": "0:25:38",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep02-2804-interview-set.png"
+      },
+      {
+        "file": "ep02-3203-dinner.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-3405-her-held-closeup",
+        "timestamp_start": "0:34:05",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep02-3203-dinner.png"
+      },
+      {
         "file": "ep02-3309-phone-hands.png",
         "episode": 2,
         "scene_id": "ctlt-ep02-3309-lean-in-locked",
@@ -4262,6 +4813,51 @@
         "beat": "Khoảng cách gần nhất của loạt phim đến từ cú nghiêng người của diễn viên trong khung máy khóa tĩnh.",
         "format": "png",
         "local_path": "assets/real-stills/ep02-3309-phone-hands.png"
+      },
+      {
+        "file": "ep02-3514-reaching-hand.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-3514-reaching-hand",
+        "timestamp_start": "0:35:14",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep02-3514-reaching-hand.png"
+      },
+      {
+        "file": "ep02-3804-hospital.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-3716-ward-frame",
+        "timestamp_start": "0:37:16",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep02-3804-hospital.png"
+      },
+      {
+        "file": "ep02-4526-night-street.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-4606-night-street-holds",
+        "timestamp_start": "0:45:46",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep02-4526-night-street.png"
+      },
+      {
+        "file": "ep02-6153-standoff.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-6153-standoff",
+        "timestamp_start": "1:01:53",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep02-6153-standoff.png"
+      },
+      {
+        "file": "ep02-6315-final-profile.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-6311-final-profile",
+        "timestamp_start": "1:02:15",
+        "beat": "",
+        "format": "png",
+        "local_path": "assets/real-stills/ep02-6315-final-profile.png"
       },
       {
         "file": "ep03-0000-red-carpet-wide.png",
@@ -4273,6 +4869,25 @@
         "local_path": "assets/real-stills/ep03-0000-red-carpet-wide.png"
       },
       {
+        "file": "ep03-0506-checkerboard.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-0504-checkerboard-hold",
+        "timestamp_start": "0:05:04",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep03-0506-checkerboard.png"
+      },
+      {
+        "file": "ep03-0816-leather-jacket.png",
+        "episode": 3,
+        "scene_id": null,
+        "timestamp_start": "0:08:16",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep03-0816-leather-jacket.png",
+        "beat_source": "filename"
+      },
+      {
         "file": "ep03-1122-confession.png",
         "episode": 3,
         "scene_id": "ctlt-ep03-0810-confession-coverage",
@@ -4280,6 +4895,116 @@
         "beat": "Người nghe không có cận cảnh đơn: chỉ có hình mờ, toàn cảnh hoặc ký ức.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep03-1122-confession.png"
+      },
+      {
+        "file": "ep03-1433-night-street.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-1146-vending-return",
+        "timestamp_start": "0:11:46",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep03-1433-night-street.png"
+      },
+      {
+        "file": "ep03-1742-look-back.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-1646-look-back-alternation",
+        "timestamp_start": "0:16:46",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep03-1742-look-back.png"
+      },
+      {
+        "file": "ep03-2054-meeting.png",
+        "episode": 3,
+        "scene_id": null,
+        "timestamp_start": "0:20:54",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep03-2054-meeting.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep03-2658-between.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-2644-between-returns",
+        "timestamp_start": "0:26:44",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep03-2658-between.png"
+      },
+      {
+        "file": "ep03-3004-viewfinder.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-3004-viewfinder",
+        "timestamp_start": "0:30:04",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep03-3004-viewfinder.png"
+      },
+      {
+        "file": "ep03-3310-verdict.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-3313-verdict-alternation",
+        "timestamp_start": "0:32:53",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep03-3310-verdict.png"
+      },
+      {
+        "file": "ep03-3617-terrace.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-3351-terrace-coverage",
+        "timestamp_start": "0:33:51",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep03-3617-terrace.png"
+      },
+      {
+        "file": "ep03-4237-corridor.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-4040-elevator-collapse",
+        "timestamp_start": "0:39:27",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep03-4237-corridor.png"
+      },
+      {
+        "file": "ep03-4548-younghwan-study.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-4303-younghwan-study",
+        "timestamp_start": "0:43:03",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep03-4548-younghwan-study.png"
+      },
+      {
+        "file": "ep03-4854-palace-wall.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-4813-palace-wall-track",
+        "timestamp_start": "0:48:08",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep03-4854-palace-wall.png"
+      },
+      {
+        "file": "ep03-5301-final-closeup.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-5257-ending-aurora",
+        "timestamp_start": "0:52:02",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep03-5301-final-closeup.png"
+      },
+      {
+        "file": "ep03-5353-title-card.png",
+        "episode": 3,
+        "scene_id": null,
+        "timestamp_start": "0:53:53",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep03-5353-title-card.png",
+        "beat_source": "filename"
       },
       {
         "file": "ep04-0013-interview-muhee.png",
@@ -4291,6 +5016,81 @@
         "local_path": "assets/real-stills/ep04-0013-interview-muhee.png"
       },
       {
+        "file": "ep04-0031-banff-walk.png",
+        "episode": 4,
+        "scene_id": "ctlt-ep04-0218-banff-aerial",
+        "timestamp_start": "0:02:11",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep04-0031-banff-walk.png"
+      },
+      {
+        "file": "ep04-0035-interview-hojin.png",
+        "episode": 4,
+        "scene_id": null,
+        "timestamp_start": "0:00:35",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep04-0035-interview-hojin.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep04-10034-lounge.png",
+        "episode": 4,
+        "scene_id": null,
+        "timestamp_start": "1:00:34",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep04-10034-lounge.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep04-10136-hiro-robe.png",
+        "episode": 4,
+        "scene_id": "ctlt-ep04-6124-hiro-room-focus",
+        "timestamp_start": "1:01:24",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep04-10136-hiro-robe.png"
+      },
+      {
+        "file": "ep04-1026-listening.png",
+        "episode": 4,
+        "scene_id": "ctlt-ep04-0740-filter-closeup-return",
+        "timestamp_start": "0:07:09",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep04-1026-listening.png"
+      },
+      {
+        "file": "ep04-10303-interview-gesture.png",
+        "episode": 4,
+        "scene_id": null,
+        "timestamp_start": "1:03:03",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep04-10303-interview-gesture.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep04-10417-final-shot.png",
+        "episode": 4,
+        "scene_id": "ctlt-ep04-6410-final-shot-depth",
+        "timestamp_start": "1:04:10",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep04-10417-final-shot.png"
+      },
+      {
+        "file": "ep04-2046-night-twoshot.png",
+        "episode": 4,
+        "scene_id": "ctlt-ep04-2042-night-conversation",
+        "timestamp_start": "0:20:42",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep04-2046-night-twoshot.png"
+      },
+      {
         "file": "ep04-3104-control-room.png",
         "episode": 4,
         "scene_id": "ctlt-ep04-2635-control-room",
@@ -4298,6 +5098,34 @@
         "beat": "Lắng nghe như một công việc: chiếc bàn, tai nghe và cả bức tường hình ảnh của cô.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep04-3104-control-room.png"
+      },
+      {
+        "file": "ep04-4031-candy-shop.png",
+        "episode": 4,
+        "scene_id": null,
+        "timestamp_start": "0:40:31",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep04-4031-candy-shop.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep04-5059-interview-soft.png",
+        "episode": 4,
+        "scene_id": "ctlt-ep04-5059-insert-not-observed",
+        "timestamp_start": "0:50:41",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep04-5059-interview-soft.png"
+      },
+      {
+        "file": "ep05-0000-clover.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-0541-clover-macro",
+        "timestamp_start": "0:05:41",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep05-0000-clover.png"
       },
       {
         "file": "ep05-0159-split-screen.png",
@@ -4309,6 +5137,79 @@
         "local_path": "assets/real-stills/ep05-0159-split-screen.png"
       },
       {
+        "file": "ep05-0524-park-clover.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-0340-park-walk-track",
+        "timestamp_start": "0:03:38",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep05-0524-park-clover.png"
+      },
+      {
+        "file": "ep05-0616-confessional.png",
+        "episode": 5,
+        "scene_id": null,
+        "timestamp_start": "0:06:16",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep05-0616-confessional.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep05-0806-lobby.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-0715-lobby-medium",
+        "timestamp_start": "0:07:15",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep05-0806-lobby.png"
+      },
+      {
+        "file": "ep05-1849-sleeping.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-1838-sleeping-beat",
+        "timestamp_start": "0:18:38",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep05-1849-sleeping.png"
+      },
+      {
+        "file": "ep05-2125-diner.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-2055-diner-coverage",
+        "timestamp_start": "0:20:55",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep05-2125-diner.png"
+      },
+      {
+        "file": "ep05-3118-calgary-street.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-3123-calgary-street",
+        "timestamp_start": "0:31:18",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep05-3118-calgary-street.png"
+      },
+      {
+        "file": "ep05-4518-reflection.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-4515-reflection-insert",
+        "timestamp_start": "0:45:15",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep05-4518-reflection.png"
+      },
+      {
+        "file": "ep05-5307-papago.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-5307-papago-ecu",
+        "timestamp_start": "0:52:55",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep05-5307-papago.png"
+      },
+      {
         "file": "ep05-5533-aurora.png",
         "episode": 5,
         "scene_id": "ctlt-ep05-5531-aurora-locked",
@@ -4316,6 +5217,62 @@
         "beat": "Điểm đến hẹn ước, được ngắm nhìn từ sự đứng yên.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep05-5533-aurora.png"
+      },
+      {
+        "file": "ep05-5638-hands.png",
+        "episode": 5,
+        "scene_id": null,
+        "timestamp_start": "0:56:38",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep05-5638-hands.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep05-5743-sleeping-return.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-5743-sleeping-return",
+        "timestamp_start": "0:57:43",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep05-5743-sleeping-return.png"
+      },
+      {
+        "file": "ep05-5835-lake-wide.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-5938-double-exposure",
+        "timestamp_start": "0:59:38",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep05-5835-lake-wide.png"
+      },
+      {
+        "file": "ep05-5930-lake-alone.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-5827-lake-wide-returns",
+        "timestamp_start": "0:58:27",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep05-5930-lake-alone.png"
+      },
+      {
+        "file": "ep05-6047-final-shot.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-6025-final-shot-cut-to-black",
+        "timestamp_start": "1:00:25",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep05-6047-final-shot.png"
+      },
+      {
+        "file": "ep06-0012-aurora-wide.png",
+        "episode": 6,
+        "scene_id": null,
+        "timestamp_start": "0:00:12",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep06-0012-aurora-wide.png",
+        "beat_source": "filename"
       },
       {
         "file": "ep06-0043-face-to-face.png",
@@ -4327,6 +5284,90 @@
         "local_path": "assets/real-stills/ep06-0043-face-to-face.png"
       },
       {
+        "file": "ep06-0428-cabin-doorway.png",
+        "episode": 6,
+        "scene_id": null,
+        "timestamp_start": "0:04:28",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep06-0428-cabin-doorway.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep06-0940-camera-figure.png",
+        "episode": 6,
+        "scene_id": null,
+        "timestamp_start": "0:09:40",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep06-0940-camera-figure.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep06-10023-concert.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-5944-concert",
+        "timestamp_start": "0:58:51",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep06-10023-concert.png"
+      },
+      {
+        "file": "ep06-10347-final-embrace.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-6347-final-shot-flystream",
+        "timestamp_start": "1:03:30",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep06-10347-final-embrace.png"
+      },
+      {
+        "file": "ep06-1451-on-set.png",
+        "episode": 6,
+        "scene_id": null,
+        "timestamp_start": "0:14:51",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep06-1451-on-set.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep06-1939-lake-profile.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-1619-walks-locked",
+        "timestamp_start": "0:16:19",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep06-1939-lake-profile.png"
+      },
+      {
+        "file": "ep06-2011-pub-contact.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-2013-pub-contact",
+        "timestamp_start": "0:20:07",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep06-2011-pub-contact.png"
+      },
+      {
+        "file": "ep06-2522-fairy-lights.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-2457-listening-closeup",
+        "timestamp_start": "0:24:57",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep06-2522-fairy-lights.png"
+      },
+      {
+        "file": "ep06-3044-bedroom.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-3052-bedroom-alone",
+        "timestamp_start": "0:28:30",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep06-3044-bedroom.png"
+      },
+      {
         "file": "ep06-3603-car-ecu.png",
         "episode": 6,
         "scene_id": "ctlt-ep06-3505-car-closeups",
@@ -4334,6 +5375,33 @@
         "beat": "Giữ lâu trên người cầm lái, chỉ chèn ngắn lên người ngồi cạnh.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep06-3603-car-ecu.png"
+      },
+      {
+        "file": "ep06-4115-airport-seat.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-4109-airport-seat",
+        "timestamp_start": "0:41:09",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep06-4115-airport-seat.png"
+      },
+      {
+        "file": "ep06-4626-theatre.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-4609-theatre",
+        "timestamp_start": "0:45:35",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep06-4626-theatre.png"
+      },
+      {
+        "file": "ep06-5136-autumn.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-4824-crosswalk-farewell",
+        "timestamp_start": "0:48:24",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep06-5136-autumn.png"
       },
       {
         "file": "ep07-0047-pub.png",
@@ -4345,6 +5413,51 @@
         "local_path": "assets/real-stills/ep07-0047-pub.png"
       },
       {
+        "file": "ep07-0124-living-room.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-0131-vigil-wide",
+        "timestamp_start": "0:01:31",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep07-0124-living-room.png"
+      },
+      {
+        "file": "ep07-0652-head-back.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-0651-head-back",
+        "timestamp_start": "0:05:10",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep07-0652-head-back.png"
+      },
+      {
+        "file": "ep07-10019-edit-room.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-0100-edit-room",
+        "timestamp_start": "1:00:19",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep07-10019-edit-room.png"
+      },
+      {
+        "file": "ep07-10104-jar.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-0103-jar",
+        "timestamp_start": "1:01:03",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep07-10104-jar.png"
+      },
+      {
+        "file": "ep07-10419-film-frame.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-0104-film-within",
+        "timestamp_start": "1:00:39",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep07-10419-film-frame.png"
+      },
+      {
         "file": "ep07-1104-concert.png",
         "episode": 7,
         "scene_id": "ctlt-ep07-1109-concert-substitution",
@@ -4352,6 +5465,70 @@
         "beat": "Sự thay thế, và hai người cùng trong một khán phòng nhưng ở hai khung hình riêng biệt.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep07-1104-concert.png"
+      },
+      {
+        "file": "ep07-1823-concert-muhee.png",
+        "episode": 7,
+        "scene_id": null,
+        "timestamp_start": "0:18:23",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep07-1823-concert-muhee.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep07-2501-kitchen.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-2506-kitchen-ots",
+        "timestamp_start": "0:25:06",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep07-2501-kitchen.png"
+      },
+      {
+        "file": "ep07-3154-stairs.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-3201-stairs-descent",
+        "timestamp_start": "0:32:01",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep07-3154-stairs.png"
+      },
+      {
+        "file": "ep07-3654-book.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-3653-book",
+        "timestamp_start": "0:36:53",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep07-3654-book.png"
+      },
+      {
+        "file": "ep07-4722-gift.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-4725-gift-wide",
+        "timestamp_start": "0:47:23",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep07-4722-gift.png"
+      },
+      {
+        "file": "ep07-5207-doorway.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-5152-doorway-unobserved",
+        "timestamp_start": "0:51:52",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep07-5207-doorway.png"
+      },
+      {
+        "file": "ep07-5710-photo-shoot.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-5712-photo-shoot",
+        "timestamp_start": "0:56:58",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep07-5710-photo-shoot.png"
       },
       {
         "file": "ep08-0000-church.png",
@@ -4363,6 +5540,15 @@
         "local_path": "assets/real-stills/ep08-0000-church.png"
       },
       {
+        "file": "ep08-0500-confrontation.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-0502-confrontation",
+        "timestamp_start": "5:02",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep08-0500-confrontation.png"
+      },
+      {
         "file": "ep08-0910-night-street.png",
         "episode": 8,
         "scene_id": "ctlt-ep08-0906-night-street",
@@ -4370,6 +5556,79 @@
         "beat": "Con phố đêm: cái ngoái nhìn qua vai của anh, cận cảnh lắng nghe của cô, một cảnh đôi, rồi tách ra các cảnh đơn khóa tĩnh.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep08-0910-night-street.png"
+      },
+      {
+        "file": "ep08-1923-cafe.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-1955-cafe",
+        "timestamp_start": "19:55",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep08-1923-cafe.png"
+      },
+      {
+        "file": "ep08-2425-closeup.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-2609-close-your-eyes",
+        "timestamp_start": "26:09",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep08-2425-closeup.png"
+      },
+      {
+        "file": "ep08-3515-restaurant.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-3524-third-meal",
+        "timestamp_start": "34:44",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep08-3515-restaurant.png"
+      },
+      {
+        "file": "ep08-4020-siena-terrace.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-4048-italy-enters",
+        "timestamp_start": "40:28",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep08-4020-siena-terrace.png"
+      },
+      {
+        "file": "ep08-4835-lounge.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-4900-lounge",
+        "timestamp_start": "48:41",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep08-4835-lounge.png"
+      },
+      {
+        "file": "ep08-5350-pizza-steps.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-5355-steps",
+        "timestamp_start": "53:55",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep08-5350-pizza-steps.png"
+      },
+      {
+        "file": "ep08-5905-piazza.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-5913-piazza-bell",
+        "timestamp_start": "59:09",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep08-5905-piazza.png"
+      },
+      {
+        "file": "ep09-0000-doors.png",
+        "episode": 9,
+        "scene_id": null,
+        "timestamp_start": "0:00:00",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep09-0000-doors.png",
+        "beat_source": "filename"
       },
       {
         "file": "ep09-0029-aisle.png",
@@ -4381,6 +5640,33 @@
         "local_path": "assets/real-stills/ep09-0029-aisle.png"
       },
       {
+        "file": "ep09-0118-gallery.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-0121-gallery",
+        "timestamp_start": "1:18",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep09-0118-gallery.png"
+      },
+      {
+        "file": "ep09-0254-opera-seats.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-0255-opera-seats",
+        "timestamp_start": "2:55",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep09-0254-opera-seats.png"
+      },
+      {
+        "file": "ep09-0636-tatami.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-0435-flashback",
+        "timestamp_start": "4:25",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep09-0636-tatami.png"
+      },
+      {
         "file": "ep09-1436-ruins.png",
         "episode": 9,
         "scene_id": "ctlt-ep09-1434-rome",
@@ -4388,6 +5674,87 @@
         "beat": "Rome: không có bưu thiếp. Khu tàn tích xuất hiện như một buổi ghi hình đang diễn ra.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep09-1436-ruins.png"
+      },
+      {
+        "file": "ep09-2001-steps.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-1955-descent",
+        "timestamp_start": "19:42",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep09-2001-steps.png"
+      },
+      {
+        "file": "ep09-2249-terrace.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-2232-terrace",
+        "timestamp_start": "22:32",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep09-2249-terrace.png"
+      },
+      {
+        "file": "ep09-2540-cafe-card.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-2540-note",
+        "timestamp_start": "25:40",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep09-2540-cafe-card.png"
+      },
+      {
+        "file": "ep09-2813-armchairs.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-2813-armchairs-unobserved",
+        "timestamp_start": "28:13",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep09-2813-armchairs.png"
+      },
+      {
+        "file": "ep09-3037-bridge.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-3311-steps-conversation",
+        "timestamp_start": "33:11",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep09-3037-bridge.png"
+      },
+      {
+        "file": "ep09-3628-contact.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-3633-contact",
+        "timestamp_start": "36:33",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep09-3628-contact.png"
+      },
+      {
+        "file": "ep09-4144-teal-twoshot.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-4201-teal-twoshot",
+        "timestamp_start": "42:01",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep09-4144-teal-twoshot.png"
+      },
+      {
+        "file": "ep09-5219-tear.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-5219-tear",
+        "timestamp_start": "52:19",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep09-5219-tear.png"
+      },
+      {
+        "file": "ep09-5732-his-closeup.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-5844-farewell",
+        "timestamp_start": "57:30",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep09-5732-his-closeup.png"
       },
       {
         "file": "ep10-0044-street.png",
@@ -4399,6 +5766,79 @@
         "local_path": "assets/real-stills/ep10-0044-street.png"
       },
       {
+        "file": "ep10-1718-notebook.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-1718-notebook-unobserved",
+        "timestamp_start": "17:18",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep10-1718-notebook.png"
+      },
+      {
+        "file": "ep10-2739-sofa.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-2739-sofa",
+        "timestamp_start": "27:39",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep10-2739-sofa.png"
+      },
+      {
+        "file": "ep10-3256-mother.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-3320-mother",
+        "timestamp_start": "33:20",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep10-3256-mother.png"
+      },
+      {
+        "file": "ep10-3708-bridge.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-3715-bridge",
+        "timestamp_start": "37:15",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep10-3708-bridge.png"
+      },
+      {
+        "file": "ep10-5506-terrace.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-5130-booth",
+        "timestamp_start": "51:30",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep10-5506-terrace.png"
+      },
+      {
+        "file": "ep10-6019-programme.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-6044-corridor",
+        "timestamp_start": "60:44",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep10-6019-programme.png"
+      },
+      {
+        "file": "ep10-6535-desaturated.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-6531-desaturated",
+        "timestamp_start": "65:31",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep10-6535-desaturated.png"
+      },
+      {
+        "file": "ep10-7049-long-shot.png",
+        "episode": 10,
+        "scene_id": null,
+        "timestamp_start": "0:70:49",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep10-7049-long-shot.png",
+        "beat_source": "filename"
+      },
+      {
         "file": "ep10-7606-tears.png",
         "episode": 10,
         "scene_id": "ctlt-ep10-7200-confession-faces",
@@ -4406,6 +5846,15 @@
         "beat": "Lời thú nhận qua những gương mặt giữ lâu: hai cận cảnh khóa tĩnh dài, đặc tả siết chặt dần của cô, còn toàn cảnh xa trong bản đồ không tìm thấy.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep10-7606-tears.png"
+      },
+      {
+        "file": "ep10-7748-final-embrace.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-7748-final-wide-unobserved",
+        "timestamp_start": "76:54",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep10-7748-final-embrace.png"
       },
       {
         "file": "ep11-0000-phone.png",
@@ -4417,6 +5866,33 @@
         "local_path": "assets/real-stills/ep11-0000-phone.png"
       },
       {
+        "file": "ep11-0955-dark-floor.png",
+        "episode": 11,
+        "scene_id": "ctlt-ep11-1100-black-frame",
+        "timestamp_start": "10:59",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep11-0955-dark-floor.png"
+      },
+      {
+        "file": "ep11-1055-phone-light.png",
+        "episode": 11,
+        "scene_id": "ctlt-ep11-0913-dark-room",
+        "timestamp_start": "9:13",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep11-1055-phone-light.png"
+      },
+      {
+        "file": "ep11-2019-blanket.png",
+        "episode": 11,
+        "scene_id": "ctlt-ep11-2019-blanket-unobserved",
+        "timestamp_start": "20:19",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep11-2019-blanket.png"
+      },
+      {
         "file": "ep11-3500-scandal-talk.png",
         "episode": 11,
         "scene_id": "ctlt-ep11-3007-go-game",
@@ -4424,6 +5900,15 @@
         "beat": "Đoạn ở Hàn Quốc qua các khung hình: cảnh đơn đối đáp tại quán cà phê, rồi ván cờ vây dài tám phút cho bê bối không hề có cảnh chèn.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep11-3500-scandal-talk.png"
+      },
+      {
+        "file": "ep11-4112-fraud-or-liar.png",
+        "episode": 11,
+        "scene_id": "ctlt-ep11-4112-monologue",
+        "timestamp_start": "41:12",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep11-4112-fraud-or-liar.png"
       },
       {
         "file": "ep12-0000-recap-running.png",
@@ -4435,6 +5920,125 @@
         "local_path": "assets/real-stills/ep12-0000-recap-running.png"
       },
       {
+        "file": "ep12-0230-train.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-0337-train",
+        "timestamp_start": "3:37",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep12-0230-train.png"
+      },
+      {
+        "file": "ep12-0700-aquarium.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-0502-aquarium",
+        "timestamp_start": "5:02",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep12-0700-aquarium.png"
+      },
+      {
+        "file": "ep12-1430-lift.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-1533-lift",
+        "timestamp_start": "15:33",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep12-1430-lift.png"
+      },
+      {
+        "file": "ep12-1900-proposal.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-1829-proposal",
+        "timestamp_start": "18:29",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep12-1900-proposal.png"
+      },
+      {
+        "file": "ep12-2300-therapy.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-2305-therapy",
+        "timestamp_start": "22:55",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep12-2300-therapy.png"
+      },
+      {
+        "file": "ep12-2730-mother.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-2631-mother",
+        "timestamp_start": "26:28",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep12-2730-mother.png"
+      },
+      {
+        "file": "ep12-3200-little-muhee.png",
+        "episode": 12,
+        "scene_id": null,
+        "timestamp_start": "0:32:00",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep12-3200-little-muhee.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep12-3300-crying-ecu.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-3236-child-fade",
+        "timestamp_start": "32:36",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep12-3300-crying-ecu.png"
+      },
+      {
+        "file": "ep12-3500-hospital.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-3450-waking",
+        "timestamp_start": "34:42",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep12-3500-hospital.png"
+      },
+      {
+        "file": "ep12-4030-sofa-embrace.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-3823-sofa",
+        "timestamp_start": "38:23",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep12-4030-sofa-embrace.png"
+      },
+      {
+        "file": "ep12-4200-video-call.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-4211-video-call",
+        "timestamp_start": "42:01",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep12-4200-video-call.png"
+      },
+      {
+        "file": "ep12-5530-clover.png",
+        "episode": 12,
+        "scene_id": null,
+        "timestamp_start": "0:55:30",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep12-5530-clover.png",
+        "beat_source": "filename"
+      },
+      {
+        "file": "ep12-5630-foreheads.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-5646-foreheads",
+        "timestamp_start": "56:35",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep12-5630-foreheads.png"
+      },
+      {
         "file": "ep12-5730-final-bench.png",
         "episode": 12,
         "scene_id": "ctlt-ep12-5744-final-bench",
@@ -4442,6 +6046,16 @@
         "beat": "CÚ QUAY CUỐI CÙNG, thẻ tiêu đề kết và phần chạy chữ: đoạn kết loạt phim, xác minh trên hai nguồn phát.",
         "format": "jpeg",
         "local_path": "assets/real-stills/ep12-5730-final-bench.png"
+      },
+      {
+        "file": "ep12-5810-title-card.png",
+        "episode": 12,
+        "scene_id": null,
+        "timestamp_start": "0:58:10",
+        "beat": "",
+        "format": "jpeg",
+        "local_path": "assets/real-stills/ep12-5810-title-card.png",
+        "beat_source": "filename"
       },
       {
         "file": "contact-sheet.jpg",
@@ -4453,5 +6067,124 @@
         "local_path": "assets/real-stills/contact-sheet.jpg"
       }
     ]
+  },
+  "foundation": {
+    "title": "",
+    "intro": "",
+    "source_note": "",
+    "metadata": {
+      "title": "",
+      "directors": "",
+      "writers": "",
+      "studios": "",
+      "composer": "",
+      "source_material": "",
+      "episodes": "",
+      "episode_1_runtime": "",
+      "release": "",
+      "ratings": "",
+      "directors_value": "",
+      "writers_value": "",
+      "studios_value": "",
+      "composer_value": "",
+      "source_material_value": "",
+      "episodes_value": "12",
+      "episode_1_runtime_value": "",
+      "release_value": "",
+      "ratings_value": ""
+    },
+    "production": {
+      "title": "",
+      "development_title": "",
+      "development": [
+        "",
+        "",
+        ""
+      ],
+      "writers_concept_title": "",
+      "writers_concept": "",
+      "companies_title": "",
+      "companies": "",
+      "cast": "",
+      "preparation_title": "",
+      "preparation": "",
+      "filming": "",
+      "locations_title": "",
+      "locations_summary": "",
+      "craft_title": "",
+      "craft": ""
+    },
+    "reception": {
+      "title": "",
+      "gate_note": "",
+      "charts_title": "",
+      "charts": [
+        "",
+        "",
+        ""
+      ],
+      "reviews_title": "",
+      "reviews": "",
+      "awards_title": "",
+      "awards": "",
+      "afterlife_title": "",
+      "afterlife": ""
+    },
+    "gaps": {
+      "title": "",
+      "intro": "",
+      "items": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    "aurora": {
+      "title": "",
+      "note": "",
+      "candidate_a": "",
+      "candidate_b": "",
+      "status": "unresolved"
+    },
+    "people": {
+      "title": "",
+      "name": "",
+      "korean": "홍정은 & 홍미란, 홍자매",
+      "role": "",
+      "who": "",
+      "filmography_title": "",
+      "filmography": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "method_title": "",
+      "method": "",
+      "in_this_series_title": "",
+      "in_this_series": ""
+    },
+    "locations": {
+      "title": "",
+      "intro": "",
+      "conflict_note": ""
+    }
   }
 }

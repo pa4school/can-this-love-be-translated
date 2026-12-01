@@ -5,7 +5,7 @@
       "assets/maps/media-generation-cute-seoul-map-0-04b73de8-392d-4c63-bda6-def9805b18d1.webp",
       "assets/maps/media-generation-cute-myeongdong-walk-map-0-2a38e432-78c2-4796-9a7b-2c6bab57d278.webp"
     ],
-    "note": "Places are organized by the number on the cute Seoul map, then by the Myeongdong walk stops. Real places are real places named in notes.md / scene JSONs. Fictional places are illustrative and have no real address. The 'scenes' field now holds real scene_ids from data/scenes.json (or [] where no real scene names the place). New places have coordinates null; the Seoul centre approximate from the earlier geocoding is kept only on the original Seoul places, marked city-level.",
+    "note": "Places are organized by the number on the cute Seoul map, then by the Myeongdong walk stops. Real places are real places named in notes.md / scene JSONs. Fictional places are illustrative and have no real address. The 'scenes' field now holds real scene_ids from data/scenes.json (or [] where no real scene names the place). New places have coordinates null; the Seoul centre approximate from the earlier geocoding is kept only on the original Seoul places, marked city-level. 18 foundation filming locations added 2026-12-01 from foundation/locations/can-this-love-be-translated.locations.json (coords null throughout in the source; no pin guessed). They are real filming locations, kept distinct from the in-story Seoul places and the fictional cute-map places.",
     "seoul_centre_approx": {
       "lat": 37.55886,
       "lon": 126.99989,
@@ -13,7 +13,7 @@
     },
     "source": "phuanh004/film-craft-lab",
     "source_repo_path": "camera-movement/notes/can-this-love-be-translated",
-    "place_count": 17
+    "place_count": 35
   },
   "places": [
     {
@@ -350,6 +350,582 @@
         "region_group": "Korea",
         "label": "Han River"
       }
+    },
+    {
+      "coordinates": null,
+      "description": "The leads' first-meeting block is staged around Enoshima; at Katase Port Mu-hee posts Ho-jin's photo to Instagram, the white lighthouse behind. Filming cooperated by Enoden, Fujisawa City Fire Bureau and the Shonan Fujisawa Film Commission. Source: JoongAng Ilbo, 2026-02-20.",
+      "en_name": "Enoshima — Katase Port and the island waterfront",
+      "id": "f-enoshima",
+      "images": [],
+      "ko_name": "江の島・片瀬漁港",
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Katase%20Port%20Enoshima%20Fujisawa",
+      "conflict": false,
+      "spoiler": false,
+      "refs": [
+        "Episode 1 (Japan flashback)"
+      ],
+      "source": {
+        "outlet": "JoongAng Ilbo",
+        "date": "2026-02-20",
+        "url": "https://www.joongang.co.kr/article/25405947"
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": [
+        1
+      ]
+    },
+    {
+      "coordinates": null,
+      "description": "The Enoden railway, its small level crossing and the Goryo Shrine / Gokurakuji area carry the Japan day's walking beats. Source: JoongAng Ilbo, 2026-02-20.",
+      "en_name": "Kamakura — Goryo Shrine and the Gokurakuji Enoden crossing",
+      "id": "f-kamakura",
+      "images": [],
+      "ko_name": "御霊神社・極楽寺",
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Goryo%20Shrine%20Kamakura",
+      "conflict": false,
+      "spoiler": false,
+      "refs": [
+        "Episode 1 (Japan flashback)"
+      ],
+      "source": {
+        "outlet": "JoongAng Ilbo",
+        "date": "2026-02-20",
+        "url": "https://www.joongang.co.kr/article/25405947"
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": [
+        1
+      ]
+    },
+    {
+      "coordinates": null,
+      "description": "The auditorium where Ho-jin interprets live for the Korean novelist — his day job established in one frame. Named among the Japan locations in Episode 1's own credits (lane-verified). Source: Series credits (Episode 1), via JoongAng Ilbo locations coverage, 2026-02-20.",
+      "en_name": "Tokyo Opera City / Galleria",
+      "id": "f-tokyo-opera-city-galleria",
+      "images": [],
+      "ko_name": "東京オペラシティ",
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Opera%20City",
+      "conflict": false,
+      "spoiler": false,
+      "refs": [
+        "Episode 1, ~9:32"
+      ],
+      "source": {
+        "outlet": "Series credits (Episode 1), via JoongAng Ilbo locations coverage",
+        "date": "2026-02-20",
+        "url": "https://www.joongang.co.kr/article/25405947"
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": [
+        1
+      ]
+    },
+    {
+      "coordinates": null,
+      "description": "Half of Episode 1's composite castle location (cross-edited with the Montalcino fortress): the bridge, the hilltop town and the ramparts where Mu-hee's film shoots. Source: JoongAng Ilbo, 2026-02-20.",
+      "en_name": "Civita di Bagnoregio",
+      "id": "f-civita-di-bagnoregio",
+      "images": [],
+      "ko_name": null,
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Civita%20di%20Bagnoregio",
+      "conflict": false,
+      "spoiler": false,
+      "refs": [
+        "Episode 1, ~0:47–8:26 and the Italy present"
+      ],
+      "source": {
+        "outlet": "JoongAng Ilbo",
+        "date": "2026-02-20",
+        "url": "https://www.joongang.co.kr/article/25405947"
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": [
+        1
+      ]
+    },
+    {
+      "coordinates": null,
+      "description": "The 14th-century fortress cross-edited with Civita di Bagnoregio into the series' single fictional castle location; the Tuscany unit shot Siena, Montalcino and Florence for a week in Nov–Dec 2024. Source: Toscana Film Commission, 2025-12-11.",
+      "en_name": "Montalcino Fortress (Fortezza di Montalcino)",
+      "id": "f-montalcino-fortress-fortezza-di-montalcino",
+      "images": [],
+      "ko_name": "Fortezza di Montalcino",
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Fortezza%20di%20Montalcino",
+      "conflict": false,
+      "spoiler": false,
+      "refs": [
+        "Episode 1 (Italy present)"
+      ],
+      "source": {
+        "outlet": "Toscana Film Commission",
+        "date": "2025-12-11",
+        "url": "https://www.toscanafilmcommission.it/en/can-this-love-be-translated-the-series-filmed-in-tuscany-on-netflix/"
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": [
+        1
+      ]
+    },
+    {
+      "coordinates": null,
+      "description": "Named Tuscany-unit locations alongside Montalcino; specific scenes not itemised at tier level. [Status: unverified in the dossier.] Source: Toscana Film Commission, 2025-12-11.",
+      "en_name": "Siena and Florence (Tuscany unit)",
+      "id": "f-siena-and-florence-tuscany-unit",
+      "images": [],
+      "ko_name": null,
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "unverified",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Siena%20Italy",
+      "conflict": false,
+      "spoiler": true,
+      "refs": [
+        "Italy block"
+      ],
+      "source": {
+        "outlet": "Toscana Film Commission",
+        "date": "2025-12-11",
+        "url": "https://www.toscanafilmcommission.it/en/can-this-love-be-translated-the-series-filmed-in-tuscany-on-netflix/"
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": []
+    },
+    {
+      "coordinates": null,
+      "description": "The 1891 sandstone mansion where Mu-hee, Ho-jin and the TV crew stay on arrival in Canada. Source: Travel Alberta (official filming-locations guide), 2026-01-30.",
+      "en_name": "Lougheed House",
+      "id": "f-lougheed-house",
+      "images": [],
+      "ko_name": null,
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Lougheed%20House%20Calgary",
+      "conflict": false,
+      "spoiler": true,
+      "refs": [
+        "Canada block"
+      ],
+      "source": {
+        "outlet": "Travel Alberta (official filming-locations guide)",
+        "date": "2026-01-30",
+        "url": "https://www.travelalberta.com/trip-ideas/road-trips-itineraries/can-this-love-be-translated-filming-locations"
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": []
+    },
+    {
+      "coordinates": null,
+      "description": "Where Mu-hee and Hiro 'officially' meet in the dating show — the balloon beat. Source: Travel Alberta (official filming-locations guide), 2026-01-30.",
+      "en_name": "Heritage Park Historical Village",
+      "id": "f-heritage-park-historical-village",
+      "images": [],
+      "ko_name": null,
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Heritage%20Park%20Calgary",
+      "conflict": false,
+      "spoiler": true,
+      "refs": [
+        "Canada block"
+      ],
+      "source": {
+        "outlet": "Travel Alberta (official filming-locations guide)",
+        "date": "2026-01-30",
+        "url": "https://www.travelalberta.com/trip-ideas/road-trips-itineraries/can-this-love-be-translated-filming-locations"
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": []
+    },
+    {
+      "coordinates": null,
+      "description": "Ho-jin and Mu-hee's conversation spot above the city. Source: Travel Alberta (official filming-locations guide), 2026-01-30.",
+      "en_name": "Rotary Park / Mt. Pleasant Viewpoint, Crescent Heights",
+      "id": "f-rotary-park-mt-pleasant-viewpoint-crescent-heights",
+      "images": [],
+      "ko_name": null,
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Rotary%20Park%20Crescent%20Heights%20Calgary",
+      "conflict": false,
+      "spoiler": true,
+      "refs": [
+        "Canada block"
+      ],
+      "source": {
+        "outlet": "Travel Alberta (official filming-locations guide)",
+        "date": "2026-01-30",
+        "url": "https://www.travelalberta.com/trip-ideas/road-trips-itineraries/can-this-love-be-translated-filming-locations"
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": []
+    },
+    {
+      "coordinates": null,
+      "description": "The leads' first-kiss scene was filmed at Quarry Lake. Source: JoongAng Ilbo, 2026-02-20.",
+      "en_name": "Quarry Lake, Canmore",
+      "id": "f-quarry-lake-canmore",
+      "images": [],
+      "ko_name": null,
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Quarry%20Lake%20Canmore",
+      "conflict": false,
+      "spoiler": true,
+      "refs": [
+        "Canada block"
+      ],
+      "source": {
+        "outlet": "JoongAng Ilbo",
+        "date": "2026-02-20",
+        "url": "https://www.joongang.co.kr/article/25405947"
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": []
+    },
+    {
+      "coordinates": null,
+      "description": "Banff unit locations during the Alberta shoot. Source: Cochrane Eagle, 2024-10-09.",
+      "en_name": "Banff — Cascade of Time Garden and the pedestrian bridge",
+      "id": "f-banff",
+      "images": [],
+      "ko_name": null,
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Cascade%20of%20Time%20Garden%20Banff",
+      "conflict": false,
+      "spoiler": true,
+      "refs": [
+        "Canada block (filmed 8–9 Oct 2024)"
+      ],
+      "source": {
+        "outlet": "Cochrane Eagle",
+        "date": "2024-10-09",
+        "url": "https://www.cochraneeagle.ca"
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": []
+    },
+    {
+      "coordinates": null,
+      "description": "Used for dating-show filming in the badlands. Source: Korea Times, 2026-01-30.",
+      "en_name": "Horseshoe Canyon (Drumheller badlands)",
+      "id": "f-horseshoe-canyon-drumheller-badlands",
+      "images": [],
+      "ko_name": null,
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Horseshoe%20Canyon%20Drumheller",
+      "conflict": false,
+      "spoiler": true,
+      "refs": [
+        "Canada block"
+      ],
+      "source": {
+        "outlet": "Korea Times",
+        "date": "2026-01-30",
+        "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20260130/5-charming-filming-locations-from-netflixs-can-this-love-be-translated"
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": []
+    },
+    {
+      "coordinates": null,
+      "description": "Placed as the aurora scene's location by JoongAng Ilbo and the Calgary Herald; Go Youn-jung is quoted saying the cast saw a real aurora the night they filmed in Kananaskis. CONFLICTS with the Korea Times' Lake Louise claim — recorded unresolved. [Status: unverified in the dossier.] [Aurora location conflict — recorded unresolved.] Source: JoongAng Ilbo, 2026-02-20.",
+      "en_name": "Upper Kananaskis Lake — aurora scene (candidate A)",
+      "id": "f-upper-kananaskis-lake",
+      "images": [],
+      "ko_name": null,
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "unverified",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Upper%20Kananaskis%20Lake",
+      "conflict": true,
+      "spoiler": true,
+      "refs": [
+        "Canada block — aurora turning point"
+      ],
+      "source": {
+        "outlet": "JoongAng Ilbo",
+        "date": "2026-02-20",
+        "url": "https://www.joongang.co.kr/article/25405947"
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": []
+    },
+    {
+      "coordinates": null,
+      "description": "Named as the aurora scene's location by the Korea Times locations list, which also relays the real-aurora account. CONFLICTS with JoongAng Ilbo / Calgary Herald (Upper Kananaskis Lake) — recorded unresolved. [Status: unverified in the dossier.] [Aurora location conflict — recorded unresolved.] Source: Korea Times, 2026-01-30.",
+      "en_name": "Lake Louise — aurora scene (candidate B)",
+      "id": "f-lake-louise",
+      "images": [],
+      "ko_name": null,
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "unverified",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Lake%20Louise%20Alberta",
+      "conflict": true,
+      "spoiler": true,
+      "refs": [
+        "Canada block — aurora turning point"
+      ],
+      "source": {
+        "outlet": "Korea Times",
+        "date": "2026-01-30",
+        "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20260130/5-charming-filming-locations-from-netflixs-can-this-love-be-translated"
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": []
+    },
+    {
+      "coordinates": null,
+      "description": "The finale's aquarium scene: Ho-jin speaks with his eyes closed before the main tank while Mu-hee listens, back to camera. Source: Episode 12 end credits (location list), lane-verified 2026-11-30, 2026-11-30.",
+      "en_name": "Lotte World Aquarium",
+      "id": "f-lotte-world-aquarium",
+      "images": [],
+      "ko_name": "롯데월드 아쿠아리움",
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Lotte%20World%20Aquarium%20Seoul",
+      "conflict": false,
+      "spoiler": false,
+      "refs": [
+        "Episode 12"
+      ],
+      "source": {
+        "outlet": "Episode 12 end credits (location list), lane-verified 2026-11-30",
+        "date": "2026-11-30",
+        "url": null
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": [
+        12
+      ]
+    },
+    {
+      "coordinates": null,
+      "description": "The grilled-fish restaurant where Mu-hee eats with friends in the finale; the coastal trip's table. The episode does not name the town on screen; the credits thank Sokcho City's tourism office. Source: Episode 12 end credits (location list), lane-verified 2026-11-30, 2026-11-30.",
+      "en_name": "88 Grilled Fish (88생선구이)",
+      "id": "f-88-grilled-fish-88",
+      "images": [],
+      "ko_name": "88생선구이",
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=88%EC%83%9D%EC%84%A0%EA%B5%AC%EC%9D%B4",
+      "conflict": false,
+      "spoiler": false,
+      "refs": [
+        "Episode 12"
+      ],
+      "source": {
+        "outlet": "Episode 12 end credits (location list), lane-verified 2026-11-30",
+        "date": "2026-11-30",
+        "url": null
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": [
+        12
+      ]
+    },
+    {
+      "coordinates": null,
+      "description": "Hiro's closing location: he trains there in the finale and receives the news of Mu-hee's waking by phone. Source: Episode 12 end credits (location list), lane-verified 2026-11-30, 2026-11-30.",
+      "en_name": "Aloha Boxing Gym",
+      "id": "f-aloha-boxing-gym",
+      "images": [],
+      "ko_name": "알로하복싱짐",
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Aloha%20Boxing%20Gym%20Korea",
+      "conflict": false,
+      "spoiler": false,
+      "refs": [
+        "Episode 12"
+      ],
+      "source": {
+        "outlet": "Episode 12 end credits (location list), lane-verified 2026-11-30",
+        "date": "2026-11-30",
+        "url": null
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": [
+        12
+      ]
+    },
+    {
+      "coordinates": null,
+      "description": "The series' final location: a certified dark-sky observatory where the leads sit on a bench under the dome for the last narrative shot, beneath the Milky Way. The venue is not identified on screen and no candidate is asserted. Source: Episode 12 end credits (location list), lane-verified 2026-11-30, 2026-11-30.",
+      "en_name": "The dark-sky observatory (finale)",
+      "id": "f-the-dark-sky-observatory-finale",
+      "images": [],
+      "ko_name": "천문대",
+      "map": {
+        "icon": "pin",
+        "marker_color": "Klein Blue",
+        "number": null
+      },
+      "real": true,
+      "foundation": true,
+      "kind": "filming-location",
+      "status": "open",
+      "map_global": "https://www.google.com/maps/search/?api=1&query=dark%20sky%20observatory%20Korea",
+      "conflict": false,
+      "spoiler": false,
+      "refs": [
+        "Episode 12"
+      ],
+      "source": {
+        "outlet": "Episode 12 end credits (location list), lane-verified 2026-11-30",
+        "date": "2026-11-30",
+        "url": null
+      },
+      "scenes": [],
+      "scenes_note": "Filming location from the foundation dossier; scene links are by episode reference only.",
+      "episodes": [
+        12
+      ]
     }
   ],
   "walks": [

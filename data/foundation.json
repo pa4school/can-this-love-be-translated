@@ -1,0 +1,521 @@
+{
+  "_meta": {
+    "source": "phuanh004/film-craft-lab",
+    "dossier": "foundation/can-this-love-be-translated.md (dossier issue #85, steward: Storytelling lane; gate open 2026-11-30)",
+    "locations": "foundation/locations/can-this-love-be-translated.locations.json (updated 2026-11-30)",
+    "people": "foundation/people/hong-sisters.md (opened 2026-11-30)",
+    "note": "Quoted/paraphrased faithfully from the dossier with its sources and dates. Nothing invented. Coordinates are null throughout: no tier source states them, no pin was guessed. The aurora-lake conflict is recorded unresolved, as the dossier does."
+  },
+  "metadata": {
+    "directors": "Yoo Young-eun (all 12 episodes)",
+    "writers": "Hong Jung-eun & Hong Mi-ran (the Hong sisters)",
+    "studios": "Imaginus · Trii Studio · Studio Sot",
+    "composer": "Choi In-hee (music director)",
+    "source_material": "Original work (no source material)",
+    "episodes": 12,
+    "episode_1_runtime": "1:02:01 (lane-verified from the player)",
+    "release": "All 12 episodes released at once on Netflix, 16 January 2026, globally (~190 countries)",
+    "ratings": "Korea 15+ (Cine21); US TV-MA (Netflix title listing)"
+  },
+  "production": {
+    "development": [
+      "The project began in 2019 as \"이 사람 통역이 되나요\" (Can This Person Interpret?), a tvN drama in discussion with director Park Jun-hwa attached, and stalled in the COVID period, when its planned overseas filming was among the Korean productions halted. It resumed development in 2023 under Trii Studio; the Hong sisters write under their own label, Studio Sot — both labels sit under Imaginus, the company founded by former Studio Dragon head Choi Jin-hee, whose model is that the labels create while Imaginus handles business, investment and management support. (News1, 2019-12-05; Newsen, 2019-12-06; Sports Chosun, 2020-07-07; Cine21, 2024-03-08)",
+      "Netflix confirmed production on 27 June 2024, with the title still tentative. The series is an original work, not an adaptation. (Yonhap, 2024-06-27)",
+      "Writers: Hong Jung-eun and Hong Mi-ran (the Hong sisters). Director: Yoo Young-eun (Bloody Heart), directing all 12 episodes. The production press conference was held 13 January 2026 at Josun Palace, Seoul Gangnam. (Yonhap, 2024-06-27; Cine21 series database; Sports Chosun / SBS News, 2026-01-13)"
+    ],
+    "writers_concept": "The writers' own account of the concept (official Q&A, 2026-01-19): the idea began from the interpreter's \"high-density dependency relationship\" — when words fail, you rely absolutely on one person — and the intent is love-as-communication; the title was chosen because it holds the work's core words. Ho-jin is written as a \"straight-line\" communicator, Mu-hee as a \"curved\" one. The four-country design was set at the planning stage: Kamakura = the first meeting; Canada = the aurora, a rare experience used as the relationship's big turning point; Italy = where the romance peaks, chosen for its old-castle romantic atmosphere. After Kim Seon-ho was cast, they wrote imagining his performance; Go Youn-jung's bright energy in Alchemy of Souls: Light and Shadow convinced them she fit Mu-hee (a second collaboration). This is the sisters' first Netflix series. (YTN, 2026-01-19) On the Italy castle: \"because it is the scene where the romance peaks, we chose the old castle with the most romantic atmosphere.\" (JoongAng Ilbo, 2026-02-20)",
+    "companies": "Companies: Imaginus + Trii Studio + Studio Sot. Executive producers Choi Jin-hee, Kim Jin-yi and Park Joo-yeon; producers Lee Yong-soo and Lee Hyung-young (series credits; tier-press confirmation partial). (Yonhap, 2024-06-27; Cine21, 2024-03-08)",
+    "cast": "Principal cast, confirmed 27 June 2024: Kim Seon-ho (interpreter Joo Ho-jin), Go Youn-jung (Cha Mu-hee), Sota Fukushi (Hiro Kurosawa), Lee E-dam (Shin Ji-seon), Choi Woo-sung (Kim Yong-woo). (Yonhap, 2024-06-27) Fukushi's casting is a first: he signed a direct contract with Trii Studio, reported as the first Japanese actor to sign directly with a Korean production company for a Netflix Korea drama; it is his first Korean drama lead, billed as a triple lead by his agency. (Cinema Today, 2024-06-27; Ken-On official notice, 2024-06-27)",
+    "preparation": "Kim Seon-ho prepared for four months before filming, studying languages and meeting working interpreters; in the drama Ho-jin speaks six languages (Korean, English, Japanese, Chinese, French, Italian). (Korea Times, 2026-01-22; Sports Chosun, 2026-01-13)",
+    "filming": "Principal photography ran June 2024 – February 2025 across Korea, Japan, Canada and Italy. (The exact start/wrap dates circulating in listings rest on non-tier sources — see Gaps.) Unit companies from Episode 1's credits: Japan Unit — JEFFI COMPANY; Italy Unit — Keystone Films and Pinella Productions S.R.L.",
+    "locations_summary": "Japan (the first meeting): Kamakura and Enoshima, Fujisawa City — the Enoden railway and its level crossing, Goryo Shrine and the Gokurakuji area, Katase Port. Filming was carried out with the cooperation of Enoden, the Fujisawa City Fire Bureau and the Shonan Fujisawa Film Commission. (JoongAng Ilbo, 2026-02-20; Asahi Shimbun, 2026 — flagged: a Japanese national broadsheet outside the repo's named Japan tier). Canada (the turning point): an Alberta unit operating as Sailor Films Inc. (~150 crew), listed 18 August – 25 November 2024 with cameras 23 September – 11 October 2024. Calgary sites per Travel Alberta's official guide: Lougheed House, Heritage Park, Rotary Park / Crescent Heights, Crossroads Market, Centre Street Bridge, Stephen Avenue. The leads' first-kiss scene was filmed at Quarry Lake, Canmore; Banff (Cascade of Time Garden, the pedestrian bridge) and Horseshoe Canyon in the Drumheller badlands were also used. The production reported seeing the aurora twice while filming. (Directors Guild of Canada listing; Travel Alberta; JoongAng Ilbo, 2026-02-20; Cochrane Eagle, 2024-10-09; Korea Times, 2026-01-30; Sports Chosun, 2026-01-13). Italy (the romance peak): Episode 1's castle scenery is a cross-edit of the Montalcino fortress (Tuscany) and Civita di Bagnoregio (Lazio), composited into one fictional castle location. The Tuscany unit shot Siena, Montalcino and Florence for a week in November–December 2024. (JoongAng Ilbo, 2026-02-20; Toscana Film Commission, 2025-12-11). Korea: domestic production centred on Seoul; specific domestic location lists circulate only in non-tier guides (see Gaps).",
+    "craft": "Music director: Choi In-hee, scoring with Oh Hye-ju, Lee So-ri, Im Hyun-ji and Kim Hyun-ju; OST producer Ma Ju-hee (MaOSTro), Studio MaumC. The official soundtrack album (31 tracks) was released 16 January 2026 (YG PLUS / Netflix Music). Vocal tracks include Kim Min-seok's \"Love Language\", Zior Park's \"Dance Alone\", Wendy's \"Daydream\" and Siyeon's \"Someday\" — the album's track list matches the songs credited in Episode 1's end credits (lane-verified). (Official album listing, Bugs, 2026-01-16). Cinematography: Keeha Choi and Kim Young-jin; editor: Kim Hyang-sook — as credited in the series' own credits; no tier-press citation for these credits was retrieved (see Gaps). Production design: no credit found in any source checked (see Gaps)."
+  },
+  "reception": {
+    "gate_note": "GATE OPEN (2026-11-30) — the series study is closed on all lanes with study issues for this title (#21 / #22 / #27, all status:done), so reception material may now be filed. Sources: Wikipedia's series article (summarising Netflix Tudum data and press), whats-on-netflix's 2026 K-drama roundup, and Korean trade coverage; figures are as those sources report them.",
+    "charts": [
+      "Released globally on Netflix on 16 January 2026 as a full-season drop. It debuted at #2 on the Netflix global non-English Top 10 in its first (three-day) week — 53.2M hours / 4.0M views, Top 10 in 36 countries — then rose to #1 for two consecutive weeks (weeks of 19–25 January and 26 January–1 February 2026), peaking at 118M hours / 9.0M views in week two, #1 in 15 countries, Top 10 in 60. It spent five weeks in the global Top 10.",
+      "Cumulative: 271M hours / 20.6M views over its first seven weeks; in Netflix's 2026 first-half engagement report it ranked 19th overall globally and 2nd among Korean content (28.6M views / 377.7M hours). Among 2026's new K-dramas it finished the year among the top three by views, and second among full-season drops by hours.",
+      "Pre-release anticipation was exceptional: Consumer Insight's viewing-intention survey put it at 21%, first place by a wide margin, the day before release."
+    ],
+    "reviews": "Generally positive reviews. Recurring praise: the central theme (every person has their own language), the direction and cinematography, and the chemistry and performances of the two leads — the pairing was widely dubbed a career-defining one for both, and Korean coverage credits the series with measurably expanding both actors' global fanbases. Recurring criticism: pacing, and a mixed-genre wobble between romantic comedy and psychological melodrama — a split visible in audience corners too, where responses range from \"a warm hug\" to sharply negative readings of the Do Ra-mi material. (The lanes' own maps record what that material is doing formally; the dossier files the disagreement, not a verdict.)",
+    "awards": "Awards attention: nominations including Best Director at the 62nd Baeksang Arts Awards; Kim Seon-ho was nominated for Best Actor at the Blue Dragon Series Awards; further nominations at the KISF Global OTT Awards and the Seoul International Drama Awards, including for its cast and original soundtrack.",
+    "afterlife": "Netflix Korea named the series one of its major IPs for the platform's 10th anniversary in Korea, featuring it in a special Cine21 edition's Netflix Korea Best 10 list; a track from its soundtrack was used in a special fireworks performance at the Seoul World Festival (5 September 2026), and its artwork appeared in collaboration merchandise with Musinsa and GS25. (The lanes note, without claiming influence either way, the rhyme: the series whose heroine never sees her fireworks — Ep 1's plant, unpaid to the end — had its own music played over real ones.)"
+  },
+  "gaps": [
+    "Exact filming start/wrap dates (15 June 2024 / 5 February 2025 circulate) rest on non-tier sources only; the June 2024 – February 2025 span is consistent across sources.",
+    "No official per-episode runtime list exists in tier sources; runtimes are lane-verified episode by episode.",
+    "Production design credit not found anywhere checked.",
+    "Cinematography and editing credits rest on the series' own credits; no tier-press citation retrieved.",
+    "Aurora scene location: Upper Kananaskis Lake vs Lake Louise — tier sources conflict; unresolved.",
+    "Japan unit dates, Italy locations beyond Tuscany/Civita (Perugia, Rome), and Korea domestic location lists rest on non-tier location guides only.",
+    "The 2019–2023 dormancy detail (intermediate working title, the planned China shoot) rests on non-tier summaries; the 2019 tvN attachment and the COVID halt are directly sourced.",
+    "No tier source states a production budget, or the title's official subtitle/dub language provision.",
+    "Several confirmed-to-exist sources (Calgary Herald feature, the DGC listing, the Tudum articles) were cited by title/date; their URLs were not retrieved in this pass (the Herald is paywalled)."
+  ],
+  "aurora_conflict": {
+    "status": "unresolved",
+    "note": "JoongAng Ilbo and the Calgary Herald place the aurora scene at Upper Kananaskis Lake; the Korea Times locations list says Lake Louise. Both are tier-level and mutually inconsistent; the locations file carries both entries, flagged. (JoongAng Ilbo, 2026-02-20; Calgary Herald, 2026-01-29; Korea Times, 2026-01-30)",
+    "candidate_a": "Upper Kananaskis Lake (JoongAng Ilbo, 2026-02-20; Calgary Herald, 2026-01-29)",
+    "candidate_b": "Lake Louise (Korea Times, 2026-01-30)"
+  },
+  "locations": [
+    {
+      "name": "Enoshima — Katase Port and the island waterfront",
+      "local_name": "江の島・片瀬漁港",
+      "type": "landmark",
+      "city": "Fujisawa, Kanagawa",
+      "country": "Japan",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Katase%20Port%20Enoshima%20Fujisawa",
+      "map_local": null,
+      "map_note": "Coordinates not stated by any tier source; no pin guessed. Global link is a map search for the named place.",
+      "status": "open",
+      "refs": [
+        "Episode 1 (Japan flashback)"
+      ],
+      "what_happens": "The leads' first-meeting block is staged around Enoshima; at Katase Port Mu-hee posts Ho-jin's photo to Instagram, the white lighthouse behind. Filming cooperated by Enoden, Fujisawa City Fire Bureau and the Shonan Fujisawa Film Commission.",
+      "spoiler": false,
+      "visit_notes": null,
+      "source": {
+        "outlet": "JoongAng Ilbo",
+        "date": "2026-02-20",
+        "url": "https://www.joongang.co.kr/article/25405947"
+      }
+    },
+    {
+      "name": "Kamakura — Goryo Shrine and the Gokurakuji Enoden crossing",
+      "local_name": "御霊神社・極楽寺",
+      "type": "landmark",
+      "city": "Kamakura, Kanagawa",
+      "country": "Japan",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Goryo%20Shrine%20Kamakura",
+      "map_local": null,
+      "map_note": "Coordinates not stated by any tier source; no pin guessed. Global link is a map search for the named place.",
+      "status": "open",
+      "refs": [
+        "Episode 1 (Japan flashback)"
+      ],
+      "what_happens": "The Enoden railway, its small level crossing and the Goryo Shrine / Gokurakuji area carry the Japan day's walking beats.",
+      "spoiler": false,
+      "visit_notes": null,
+      "source": {
+        "outlet": "JoongAng Ilbo",
+        "date": "2026-02-20",
+        "url": "https://www.joongang.co.kr/article/25405947"
+      }
+    },
+    {
+      "name": "Tokyo Opera City / Galleria",
+      "local_name": "東京オペラシティ",
+      "type": "other",
+      "city": "Tokyo",
+      "country": "Japan",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Opera%20City",
+      "map_local": null,
+      "map_note": "Coordinates not stated by any tier source; no pin guessed. Global link is a map search for the named place.",
+      "status": "open",
+      "refs": [
+        "Episode 1, ~9:32"
+      ],
+      "what_happens": "The auditorium where Ho-jin interprets live for the Korean novelist — his day job established in one frame. Named among the Japan locations in Episode 1's own credits (lane-verified).",
+      "spoiler": false,
+      "visit_notes": null,
+      "source": {
+        "outlet": "Series credits (Episode 1), via JoongAng Ilbo locations coverage",
+        "date": "2026-02-20",
+        "url": "https://www.joongang.co.kr/article/25405947"
+      }
+    },
+    {
+      "name": "Civita di Bagnoregio",
+      "local_name": null,
+      "type": "landmark",
+      "city": "Bagnoregio, Lazio",
+      "country": "Italy",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Civita%20di%20Bagnoregio",
+      "map_local": null,
+      "map_note": "Coordinates not stated by any tier source; no pin guessed. Global link is a map search for the named place.",
+      "status": "open",
+      "refs": [
+        "Episode 1, ~0:47–8:26 and the Italy present"
+      ],
+      "what_happens": "Half of Episode 1's composite castle location (cross-edited with the Montalcino fortress): the bridge, the hilltop town and the ramparts where Mu-hee's film shoots.",
+      "spoiler": false,
+      "visit_notes": null,
+      "source": {
+        "outlet": "JoongAng Ilbo",
+        "date": "2026-02-20",
+        "url": "https://www.joongang.co.kr/article/25405947"
+      }
+    },
+    {
+      "name": "Montalcino Fortress (Fortezza di Montalcino)",
+      "local_name": "Fortezza di Montalcino",
+      "type": "landmark",
+      "city": "Montalcino, Siena",
+      "country": "Italy",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Fortezza%20di%20Montalcino",
+      "map_local": null,
+      "map_note": "Coordinates not stated by any tier source; no pin guessed. Global link is a map search for the named place.",
+      "status": "open",
+      "refs": [
+        "Episode 1 (Italy present)"
+      ],
+      "what_happens": "The 14th-century fortress cross-edited with Civita di Bagnoregio into the series' single fictional castle location; the Tuscany unit shot Siena, Montalcino and Florence for a week in Nov–Dec 2024.",
+      "spoiler": false,
+      "visit_notes": null,
+      "source": {
+        "outlet": "Toscana Film Commission",
+        "date": "2025-12-11",
+        "url": "https://www.toscanafilmcommission.it/en/can-this-love-be-translated-the-series-filmed-in-tuscany-on-netflix/"
+      }
+    },
+    {
+      "name": "Siena and Florence (Tuscany unit)",
+      "local_name": null,
+      "type": "other",
+      "city": "Siena / Florence, Tuscany",
+      "country": "Italy",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Siena%20Italy",
+      "map_local": null,
+      "map_note": "Coordinates not stated by any tier source; no pin guessed. Global link is a map search for the named place.",
+      "status": "unverified",
+      "refs": [
+        "Italy block"
+      ],
+      "what_happens": "Named Tuscany-unit locations alongside Montalcino; specific scenes not itemised at tier level.",
+      "spoiler": true,
+      "visit_notes": null,
+      "source": {
+        "outlet": "Toscana Film Commission",
+        "date": "2025-12-11",
+        "url": "https://www.toscanafilmcommission.it/en/can-this-love-be-translated-the-series-filmed-in-tuscany-on-netflix/"
+      }
+    },
+    {
+      "name": "Lougheed House",
+      "local_name": null,
+      "type": "landmark",
+      "city": "Calgary, Alberta",
+      "country": "Canada",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Lougheed%20House%20Calgary",
+      "map_local": null,
+      "map_note": "Coordinates not stated by any tier source; no pin guessed. Global link is a map search for the named place.",
+      "status": "open",
+      "refs": [
+        "Canada block"
+      ],
+      "what_happens": "The 1891 sandstone mansion where Mu-hee, Ho-jin and the TV crew stay on arrival in Canada.",
+      "spoiler": true,
+      "visit_notes": null,
+      "source": {
+        "outlet": "Travel Alberta (official filming-locations guide)",
+        "date": "2026-01-30",
+        "url": "https://www.travelalberta.com/trip-ideas/road-trips-itineraries/can-this-love-be-translated-filming-locations"
+      }
+    },
+    {
+      "name": "Heritage Park Historical Village",
+      "local_name": null,
+      "type": "activity",
+      "city": "Calgary, Alberta",
+      "country": "Canada",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Heritage%20Park%20Calgary",
+      "map_local": null,
+      "map_note": "Coordinates not stated by any tier source; no pin guessed. Global link is a map search for the named place.",
+      "status": "open",
+      "refs": [
+        "Canada block"
+      ],
+      "what_happens": "Where Mu-hee and Hiro 'officially' meet in the dating show — the balloon beat.",
+      "spoiler": true,
+      "visit_notes": null,
+      "source": {
+        "outlet": "Travel Alberta (official filming-locations guide)",
+        "date": "2026-01-30",
+        "url": "https://www.travelalberta.com/trip-ideas/road-trips-itineraries/can-this-love-be-translated-filming-locations"
+      }
+    },
+    {
+      "name": "Rotary Park / Mt. Pleasant Viewpoint, Crescent Heights",
+      "local_name": null,
+      "type": "landmark",
+      "city": "Calgary, Alberta",
+      "country": "Canada",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Rotary%20Park%20Crescent%20Heights%20Calgary",
+      "map_local": null,
+      "map_note": "Coordinates not stated by any tier source; no pin guessed. Global link is a map search for the named place.",
+      "status": "open",
+      "refs": [
+        "Canada block"
+      ],
+      "what_happens": "Ho-jin and Mu-hee's conversation spot above the city.",
+      "spoiler": true,
+      "visit_notes": null,
+      "source": {
+        "outlet": "Travel Alberta (official filming-locations guide)",
+        "date": "2026-01-30",
+        "url": "https://www.travelalberta.com/trip-ideas/road-trips-itineraries/can-this-love-be-translated-filming-locations"
+      }
+    },
+    {
+      "name": "Quarry Lake, Canmore",
+      "local_name": null,
+      "type": "landmark",
+      "city": "Canmore, Alberta",
+      "country": "Canada",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Quarry%20Lake%20Canmore",
+      "map_local": null,
+      "map_note": "Coordinates not stated by any tier source; no pin guessed. Global link is a map search for the named place.",
+      "status": "open",
+      "refs": [
+        "Canada block"
+      ],
+      "what_happens": "The leads' first-kiss scene was filmed at Quarry Lake.",
+      "spoiler": true,
+      "visit_notes": null,
+      "source": {
+        "outlet": "JoongAng Ilbo",
+        "date": "2026-02-20",
+        "url": "https://www.joongang.co.kr/article/25405947"
+      }
+    },
+    {
+      "name": "Banff — Cascade of Time Garden and the pedestrian bridge",
+      "local_name": null,
+      "type": "landmark",
+      "city": "Banff, Alberta",
+      "country": "Canada",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Cascade%20of%20Time%20Garden%20Banff",
+      "map_local": null,
+      "map_note": "Coordinates not stated by any tier source; no pin guessed. Global link is a map search for the named place.",
+      "status": "open",
+      "refs": [
+        "Canada block (filmed 8–9 Oct 2024)"
+      ],
+      "what_happens": "Banff unit locations during the Alberta shoot.",
+      "spoiler": true,
+      "visit_notes": null,
+      "source": {
+        "outlet": "Cochrane Eagle",
+        "date": "2024-10-09",
+        "url": "https://www.cochraneeagle.ca"
+      }
+    },
+    {
+      "name": "Horseshoe Canyon (Drumheller badlands)",
+      "local_name": null,
+      "type": "landmark",
+      "city": "Drumheller, Alberta",
+      "country": "Canada",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Horseshoe%20Canyon%20Drumheller",
+      "map_local": null,
+      "map_note": "Coordinates not stated by any tier source; no pin guessed. Global link is a map search for the named place.",
+      "status": "open",
+      "refs": [
+        "Canada block"
+      ],
+      "what_happens": "Used for dating-show filming in the badlands.",
+      "spoiler": true,
+      "visit_notes": null,
+      "source": {
+        "outlet": "Korea Times",
+        "date": "2026-01-30",
+        "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20260130/5-charming-filming-locations-from-netflixs-can-this-love-be-translated"
+      }
+    },
+    {
+      "name": "Upper Kananaskis Lake — aurora scene (candidate A)",
+      "local_name": null,
+      "type": "landmark",
+      "city": "Kananaskis, Alberta",
+      "country": "Canada",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Upper%20Kananaskis%20Lake",
+      "map_local": null,
+      "map_note": "Location disputed between tier sources (see the Lake Louise entry); no pin guessed and coordinates left null until the conflict resolves.",
+      "status": "unverified",
+      "refs": [
+        "Canada block — aurora turning point"
+      ],
+      "what_happens": "Placed as the aurora scene's location by JoongAng Ilbo and the Calgary Herald; Go Youn-jung is quoted saying the cast saw a real aurora the night they filmed in Kananaskis. CONFLICTS with the Korea Times' Lake Louise claim — recorded unresolved.",
+      "spoiler": true,
+      "visit_notes": null,
+      "source": {
+        "outlet": "JoongAng Ilbo",
+        "date": "2026-02-20",
+        "url": "https://www.joongang.co.kr/article/25405947"
+      }
+    },
+    {
+      "name": "Lake Louise — aurora scene (candidate B)",
+      "local_name": null,
+      "type": "landmark",
+      "city": "Banff National Park, Alberta",
+      "country": "Canada",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Lake%20Louise%20Alberta",
+      "map_local": null,
+      "map_note": "Location disputed between tier sources (see the Upper Kananaskis Lake entry); no pin guessed and coordinates left null until the conflict resolves.",
+      "status": "unverified",
+      "refs": [
+        "Canada block — aurora turning point"
+      ],
+      "what_happens": "Named as the aurora scene's location by the Korea Times locations list, which also relays the real-aurora account. CONFLICTS with JoongAng Ilbo / Calgary Herald (Upper Kananaskis Lake) — recorded unresolved.",
+      "spoiler": true,
+      "visit_notes": null,
+      "source": {
+        "outlet": "Korea Times",
+        "date": "2026-01-30",
+        "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20260130/5-charming-filming-locations-from-netflixs-can-this-love-be-translated"
+      }
+    },
+    {
+      "name": "Lotte World Aquarium",
+      "local_name": "롯데월드 아쿠아리움",
+      "type": "landmark",
+      "city": "Seoul",
+      "country": "South Korea",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Lotte%20World%20Aquarium%20Seoul",
+      "map_local": null,
+      "map_note": "Named in the episode's own end credits (location cooperation list); coordinates not stated by any tier source; no pin guessed.",
+      "status": "open",
+      "refs": [
+        "Episode 12"
+      ],
+      "what_happens": "The finale's aquarium scene: Ho-jin speaks with his eyes closed before the main tank while Mu-hee listens, back to camera.",
+      "spoiler": false,
+      "visit_notes": null,
+      "source": {
+        "outlet": "Episode 12 end credits (location list), lane-verified 2026-11-30",
+        "date": "2026-11-30",
+        "url": null
+      }
+    },
+    {
+      "name": "88 Grilled Fish (88생선구이)",
+      "local_name": "88생선구이",
+      "type": "restaurant",
+      "city": "Sokcho (per credits' Sokcho City tourism cooperation; town not named on screen)",
+      "country": "South Korea",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=88%EC%83%9D%EC%84%A0%EA%B5%AC%EC%9D%B4",
+      "map_local": null,
+      "map_note": "Named in the episode's own end credits (location cooperation list); coordinates not stated by any tier source; no pin guessed.",
+      "status": "open",
+      "refs": [
+        "Episode 12"
+      ],
+      "what_happens": "The grilled-fish restaurant where Mu-hee eats with friends in the finale; the coastal trip's table. The episode does not name the town on screen; the credits thank Sokcho City's tourism office.",
+      "spoiler": false,
+      "visit_notes": null,
+      "source": {
+        "outlet": "Episode 12 end credits (location list), lane-verified 2026-11-30",
+        "date": "2026-11-30",
+        "url": null
+      }
+    },
+    {
+      "name": "Aloha Boxing Gym",
+      "local_name": "알로하복싱짐",
+      "type": "landmark",
+      "city": "Seoul (unverified)",
+      "country": "South Korea",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=Aloha%20Boxing%20Gym%20Korea",
+      "map_local": null,
+      "map_note": "Named in the episode's own end credits (location cooperation list); coordinates not stated by any tier source; no pin guessed.",
+      "status": "open",
+      "refs": [
+        "Episode 12"
+      ],
+      "what_happens": "Hiro's closing location: he trains there in the finale and receives the news of Mu-hee's waking by phone.",
+      "spoiler": false,
+      "visit_notes": null,
+      "source": {
+        "outlet": "Episode 12 end credits (location list), lane-verified 2026-11-30",
+        "date": "2026-11-30",
+        "url": null
+      }
+    },
+    {
+      "name": "The dark-sky observatory (finale)",
+      "local_name": "천문대",
+      "type": "landmark",
+      "city": "South Korea (site not named on screen; credits thank multiple Korean venues)",
+      "country": "South Korea",
+      "address": null,
+      "coords": null,
+      "map_global": "https://www.google.com/maps/search/?api=1&query=dark%20sky%20observatory%20Korea",
+      "map_local": null,
+      "map_note": "Named in the episode's own end credits (location cooperation list); coordinates not stated by any tier source; no pin guessed.",
+      "status": "open",
+      "refs": [
+        "Episode 12"
+      ],
+      "what_happens": "The series' final location: a certified dark-sky observatory where the leads sit on a bench under the dome for the last narrative shot, beneath the Milky Way. The venue is not identified on screen and no candidate is asserted.",
+      "spoiler": false,
+      "visit_notes": null,
+      "source": {
+        "outlet": "Episode 12 end credits (location list), lane-verified 2026-11-30",
+        "date": "2026-11-30",
+        "url": null
+      }
+    }
+  ],
+  "people": {
+    "name": "Hong Jung-eun & Hong Mi-ran (the Hong sisters)",
+    "korean": "홍정은 & 홍미란, 홍자매",
+    "role": "Writers",
+    "who": "Sisters writing as a duo for over two decades; by 2019 they had been writing together for 15 years. Jung-eun had previously worked three years as a TV entertainment scriptwriter. Their writing label is Studio Sot, under Imaginus. (Korea JoongAng Daily interview, 2019; Cine21, 2024-03-08)",
+    "filmography": [
+      "Sassy Girl Chun-hyang (2005)",
+      "My Girl (2005)",
+      "Couple or Trouble (2006)",
+      "Hong Gil-dong (2008)",
+      "You're Beautiful (2009)",
+      "My Girlfriend Is a Gumiho (2010)",
+      "The Greatest Love (2011)",
+      "Big (2012)",
+      "Master's Sun (2013)",
+      "Warm and Cozy (2015)",
+      "A Korean Odyssey (2017–18)",
+      "Hotel del Luna (2019)",
+      "Alchemy of Souls (2022)",
+      "Alchemy of Souls: Light and Shadow (2022–23)",
+      "Can This Love Be Translated? (2026)"
+    ],
+    "method": "Their own \"ghost trilogy\": My Girlfriend Is a Gumiho (2010) → Master's Sun (2013) → Hotel del Luna (2019) — Hotel del Luna began as the first draft of Master's Sun. (Korea JoongAng Daily, 2019). A long collaboration with director Park Jun-hwa (their Alchemy of Souls director), who was attached to the original 2019 tvN version of Can This Love Be Translated? before the project stalled and was later restarted with Yoo Young-eun directing. (News1 / Newsen, 2019; Cine21, 2024-03-08)",
+    "in_this_series": "Can This Love Be Translated? (2026) — dossier foundation/can-this-love-be-translated.md (#85); studies #22 (Storytelling), #21 (Camera Movement), #27 (Punchlines). Their stated design for the series, from the official Q&A (YTN, 2026-01-19): the interpreter's \"high-density dependency relationship\" as the premise; Ho-jin written as a \"straight-line\" communicator, Mu-hee as a \"curved\" one; the four-country structure (Kamakura = first meeting, Canada aurora = turning point, Italy = romance peak) set at the planning stage. It is their first Netflix original series."
+  }
+}
