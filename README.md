@@ -6,7 +6,7 @@ A hand-drawn, deconstructed-industrial study site: camera movements, episodes wi
 
 ## What's in here
 
-- `index.html` — the exported single-file site (v4 snapshot; a multi-page version with See more detail pages per episode, place and scene is in progress)
+- `index.html` — the exported single-file site (v5, multi-page with See more detail pages per episode, place and scene)
 - `i18n/en.json`, `i18n/vi.json` — EN source and VI translation, same keys; empty VI strings are the keys still to translate
 - `prompts.md` — the Gemini prompt for translating only the new keys, plus the VietRisk decisions
 - `data/episodes.json` — 12 episodes: headline, story line, punchlines, scenes, stills, coverage status
@@ -19,7 +19,7 @@ A hand-drawn, deconstructed-industrial study site: camera movements, episodes wi
 
 ## Status
 
-- Episodes 1–8 have scene records; stills cover episodes 1–12 (curated, 25 frames). Full info for all episodes is not yet complete — incomplete episodes are marked `[INCOMPLETE — info not yet in notes]` in the data, never filled in by invention.
+- 191 scene records across episodes 1–12; stills in the repo notes total 158, curated here to 25 frames (2 per episode + contact sheet). Full info for all episodes is not yet complete — incomplete episodes are marked `[INCOMPLETE — info not yet in notes]` in the data, never filled in by invention.
 - Coordinates are Seoul-centre only where stated; fictional places (Cozy Cafe, Bakery, Flower Shop, Convenience Store, Rainy Neon Street) have no coordinates.
 - The Vietnamese version is complete for the original sections; new episode/place/scene keys are empty in `vi.json` and ready for Gemini via `prompts.md`.
 
