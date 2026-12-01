@@ -1,0 +1,283 @@
+{
+  "_meta": {
+    "source": "phuanh004/film-craft-lab",
+    "issues": [
+      "#21 (Camera Movement)",
+      "#22 (Visual Storytelling)",
+      "#27 (Punchlines)"
+    ],
+    "note": "Graduated directly from film-craft-lab playbook lessons 26-37, storytelling plant-ledger.md (22 plants), and punchlines taxonomy."
+  },
+  "playbook_lessons": [
+    {
+      "n": 26,
+      "group": "The locked series",
+      "title": "The locked frame is a series-long default; movement is a budget, and most episodes spend none of it",
+      "body": "Verified camera movement exists in five of twelve episodes (Ep 1's aerial drift and gurney roll; Ep 3's palace-wall tracks and push-in singles; Ep 5's workday tracks; Ep 9's aisle track; Ep 10's arrival tracks and cellar push-in); seven episodes verify none at all. Transfer: in a short, decide the movement budget before the scenes — most scenes get zero, and the few spends must be chosen the way this series chooses: an entrance, a journey, a solitude."
+    },
+    {
+      "n": 27,
+      "group": "The locked series",
+      "title": "Movement is spent on entrances, vehicles, and solitude — never on conversation",
+      "body": "The drift is spent on a *place* (Civita, Ep 1), the roll on a *carried body* (the gurney POV), the first walking track on the *first shared walk* (Ep 3), the aisle track on the *couple entering together* (Ep 9), the convoy tracks on *work vehicles* (Ep 10), and the series' one verified in-scene push-in of the late episodes on *a man alone in his mother's cellar* (Ep 10). Dialogue never earns a move in twelve episodes. Transfer: when a kit scene wants a move, ask what is entering, travelling, or alone — if the answer is \"two people talking,\" lock it."
+    },
+    {
+      "n": 28,
+      "group": "The locked series",
+      "title": "Sincerity is a cut-in and a hold, at series scale",
+      "body": "Lesson 1's mechanism is the romance's whole grammar: the listening holds (Ep 1, 36:53; the booth's ~98s close-up, Ep 10) are cuts to tighter locked framings, then duration. The push-ins that do exist land on singles and solitude (Ep 3's singles; Ep 10's cellar). Transfer: for a short's sincere beat, cut closer and hold; reserve the slow push for a character alone with what they know."
+    },
+    {
+      "n": 29,
+      "group": "The locked series",
+      "title": "Focus is reassigned by cut, never racked",
+      "body": "Twelve episodes, zero verified rack focuses: every change of the sharp plane is an edit (the focus-split singles, Ep 4's Badlands; the mother's planes flipping *at a cut*, Ep 12; the video call's sharp screen against the soft foreground head, changed only by cutting). Transfer: in the kit, swap the sharp layer at the cut; a rack is a different show's sentence."
+    },
+    {
+      "n": 30,
+      "group": "The locked series",
+      "title": "A transition hoarded is a transition that means",
+      "body": "The series owns exactly two fades and one superimposition in twelve episodes, each spent once on a threshold: a fade for a blackout (Ep 1) and for a goodbye to a delusion (Ep 12) — both times a self going dark; a superimposition for a presence-without-a-body (Ep 5), pointedly *not* spent when the same presence is conjured again (Ep 8's cut on the eyelid). Hard cuts carry everything else, including every entrance of the past (the flashbacks' grade changes at cuts). Transfer: give a short one special transition and one threshold to spend it on; the audience will feel the hoarding as value."
+    },
+    {
+      "n": 31,
+      "group": "Distance, contact, duration",
+      "title": "Returned setups are the memory — and the finale is the first frame at opposite values",
+      "body": "The bench (Ep 1: two backs, a measured gap, haze, ~5s) returns as the final shot (Ep 12: two backs, no gap, the Milky Way, ~30s). Returns also work subtractively (Ep 5's lake wide, returned with him removed by the edit) and as instruments re-read (the booth's seat: centre placement → empty seat → mirror → focus planes → a soft foreground layer). Transfer: build a short's last frame as its first frame with every measurement inverted; the audience's memory does the emotional work (the YOLO lesson 23, at series scale)."
+    },
+    {
+      "n": 32,
+      "group": "Distance, contact, duration",
+      "title": "The contact law: rationed contact is measured in distance, light, and mediation",
+      "body": "Across twelve episodes the touch ledger escalates by register — deniable (a fingertip landing, a steadying grab, a high five) → functional (a piggyback carry) → charged (a kiss in a power cut, lit by a phone) → sustained (a ~40s bridge embrace inside a locked frame; a sofa embrace) → playful (a lift) → ordinary (a hand-hold in a station wide, unannounced). Contact is granted at maximum remove (the staircase intercut, Ep 10), in the worst light (the dark room, Ep 11), or inside another frame (a mirror, Ep 8; a film, Ep 7; a screen, Ep 12) — and the rationing ends not with a bigger gesture but with contact becoming unremarkable. Transfer: when a short rations touch, vary the *terms* (distance, light, mediation), not just the count; let the final contact be the most ordinary framing of the film."
+    },
+    {
+      "n": 33,
+      "group": "Distance, contact, duration",
+      "title": "Duration is the argument: the longest holds are the thesis statements",
+      "body": "The series' longest verified holds are its meanings: the envoy's monologue close-up (≥8:48, Ep 11 — the apparition speaking, eyes closed), Mu-hee's sofa single (~100s, Ep 12 — listening to the truth), the booth's listening close-up (~98s, Ep 10), the final bench (~30s against Ep 1's ~5s). Transfer: give a short's thesis the longest hold in the piece, and let it be a face listening or speaking — duration is how this grammar underlines."
+    },
+    {
+      "n": 34,
+      "group": "Distance, contact, duration",
+      "title": "Between-ness is staged as depth",
+      "body": "The interpreter's position is told entirely in depth planes: literal centre placement (Ep 1) → one empty seat between them (Ep 6) → a two-shot that exists only in a mirror (Ep 8) → focus planes instead of a three-shot (Ep 10) → a soft back-of-head in the foreground of a sharp screen (Ep 12) → alongside, backs to camera, facing the same way (the final shot). Transfer: stage a mediator's arc as a migration through depth planes; the resolution is not a closer frame but a shared direction."
+    },
+    {
+      "n": 35,
+      "group": "Distance, contact, duration",
+      "title": "Withhold the event; show the faces before and the damage after",
+      "body": "The fall is never shown (Ep 1), the stumble's rescuer never arrives (Ep 3), the fight and the deliberate fall fall in the gaps (Ep 10), the lift's set-down is elided (Ep 12), the run-back is never filmed (Ep 6) — and the apparition never gets a door: she is discovered, materialises in a wide, or is already in the room. Transfer: cut around the event and hold the before/after faces; an entrance withheld is a presence established."
+    },
+    {
+      "n": 36,
+      "group": "Distance, contact, duration",
+      "title": "POV is reserved for the tended body",
+      "body": "Two POV shots in twelve episodes: the gurney roll (Ep 1) and the waking (Ep 12) — the camera takes the heroine's eyes only when her body is being carried or examined. Transfer: spend a short's single POV on the moment the character is most helpless; its rarity is its tenderness."
+    },
+    {
+      "n": 37,
+      "group": "Method",
+      "title": "The evidence discipline",
+      "body": "This study's corrections are its method, graduated: paired frames or it isn't a claim (the Ep 2 ward, found by a sibling's map after 30s sampling missed an alternation — *sampling cadence is set by the alternation, not by habit*); paired samples across an intercut can fake a hold (Ep 10's \"39-second kiss\"); a post-seek frame is stale until a frame change confirms it (Ep 9's parapet); a dark scene is not a fade (Ep 11's floor shot); a gradient across returned setups is a hypothesis, not a push-in (Ep 11's sofa, left unclaimed). Endings are watched continuously or not claimed (Eps 6, 10, 11 taught this in three dialects). And the source rule: name the stream before treating a disagreement as a correction — two endings (Eps 6, 10) and one scene's coverage (Ep 12's sofa) stand in the record in two versions, both verified, neither overwritten. A work is partly a property of its stream; the record that keeps both is stronger than either."
+    }
+  ],
+  "plant_ledger": [
+    {
+      "n": 1,
+      "plant": "**Papago** — the translation app named as the miserable alternative to a human voice",
+      "planted": "Ep 1, ~20:48",
+      "paid_off": "Ep 2, ~3:55 (partial)",
+      "note": "The show's thesis stated as a product comparison. First return: as a hashtag of gratitude (#Papago) under Mu-hee's pier post — the app absorbed into the thank-you, not a rival. Still open: whether it ever returns as a tool or a failure point."
+    },
+    {
+      "n": 2,
+      "plant": "**9,989 followers** — Mu-hee's Instagram count, eleven short of 10,000; her follow request, his refusal, and the follow staked on a directions bet (~44:37) which she wins (~45:27)",
+      "planted": "Ep 1, ~41:25–45:27",
+      "paid_off": "Ep 2 (in scale, not in kind)",
+      "note": "Corrected 2026-11-29: this lane's audio pass misheard the count as 198; the SRT is unambiguous (9,989), and the beat's arithmetic only works on that figure (Punchlines' cross-lane correction, their PR #79). The follow is won but unpaid at Ep 1's end. Ep 2 pays the *scale*: her pier post runs 1,367 → 1,020,000 likes, far past 10,000. But the follow itself is never shown — he views the post three times and holds her phone in both hands (Ep 2, ~33:09) without the tap appearing on screen. The bet's payment remains unpaid; still open. Ep 3: still never tapped; Instagram surfaces obliquely — Ji-seon is the woman the production found by following Ho-jin's Instagram trail (the app as discovery route, not a follow)."
+    },
+    {
+      "n": 3,
+      "plant": "**The gifted dinner for two** — an Italian client's unusable reservation, passed to Ho-jin via an interpreting call",
+      "planted": "Ep 1, ~35:46; agreed ~37:57",
+      "paid_off": "**Ep 2, ~29:43–34:12**",
+      "note": "Eaten: pasta and wine at the red-check table — the leads' first shared meal. CLOSED."
+    },
+    {
+      "n": 4,
+      "plant": "**The sea-dragon legend** of Enoshima",
+      "planted": "Ep 1, ~42:13",
+      "paid_off": "—",
+      "note": "Told on the bench at the distance frame; legends in this writer's work usually return as structure, not decoration."
+    },
+    {
+      "n": 5,
+      "plant": "**The birthday-gift story** — the \"very old story\" Mu-hee tells as a veiled confession",
+      "planted": "Ep 1, ~43:16",
+      "paid_off": "Ep 1, ~56:59 (partial)",
+      "note": "The birthday cake in the fan-messages room answers the story inside the same episode; whether the confession itself is ever answered stays open."
+    },
+    {
+      "n": 6,
+      "plant": "**The black folder/script** Mu-hee clutches through the audition",
+      "planted": "Ep 1, ~19:41",
+      "paid_off": "—",
+      "note": "Carried like a shield in the meeting scene; contents unstated."
+    },
+    {
+      "n": 7,
+      "plant": "**The failed earlier shoot** — Mu-hee filmed in the same Italian location before, when she \"really couldn't act\"",
+      "planted": "Ep 1, ~4:42–5:47",
+      "paid_off": "—",
+      "note": "Her history with this place predates the series; the present shoot is a return match."
+    },
+    {
+      "n": 8,
+      "plant": "**Spain** — Ho-jin's planned months away, the reason he declines the author's next job",
+      "planted": "Ep 1, ~9:52",
+      "paid_off": "**Ep 3 (transformed)**",
+      "note": "Spain is never named in Ep 3. The months-away plan pays off as Romantic Trip (~three months, Europe/North America, Canada next month) and the aurora trip — and its motive is exposed: the absence was an escape from his brother Yong-woo's wedding to Ji-seon. The destination changed; the escape did not. CLOSED as a plant; the wedding is tracked separately (#17)."
+    },
+    {
+      "n": 9,
+      "plant": "**The fireworks she never saw** — the voiceover image inside the fall",
+      "planted": "Ep 1, ~53:15",
+      "paid_off": "—",
+      "note": "The film-within's image for a life unlived; the kind of line this show is likely to cash visually."
+    },
+    {
+      "n": 10,
+      "plant": "**\"Hiro\"** — the farewell being arranged in Japanese on the Italy set",
+      "planted": "Ep 1, ~4:42–5:47",
+      "paid_off": "**Ep 2, ~1:01:15**",
+      "note": "Hiro Kurosawa appears at the Tokyo Film Festival red carpet, arm-in-arm with Mu-hee for the cameras, then faces Ho-jin in the lobby standoff. CLOSED as a plant; opens as a character."
+    },
+    {
+      "n": 11,
+      "plant": "**The pier post as an object** — Mu-hee's Instagram post of Ho-jin alone on the Enoshima pier, dated 8 Apr 2024, captioned with #Papago and #ThankfulPerson",
+      "planted": "Ep 2, ~3:55",
+      "paid_off": "—",
+      "note": "Shown three times in Ep 2 at two scales (1,367 likes as posted; 1,020,000 likes in the present). Her fame's founding image is his solitude; the show keeps re-showing it, so track every return and its count. Absent in Ep 3."
+    },
+    {
+      "n": 12,
+      "plant": "**The green \"Fall in love with…\" van pillow**",
+      "planted": "Ep 2, ~22:21",
+      "paid_off": "—",
+      "note": "Recurs in the same van at ~45:06 the same episode. Not seen in Ep 3. A slogan riding in the work vehicle; the kind of background text this show cashes later."
+    },
+    {
+      "n": 13,
+      "plant": "**Luggage and the two names** — his airport trolley, her stacked black trunks, and the director's chair lettered with both her names (Do Ra-mi / Cha Mu-hee)",
+      "planted": "Ep 2, ~0:24 / ~20:35 / ~3:17",
+      "paid_off": "—",
+      "note": "Travel as the leads' shared condition, and the identity split (actress/character) carried as set dressing."
+    },
+    {
+      "n": 14,
+      "plant": "**The falling dream** — Mu-hee falling/floating in darkness in the pale blue gown; a full-frame top-down of the red carpet (three full-frame dream shots, hard cuts, impact withheld)",
+      "planted": "Ep 2, ~1:00:45",
+      "paid_off": "—",
+      "note": "Ep 1's wire fall returned as fame's dream-image, at the red carpet. Whether the fall imagery recurs (and where it lands) is a series-level thread. Ep 3: partial recurrence as event, not image — a near-fall in front of the cameras (~39:27–42:37), hands grabbing her; the accident is also invoked twice as the hallucinations' likely cause."
+    },
+    {
+      "n": 15,
+      "plant": "**The omamori charm** — a small pink-and-white omamori on a braided cord, held in Ho-jin's hand in the study; whose it is and where it came from is unstated",
+      "planted": "Ep 2, ~38:33–39:20",
+      "paid_off": "—",
+      "note": "A keepsake object planted in an insert close-up, in the same passage as the ward insert and the memory montage."
+    },
+    {
+      "n": 16,
+      "plant": "**Romantic Trip, Canada, the aurora** — the travel-romance show (~three months, Europe/North America); Canada shoot next month; the aurora named as what Mu-hee wants to see on the trip",
+      "planted": "Ep 3, ~20:54 / ~48:54",
+      "paid_off": "—",
+      "note": "Ep 3 ends with the leads agreeing to travel together. **Ep 4: travel begun — the whole episode is the Banff shoot and filming is in progress; the aurora is neither seen nor mentioned.** The series' travel engine for the middle episodes."
+    },
+    {
+      "n": 17,
+      "plant": "**The Ji-seon–Jin-seok wedding** — Shin Ji-seon (Romantic Trip's director, the woman Ho-jin likes) is to marry his older half-brother Na Jin-seok (the flashy writer) next month — Jin-seok's unilateral decision; Ji-seon had not yet been told",
+      "planted": "Ep 3, ~36:17–39:27",
+      "paid_off": "—",
+      "note": "The true motive under the Spain plant (#8): Ho-jin's months away were an escape from this wedding. Corrected 2026-11-30 (Punchlines PR #97): the groom is Na Jin-seok, not Kim Yong-woo (who is Mu-hee's manager). Whether the wedding happens, and what the show does with the date, is a timed thread. **Ep 4 update: Ho-jin now says the wedding is next week** (Ep 3 said next month) and repeats that the shoot is his escape from it; Ji-seon still shows no knowledge of the decree."
+    },
+    {
+      "n": 18,
+      "plant": "**Kim Young-hwan and the languages thesis** — the Ep 1 novelist, in his study in the late Mr. Yoon's house, corrects Ho-jin's guess at the count: as many languages as there are people in the world",
+      "planted": "Ep 3, ~42:37–45:48",
+      "paid_off": "—",
+      "note": "The series' thesis spoken by the writer whose words Ho-jin used to carry. Corrected 2026-11-30 (Punchlines PR #97): the speaker is Young-hwan, not Ho-jin's father (who appears in Ep 3 only inside the family photograph handled in this scene), and no '7,800' figure exists in the episode — Ho-jin's 'over 7,100' is wrong in-story and is corrected in dialogue."
+    },
+    {
+      "n": 19,
+      "plant": "**Mu-hee's estranged mother** — Mu-hee left home in high school and cut ties; \"no one was there for her mother\"",
+      "planted": "Ep 3, ~8:16–14:33",
+      "paid_off": "—",
+      "note": "Told inside the Do Ra-mi confession, to Ho-jin alone. A wound-thread parallel to the fall: family, not fame."
+    },
+    {
+      "n": 20,
+      "plant": "**The psychiatry route** — a doctor's relayed assessment (no physical abnormality; clear hallucination symptoms; counselling recommended; likely accident trauma); a shaman already consulted, who said it is not a ghost; psychiatrist and psychiatric nurse in the Ep 3 credits",
+      "planted": "Ep 3",
+      "paid_off": "—",
+      "note": "The medical frame for the Do Ra-mi apparitions is opened but not yet entered on screen."
+    },
+    {
+      "n": 21,
+      "plant": "**Do Ra-mi as apparition** — Mu-hee sees her character standing before her; confessed to Ho-jin in private",
+      "planted": "Ep 3, ~8:16–14:33",
+      "paid_off": "—",
+      "note": "Ep 4: analysed aloud by Mu-hee herself (a malicious comment speaking her worst thoughts; the fear of being left alone when the applause fades); Ho-jin's answer is encouragement, not medicine (the psychiatry route, #20, does not advance on screen). In Ep 4's final shot a tan-coated woman stands alone, out of focus, in the street between the leads' profiles — **staging confirmed by CM's frames (PR #106)**, with an adjacent locked medium close-up of the figure alone (19s); identity filed on Punchlines' audio evidence as Mu-hee's perception made visible."
+    },
+    {
+      "n": 22,
+      "plant": "**The four-leaf clover** — Mu-hee finds/holds a four-leaf clover to the sun; a clover mark on a cloth in Ho-jin's memory-insert; a sprig kept in Ho-jin's hand",
+      "planted": "Ep 5, 0:00 / ~45:18 / ~1:00:47",
+      "paid_off": "—",
+      "note": "An object-arc inside one episode: her luck becomes his keepsake — the final shot is the clover in his hand at a roadside breakdown. Punchlines' Ep 5 log settles the words: the clover is carried in dialogue at every transfer, and the 'miracle' of the final stretch is worked from TWO clovers — the one Ho-jin kept, plus one he found at the accident scene."
+    }
+  ],
+  "punchlines_lane": {
+    "issue": "phuanh004/film-craft-lab#27",
+    "total_gags": 210,
+    "episodes": 12,
+    "per_episode": [
+      20,
+      20,
+      20,
+      18,
+      18,
+      16,
+      16,
+      16,
+      16,
+      19,
+      16,
+      17
+    ],
+    "subtitles": "KO + KO SDH + EN + EN SDH + VI for all 12 episodes",
+    "taxonomy": [
+      {
+        "id": "faithful-betrayal",
+        "en": "Faithful-betrayal — the interpretation renders the words exactly and the meaning not at all, or betrays the words to save the meaning.",
+        "vi": "Phản bội trung thành: diễn đạt đúng từng chữ nhưng sai hẳn ý, hoặc bẻ chữ để giữ trọn ý."
+      },
+      {
+        "id": "third-language-swerve",
+        "en": "Third-language swerve — a line routed through a language neither speaker owns, and what the detour adds or eats.",
+        "vi": "Đường vòng ngôn ngữ thứ ba: câu thoại đi qua ngôn ngữ không ai sở hữu và phần nghĩa thêm vào hoặc rơi rụng."
+      },
+      {
+        "id": "subtitle-vs-ear-gap",
+        "en": "Subtitle-vs-ear gap — the joke exists only between the spoken line and the subtitle line; invisible to a subtitle-only study.",
+        "vi": "Khoảng lệch tai nghe và phụ đề: mảng hài chỉ nằm giữa lời thoại gốc và dòng phụ đề."
+      },
+      {
+        "id": "register-smuggling",
+        "en": "Register smuggling — politeness level, dialect, era or intimacy carried across the interpretation, or quietly dropped by it.",
+        "vi": "Buôn lậu sắc thái kính ngữ: mức độ lịch sự, phương ngữ hay sự thân mật được giữ lại hoặc âm thầm bỏ đi khi dịch."
+      }
+    ]
+  }
+}
