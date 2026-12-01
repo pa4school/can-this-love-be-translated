@@ -3,9 +3,12 @@
     "coordinate_note": "Geocoding returned CITY-level only for all three real places: 37.55886, 126.99989, matched_level CITY. That is Seoul centre, not a precise landmark coordinate. Do NOT present it as the coordinate of N Seoul Tower, Myeongdong, or the Han River. Real places below use that point only as an approximate Seoul centre, marked approximate. Fictional places have coordinates null.",
     "maps": [
       "assets/maps/media-generation-cute-seoul-map-0-04b73de8-392d-4c63-bda6-def9805b18d1.webp",
-      "assets/maps/media-generation-cute-myeongdong-walk-map-0-2a38e432-78c2-4796-9a7b-2c6bab57d278.webp"
+      "assets/maps/media-generation-cute-myeongdong-walk-map-0-2a38e432-78c2-4796-9a7b-2c6bab57d278.webp",
+      "assets/maps/media-generation-cute-japan-map-0-4ba212bd-0eab-4a97-ab7e-465fe2589701.webp",
+      "assets/maps/media-generation-cute-canada-map-v2-0-abec77ac-5812-4bc6-a303-e1f2963ca718.webp",
+      "assets/maps/media-generation-cute-italy-map-0-91930fe0-e868-4f57-8438-6f3f4d91cc8c.webp"
     ],
-    "note": "Places are organized by the number on the cute Seoul map, then by the Myeongdong walk stops. Real places are real places named in notes.md / scene JSONs. Fictional places are illustrative and have no real address. The 'scenes' field now holds real scene_ids from data/scenes.json (or [] where no real scene names the place). New places have coordinates null; the Seoul centre approximate from the earlier geocoding is kept only on the original Seoul places, marked city-level. 18 foundation filming locations added 2026-12-01 from foundation/locations/can-this-love-be-translated.locations.json (coords null throughout in the source; no pin guessed). They are real filming locations, kept distinct from the in-story Seoul places and the fictional cute-map places.",
+    "note": "Places are organized by the number on the cute Seoul map, then by the Myeongdong walk stops. Real places are real places named in notes.md / scene JSONs. Fictional places are illustrative and have no real address. The 'scenes' field now holds real scene_ids from data/scenes.json (or [] where no real scene names the place). New places have coordinates null; the Seoul centre approximate from the earlier geocoding is kept only on the original Seoul places, marked city-level. 18 foundation filming locations added 2026-12-01 from foundation/locations/can-this-love-be-translated.locations.json (coords null throughout in the source; no pin guessed). They are real filming locations, kept distinct from the in-story Seoul places and the fictional cute-map places. Three more cute maps added 2026-12-01 (v13): Japan (Kamakura/Enoshima/Tokyo), Canada (Calgary/Canmore/Banff, aurora candidates A+B both flagged unresolved), Italy (Civita/Montalcino/Siena & Florence/Rome). All five maps are schematic, not to scale; positions are illustrative, coordinates null throughout.",
     "seoul_centre_approx": {
       "lat": 37.55886,
       "lon": 126.99989,
@@ -330,7 +333,10 @@
       "coordinates": null,
       "map": {
         "region_group": "Italy",
-        "label": "Rome"
+        "label": "Rome",
+        "number": 4,
+        "icon": "pin",
+        "marker_color": "Klein Blue"
       }
     },
     {
@@ -361,7 +367,7 @@
       "map": {
         "icon": "pin",
         "marker_color": "Klein Blue",
-        "number": null
+        "number": 1
       },
       "real": true,
       "foundation": true,
@@ -394,7 +400,7 @@
       "map": {
         "icon": "pin",
         "marker_color": "Klein Blue",
-        "number": null
+        "number": 2
       },
       "real": true,
       "foundation": true,
@@ -427,7 +433,7 @@
       "map": {
         "icon": "pin",
         "marker_color": "Klein Blue",
-        "number": null
+        "number": 3
       },
       "real": true,
       "foundation": true,
@@ -460,7 +466,7 @@
       "map": {
         "icon": "pin",
         "marker_color": "Klein Blue",
-        "number": null
+        "number": 1
       },
       "real": true,
       "foundation": true,
@@ -493,7 +499,7 @@
       "map": {
         "icon": "pin",
         "marker_color": "Klein Blue",
-        "number": null
+        "number": 2
       },
       "real": true,
       "foundation": true,
@@ -526,7 +532,7 @@
       "map": {
         "icon": "pin",
         "marker_color": "Klein Blue",
-        "number": null
+        "number": 3
       },
       "real": true,
       "foundation": true,
@@ -557,7 +563,7 @@
       "map": {
         "icon": "pin",
         "marker_color": "Klein Blue",
-        "number": null
+        "number": 1
       },
       "real": true,
       "foundation": true,
@@ -588,7 +594,7 @@
       "map": {
         "icon": "pin",
         "marker_color": "Klein Blue",
-        "number": null
+        "number": 2
       },
       "real": true,
       "foundation": true,
@@ -619,7 +625,7 @@
       "map": {
         "icon": "pin",
         "marker_color": "Klein Blue",
-        "number": null
+        "number": 3
       },
       "real": true,
       "foundation": true,
@@ -650,7 +656,7 @@
       "map": {
         "icon": "pin",
         "marker_color": "Klein Blue",
-        "number": null
+        "number": 4
       },
       "real": true,
       "foundation": true,
@@ -681,7 +687,7 @@
       "map": {
         "icon": "pin",
         "marker_color": "Klein Blue",
-        "number": null
+        "number": 5
       },
       "real": true,
       "foundation": true,
@@ -712,7 +718,7 @@
       "map": {
         "icon": "pin",
         "marker_color": "Klein Blue",
-        "number": null
+        "number": 6
       },
       "real": true,
       "foundation": true,
@@ -743,7 +749,7 @@
       "map": {
         "icon": "pin",
         "marker_color": "Klein Blue",
-        "number": null
+        "number": 7
       },
       "real": true,
       "foundation": true,
@@ -774,7 +780,7 @@
       "map": {
         "icon": "pin",
         "marker_color": "Klein Blue",
-        "number": null
+        "number": 8
       },
       "real": true,
       "foundation": true,

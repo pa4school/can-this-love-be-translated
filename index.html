@@ -200,6 +200,7 @@ h2{font-family:var(--font-hand);font-size:var(--fs-h2);line-height:1.1;margin:0}
 .marker-btn{position:absolute;transform:translate(-50%,-50%);width:44px;height:44px;min-height:44px;border-radius:50% 46% 52% 48%/48% 52% 46% 54%;border:2.5px solid var(--ink);background:var(--bar,var(--sunny));color:var(--ink);font-family:var(--font-hand);font-size:1.15rem;line-height:1;cursor:pointer;box-shadow:var(--hard-sm);z-index:4;display:grid;place-items:center;padding:0}
 .marker-btn:hover,.marker-btn:focus-visible{outline:3px solid var(--klein);outline-offset:2px}
 .marker-btn.dim{opacity:.22;filter:grayscale(.7)}
+.marker-btn.conflict{outline:2px dashed var(--persimmon);outline-offset:2px}
 .marker-btn.wide{width:auto;height:38px;min-height:38px;border-radius:var(--wob3);padding:2px 10px;font-size:.85rem}
 .map-tip{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);background:var(--card);border:2px solid var(--ink);border-radius:var(--wob3);padding:4px 12px;font-size:.85rem;font-weight:600;box-shadow:var(--hard-sm);z-index:5;pointer-events:none;white-space:normal;text-align:center;max-width:92%}
 .place-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:var(--s3);margin-top:var(--s3)}
@@ -489,6 +490,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
         </div>
         <figcaption><span class="fig">Fig. 11 — Myeongdong walk map</span><span class="spec" data-chrome="walkMapSpec">Cherry Blossom Lane · 4 stops · 100m bar is illustrative</span></figcaption>
       </figure>
+      <figure class="plate sketch b2 taped" style="margin:0;transform:rotate(-.6deg)">
+        <div class="map-stage" id="japan-map-stage">
+          <img src="assets/maps/media-generation-cute-japan-map-0-4ba212bd-0eab-4a97-ab7e-465fe2589701.webp" alt="Cute hand-drawn illustrative map of Kamakura and Enoshima, Japan, not to scale: 1 Enoshima Island with lighthouse, 2 Kamakura Town with Goryo Shrine and the Enoden railway level crossing, 3 Tokyo Opera City, and Sagami Bay along the bottom" width="1920" height="1280" loading="lazy" decoding="async">
+        </div>
+        <figcaption><span class="fig">Fig. 12 — Cute Japan map</span><span class="spec" data-chrome="japanMapSpec">1 Enoshima · 2 Kamakura · 3 Tokyo Opera City · Enoden line · not to scale</span></figcaption>
+      </figure>
+      <figure class="plate sketch taped" style="margin:0;transform:rotate(.6deg)">
+        <div class="map-stage" id="canada-map-stage">
+          <img src="assets/maps/media-generation-cute-canada-map-v2-0-abec77ac-5812-4bc6-a303-e1f2963ca718.webp" alt="Cute hand-drawn illustrative map of Calgary, Canmore and Banff, Alberta, Canada, not to scale: 1 Lougheed House, 2 Heritage Park, 3 Rotary Park viewpoint, 4 Quarry Lake, 5 Banff mountains and pedestrian bridge, 6 Horseshoe Canyon badlands, 7 Aurora Lake A and 8 Aurora Lake B, both with question marks — the aurora location is unresolved" width="1920" height="1280" loading="lazy" decoding="async">
+        </div>
+        <figcaption><span class="fig">Fig. 13 — Cute Canada map</span><span class="spec" data-chrome="canadaMapSpec">1–6 Calgary–Banff · 7 A · 8 B aurora candidates, unresolved · not to scale</span></figcaption>
+      </figure>
+      <figure class="plate sketch b2 taped" style="margin:0;transform:rotate(-.6deg)">
+        <div class="map-stage" id="italy-map-stage">
+          <img src="assets/maps/media-generation-cute-italy-map-0-91930fe0-e868-4f57-8438-6f3f4d91cc8c.webp" alt="Cute hand-drawn illustrative map of Tuscany and Rome, Italy, not to scale: 1 Civita di Bagnoregio hilltop town, 2 Montalcino Fortress, 3 Siena and Florence, 4 Rome with the Colosseum, and the Tyrrhenian Sea along the bottom" width="1920" height="1280" loading="lazy" decoding="async">
+        </div>
+        <figcaption><span class="fig">Fig. 14 — Cute Italy map</span><span class="spec" data-chrome="italyMapSpec">1 Civita · 2 Montalcino · 3 Siena &amp; Florence · 4 Rome · Ep 1 castle = Civita × Montalcino · not to scale</span></figcaption>
+      </figure>
     </div>
     <div class="walk-block">
       <h3 id="walk-name">Myeongdong walk</h3>
@@ -595,9 +614,30 @@ const GROUPS = {static:"locked",pan:"locked",tilt:"locked",dolly:"moving",tracki
 const BARS = ['var(--pink)','var(--klein)','var(--sage)','var(--sunny)','var(--persimmon)'];
 const SOFTS = ['var(--pink-soft)','var(--klein-soft)','var(--sage-soft)','var(--sunny-soft)','var(--persimmon-soft)','var(--pink-soft)'];
 const MARKER_VARS = {'sunny yellow':'var(--sunny)','pastel pink':'var(--pink)','persimmon orange':'var(--persimmon)','sage green':'var(--sage)','Klein Blue':'var(--klein)'};
+const BADGE_DARK = '#000000', BADGE_LIGHT = '#ffffff';
+function badgeLum(rgb){
+  const m = String(rgb || '').match(/(\d+)[,\s]+(\d+)[,\s]+(\d+)/);
+  if (!m) return 0.5;
+  const f = function(v){ v = v/255; return v<=0.03928 ? v/12.92 : Math.pow((v+0.055)/1.055, 2.4); };
+  return 0.2126*f(+m[1]) + 0.7152*f(+m[2]) + 0.0722*f(+m[3]);
+}
+function badgeTextColor(bg){
+  const lb = badgeLum(bg);
+  const vsDark = (lb + 0.05) / 0.05;
+  const vsLight = 1.05 / (lb + 0.05);
+  return vsDark >= vsLight ? BADGE_DARK : BADGE_LIGHT;
+}
+function fixBadgeContrast(root){
+  (root || document).querySelectorAll('.mapnum,.marker-btn').forEach(function(el){
+    try { el.style.color = badgeTextColor(getComputedStyle(el).backgroundColor); } catch (e) {}
+  });
+}
 const PLACES_META = {'n-seoul-tower':{coords:true},'myeongdong':{coords:true},'cozy-cafe':{coords:false},'rainy-neon-street':{coords:false},'bakery':{coords:false},'flower-shop':{coords:false},'convenience-store':{coords:false}};
 const SEOUL_POS = {'n-seoul-tower':[50,15],'myeongdong':[44,46],'cozy-cafe':[29,62],'rainy-neon-street':[73,58],'han-river':[56,90]};
 const WALK_POS = {'cozy-cafe':[15,50],'bakery':[38,44],'flower-shop':[62,50],'convenience-store':[85,44]};
+const JAPAN_POS = {'f-enoshima':[24,62],'f-kamakura':[50,34],'f-tokyo-opera-city-galleria':[84,23]};
+const CANADA_POS = {'f-lougheed-house':[16,15],'f-heritage-park-historical-village':[16,55],'f-rotary-park-mt-pleasant-viewpoint-crescent-heights':[34,40],'f-quarry-lake-canmore':[28,83],'f-banff':[70,48],'f-horseshoe-canyon-drumheller-badlands':[88,62],'f-upper-kananaskis-lake':[52,25],'f-lake-louise':[82,25]};
+const ITALY_POS = {'f-civita-di-bagnoregio':[17,48],'f-montalcino-fortress-fortezza-di-montalcino':[46,33],'f-siena-and-florence-tuscany-unit':[80,28],'rome':[82,57]};
 const SHEET_IMAGES = [
   ['character-sheet', 'assets/sheets/media-generation-character-sheet-0-96881632-30ec-44b6-a487-372b9e2341a6.webp'],
   ['scene-sheet', 'assets/sheets/media-generation-scene-sheet-0-3247afb9-31af-4c70-80e2-5053629177e2.webp'],
@@ -614,12 +654,12 @@ const REPO_FILES = [
   ['data/stills.json', 'stills.json — 159 stills'],
   ['data/foundation.json', 'foundation.json — dossier + 18 locations'],
   ['data/craft.json', 'craft.json — 12 lessons, 22 plants, punchlines'],
-  ['data/images.json', 'images.json — 14 generated images']
+  ['data/images.json', 'images.json — 24 generated images']
 ];
 
 const CHROME = {
-  en:{brandUnit:"Camera Movement · Unit C-01",navFiles:"Files",browse:"Browse movement types ↓",getFiles:"Get the i18n files",stamp:"VI translation ready · checked in",heroNote:"the interpreter walks with them ↑",stickerFig:"Sticker sheet ×10 — peel before the shoot",ovNote:"the poster leads ↓",honesty:"Nothing above is invented plot. Every block on this sheet is filled from the notes.",posterSpec:"one umbrella, two people, one interpreter",mvNote:"four moves, drawn to scale ↓",shotNote:"words tangle, the camera untangles",knotSpec:"speech in, speech out, heart in the middle",glossNote:"all six decided",thTerm:"Term (EN)",thContext:"Context",thRisk:"Risk in Vietnamese",thDecision:"VI decision",glossFoot:"Decide each term once in prompts.md, then use it everywhere. All six terms are decided.",notesNote:"pencil first, ink later",dollySpec:"camera on rails, arrows in persimmon",filesTitle:"Files for the Vietnamese version",filesStamp:"VI ready",filesIntro:"English is the source of truth. All JSON and prompt files are linked directly below.",enCard:"Complete English source. Do not change keys.",viCard:"Vietnamese version, same keys as en.json. All six VietRisk decisions are filled in.",mdCard:"The Gemini text, the key check, tone rules, and the VietRisk table with all six decisions recorded.",dlEn:"Download en.json",dlVi:"Download vi.json",dlMd:"Download prompts.md",copyBtn:"Copy Gemini text",previewSum:"Preview — Gemini text (from prompts.md)",howSum:"How the i18n works",chip:"EN complete · VI ready · 6/6 VietRisk decided",searchPh:"Search movement — try dolly, tracking, locked…",fAll:"All",fLocked:"Locked / rotating",fMoving:"Camera moves",fLens:"Lens only",why:"Why it matters here",example:"Example",empty:"No movement type matches that search.",fromNotes:"FROM NOTES",bannerSuffix:"strings are still empty in vi.json, so English is shown for those.",copied:"Copied. Paste into Gemini with en.json attached.",copyBlocked:"Copy blocked here — download prompts.md above and copy from there.",navCast:"Characters & Scenes",castTitle:"Characters and Scenes",castNote:"roles only, no names — yet",castIntro:"The design sheets for the three roles and the world they move through. Labels stay as roles (Interpreter, Her, Him) because the notes name no one.",role1:"INTERPRETER — headphones, notebook, sage",role2:"HER — pink bow, pastel pink",role3:"HIM — Klein cap, coffee, sunny backpack",charSpec:"front / side / smile · props · swatches",sceneSpec:"1 café meeting · 2 mix-up · 3 blossom walk · 4 tracking · 5 umbrella · 6 dusk confession",exprSpec:"happy · confused · shy · surprised · laughing",locSpec:"café · Myeongdong blossoms · tower at dusk · rainy neon",placesNote:"follow the numbers ↓",seoulMapSpec:"1 tower · 2 Myeongdong · 3 café · 4 rainy neon · not to scale",walkMapSpec:"Cherry Blossom Lane · 4 stops · 100m bar is illustrative",scenesNote:"191 real scenes ↓",realTag:"Real place",fictionalTag:"Fictional — no real address",filmingTag:"Filming location",noCoord:"No coordinates — fictional",noCoordVerify:"No coordinates (unverified)",approxCoord:"≈ 37.55886, 126.99989 · Seoul centre only",scenesLabel:"Scenes here",episodeLabel:"Episode",timeLabel:"Timestamp",movementLabel:"Movement",placeLabel:"Place",moodLabel:"Mood",cameraLabel:"Camera",withLabel:"With",stopLabel:"Stop"},
-  vi:{brandUnit:"Chuyển động máy quay · Tổ C-01",navFiles:"Tệp",browse:"Xem các kiểu chuyển động ↓",getFiles:"Lấy các tệp i18n",stamp:"Bản dịch VI sẵn sàng · đã kiểm tra",heroNote:"phiên dịch viên đi cùng họ ↑",stickerFig:"Tờ sticker ×10 — bóc trước khi quay",ovNote:"poster mở đầu ↓",honesty:"Không có chi tiết cốt truyện nào bị tự bịa ở trên.",posterSpec:"một cây dù, hai người, một phiên dịch viên",mvNote:"bốn chuyển động, vẽ đúng tỉ lệ ↓",shotNote:"lời nói rối, máy quay gỡ rối",knotSpec:"lời vào, lời ra, trái tim ở giữa",glossNote:"cả sáu từ đã chốt",thTerm:"Thuật ngữ (EN)",thContext:"Ngữ cảnh",thRisk:"Rủi ro khi dịch sang tiếng Việt",thDecision:"Quyết định VI",glossFoot:"Mỗi thuật ngữ chỉ quyết một lần trong prompts.md rồi dùng ở mọi nơi. Cả sáu thuật ngữ đã chốt.",notesNote:"chì trước, mực sau",dollySpec:"máy trên ray, mũi tên màu hồng (persimmon)",filesTitle:"Các tệp cho bản tiếng Việt",filesStamp:"VI sẵn sàng",filesIntro:"Tiếng Anh là bản gốc. Tất cả tệp JSON và prompt được liên kết trực tiếp bên dưới.",enCard:"Bản gốc tiếng Anh hoàn chỉnh. Không đổi khóa.",viCard:"Bản tiếng Việt, cùng khóa với en.json. Cả sáu quyết định VietRisk đã điền.",mdCard:"Văn bản Gemini, cách kiểm tra khóa, quy tắc giọng văn, và bảng VietRisk với cả sáu quyết định đã ghi.",dlEn:"Tải en.json",dlVi:"Tải vi.json",dlMd:"Tải prompts.md",copyBtn:"Sao chép văn bản Gemini",previewSum:"Xem trước — văn bản Gemini (từ prompts.md)",howSum:"Cách i18n hoạt động",chip:"EN hoàn chỉnh · VI sẵn sàng · 6/6 VietRisk đã chốt",searchPh:"Tìm chuyển động — thử dolly, tracking, khóa…",fAll:"Tất cả",fLocked:"Khóa / xoay",fMoving:"Máy di chuyển",fLens:"Chỉ ống kính",why:"Vì sao quan trọng ở đây",example:"Ví dụ",empty:"Không có kiểu chuyển động nào khớp với tìm kiếm.",fromNotes:"FROM NOTES",bannerSuffix:"chuỗi trong vi.json còn trống, nên các chuỗi đó hiển thị tiếng Anh.",copied:"Đã sao chép. Dán vào Gemini kèm en.json.",copyBlocked:"Sao chép bị chặn ở đây — tải prompts.md ở trên để sao chép.",navCast:"Nhân vật & Cảnh",castTitle:"Nhân vật và cảnh quay",castNote:"chỉ vai diễn, chưa có tên",castIntro:"Các tờ thiết kế cho ba vai diễn và thế giới họ đi qua. Nhãn giữ theo vai (Phiên dịch viên, Cô ấy, Anh ấy) vì ghi chú không nêu tên ai.",role1:"PHIÊN DỊCH VIÊN — tai nghe, sổ tay, sage",role2:"CÔ ẤY — nơ hồng, hồng pastel",role3:"ANH ẤY — mũ Klein, cà phê, ba lô vàng nắng",charSpec:"trước / nghiêng / cười · đạo cụ · bảng màu",sceneSpec:"1 gặp ở quán cà phê · 2 hiểu lầm khi dịch · 3 đi dưới hoa anh đào · 4 bám theo trên phố · 5 chung ô dưới mưa · 6 tỏ tình lúc hoàng hôn",exprSpec:"vui · bối rối · ngại · ngạc nhiên · cười lớn",locSpec:"quán cà phê · hoa anh đào Myeongdong · tháp lúc hoàng hôn · phố neon mưa",placesNote:"đi theo số ↓",seoulMapSpec:"1 tháp · 2 Myeongdong · 3 quán cà phê · 4 phố neon mưa · không đúng tỉ lệ",walkMapSpec:"Cherry Blossom Lane · 4 điểm dừng · thanh 100m chỉ minh họa",scenesNote:"191 cảnh phim thật ↓",realTag:"Địa điểm thật",fictionalTag:"Hư cấu — không có địa chỉ thật",filmingTag:"Bối cảnh quay",noCoord:"Không có tọa độ — hư cấu",noCoordVerify:"Chưa có tọa độ xác minh",approxCoord:"≈ 37.55886, 126.99989 · chỉ trung tâm Seoul",scenesLabel:"Cảnh ở đây",episodeLabel:"Tập",timeLabel:"Mốc thời gian",movementLabel:"Chuyển động",placeLabel:"Địa điểm",moodLabel:"Không khí",cameraLabel:"Máy quay",withLabel:"Nhân vật",stopLabel:"Điểm dừng"}
+  en:{brandUnit:"Camera Movement · Unit C-01",navFiles:"Files",browse:"Browse movement types ↓",getFiles:"Get the i18n files",stamp:"VI translation ready · checked in",heroNote:"the interpreter walks with them ↑",stickerFig:"Sticker sheet ×10 — peel before the shoot",ovNote:"the poster leads ↓",honesty:"Nothing above is invented plot. Every block on this sheet is filled from the notes.",posterSpec:"one umbrella, two people, one interpreter",mvNote:"four moves, drawn to scale ↓",shotNote:"words tangle, the camera untangles",knotSpec:"speech in, speech out, heart in the middle",glossNote:"all six decided",thTerm:"Term (EN)",thContext:"Context",thRisk:"Risk in Vietnamese",thDecision:"VI decision",glossFoot:"Decide each term once in prompts.md, then use it everywhere. All six terms are decided.",notesNote:"pencil first, ink later",dollySpec:"camera on rails, arrows in persimmon",filesTitle:"Files for the Vietnamese version",filesStamp:"VI ready",filesIntro:"English is the source of truth. All JSON and prompt files are linked directly below.",enCard:"Complete English source. Do not change keys.",viCard:"Vietnamese version, same keys as en.json. All six VietRisk decisions are filled in.",mdCard:"The Gemini text, the key check, tone rules, and the VietRisk table with all six decisions recorded.",dlEn:"Download en.json",dlVi:"Download vi.json",dlMd:"Download prompts.md",copyBtn:"Copy Gemini text",previewSum:"Preview — Gemini text (from prompts.md)",howSum:"How the i18n works",chip:"EN complete · VI ready · 6/6 VietRisk decided",searchPh:"Search movement — try dolly, tracking, locked…",fAll:"All",fLocked:"Locked / rotating",fMoving:"Camera moves",fLens:"Lens only",why:"Why it matters here",example:"Example",empty:"No movement type matches that search.",fromNotes:"FROM NOTES",bannerSuffix:"strings are still empty in vi.json, so English is shown for those.",copied:"Copied. Paste into Gemini with en.json attached.",copyBlocked:"Copy blocked here — download prompts.md above and copy from there.",navCast:"Characters & Scenes",castTitle:"Characters and Scenes",castNote:"roles only, no names — yet",castIntro:"The design sheets for the three roles and the world they move through. Labels stay as roles (Interpreter, Her, Him) because the notes name no one.",role1:"INTERPRETER — headphones, notebook, sage",role2:"HER — pink bow, pastel pink",role3:"HIM — Klein cap, coffee, sunny backpack",charSpec:"front / side / smile · props · swatches",sceneSpec:"1 café meeting · 2 mix-up · 3 blossom walk · 4 tracking · 5 umbrella · 6 dusk confession",exprSpec:"happy · confused · shy · surprised · laughing",locSpec:"café · Myeongdong blossoms · tower at dusk · rainy neon",placesNote:"follow the numbers ↓",seoulMapSpec:"1 tower · 2 Myeongdong · 3 café · 4 rainy neon · not to scale",walkMapSpec:"Cherry Blossom Lane · 4 stops · 100m bar is illustrative",japanMapSpec:"1 Enoshima · 2 Kamakura · 3 Tokyo Opera City · Enoden line · not to scale",canadaMapSpec:"1–6 Calgary–Banff · 7 A · 8 B aurora candidates, unresolved · not to scale",italyMapSpec:"1 Civita · 2 Montalcino · 3 Siena & Florence · 4 Rome · Ep 1 castle = Civita × Montalcino · not to scale",scenesNote:"191 real scenes ↓",realTag:"Real place",fictionalTag:"Fictional — no real address",filmingTag:"Filming location",noCoord:"No coordinates — fictional",noCoordVerify:"No coordinates (unverified)",approxCoord:"≈ 37.55886, 126.99989 · Seoul centre only",scenesLabel:"Scenes here",episodeLabel:"Episode",timeLabel:"Timestamp",movementLabel:"Movement",placeLabel:"Place",moodLabel:"Mood",cameraLabel:"Camera",withLabel:"With",stopLabel:"Stop"},
+  vi:{brandUnit:"Chuyển động máy quay · Tổ C-01",navFiles:"Tệp",browse:"Xem các kiểu chuyển động ↓",getFiles:"Lấy các tệp i18n",stamp:"Bản dịch VI sẵn sàng · đã kiểm tra",heroNote:"phiên dịch viên đi cùng họ ↑",stickerFig:"Tờ sticker ×10 — bóc trước khi quay",ovNote:"poster mở đầu ↓",honesty:"Không có chi tiết cốt truyện nào bị tự bịa ở trên.",posterSpec:"một cây dù, hai người, một phiên dịch viên",mvNote:"bốn chuyển động, vẽ đúng tỉ lệ ↓",shotNote:"lời nói rối, máy quay gỡ rối",knotSpec:"lời vào, lời ra, trái tim ở giữa",glossNote:"cả sáu từ đã chốt",thTerm:"Thuật ngữ (EN)",thContext:"Ngữ cảnh",thRisk:"Rủi ro khi dịch sang tiếng Việt",thDecision:"Quyết định VI",glossFoot:"Mỗi thuật ngữ chỉ quyết một lần trong prompts.md rồi dùng ở mọi nơi. Cả sáu thuật ngữ đã chốt.",notesNote:"chì trước, mực sau",dollySpec:"máy trên ray, mũi tên màu hồng (persimmon)",filesTitle:"Các tệp cho bản tiếng Việt",filesStamp:"VI sẵn sàng",filesIntro:"Tiếng Anh là bản gốc. Tất cả tệp JSON và prompt được liên kết trực tiếp bên dưới.",enCard:"Bản gốc tiếng Anh hoàn chỉnh. Không đổi khóa.",viCard:"Bản tiếng Việt, cùng khóa với en.json. Cả sáu quyết định VietRisk đã điền.",mdCard:"Văn bản Gemini, cách kiểm tra khóa, quy tắc giọng văn, và bảng VietRisk với cả sáu quyết định đã ghi.",dlEn:"Tải en.json",dlVi:"Tải vi.json",dlMd:"Tải prompts.md",copyBtn:"Sao chép văn bản Gemini",previewSum:"Xem trước — văn bản Gemini (từ prompts.md)",howSum:"Cách i18n hoạt động",chip:"EN hoàn chỉnh · VI sẵn sàng · 6/6 VietRisk đã chốt",searchPh:"Tìm chuyển động — thử dolly, tracking, khóa…",fAll:"Tất cả",fLocked:"Khóa / xoay",fMoving:"Máy di chuyển",fLens:"Chỉ ống kính",why:"Vì sao quan trọng ở đây",example:"Ví dụ",empty:"Không có kiểu chuyển động nào khớp với tìm kiếm.",fromNotes:"FROM NOTES",bannerSuffix:"chuỗi trong vi.json còn trống, nên các chuỗi đó hiển thị tiếng Anh.",copied:"Đã sao chép. Dán vào Gemini kèm en.json.",copyBlocked:"Sao chép bị chặn ở đây — tải prompts.md ở trên để sao chép.",navCast:"Nhân vật & Cảnh",castTitle:"Nhân vật và cảnh quay",castNote:"chỉ vai diễn, chưa có tên",castIntro:"Các tờ thiết kế cho ba vai diễn và thế giới họ đi qua. Nhãn giữ theo vai (Phiên dịch viên, Cô ấy, Anh ấy) vì ghi chú không nêu tên ai.",role1:"PHIÊN DỊCH VIÊN — tai nghe, sổ tay, sage",role2:"CÔ ẤY — nơ hồng, hồng pastel",role3:"ANH ẤY — mũ Klein, cà phê, ba lô vàng nắng",charSpec:"trước / nghiêng / cười · đạo cụ · bảng màu",sceneSpec:"1 gặp ở quán cà phê · 2 hiểu lầm khi dịch · 3 đi dưới hoa anh đào · 4 bám theo trên phố · 5 chung ô dưới mưa · 6 tỏ tình lúc hoàng hôn",exprSpec:"vui · bối rối · ngại · ngạc nhiên · cười lớn",locSpec:"quán cà phê · hoa anh đào Myeongdong · tháp lúc hoàng hôn · phố neon mưa",placesNote:"đi theo số ↓",seoulMapSpec:"1 tháp · 2 Myeongdong · 3 quán cà phê · 4 phố neon mưa · không đúng tỉ lệ",walkMapSpec:"Cherry Blossom Lane · 4 điểm dừng · thanh 100m chỉ minh họa",japanMapSpec:"1 Enoshima · 2 Kamakura · 3 Tokyo Opera City · tuyến Enoden · không đúng tỉ lệ",canadaMapSpec:"1–6 Calgary–Banff · 7 A · 8 B ứng viên cực quang, chưa ngã ngũ · không đúng tỉ lệ",italyMapSpec:"1 Civita · 2 Montalcino · 3 Siena & Florence · 4 Rome · lâu đài tập 1 = Civita × Montalcino · không đúng tỉ lệ",scenesNote:"191 cảnh phim thật ↓",realTag:"Địa điểm thật",fictionalTag:"Hư cấu — không có địa chỉ thật",filmingTag:"Bối cảnh quay",noCoord:"Không có tọa độ — hư cấu",noCoordVerify:"Chưa có tọa độ xác minh",approxCoord:"≈ 37.55886, 126.99989 · chỉ trung tâm Seoul",scenesLabel:"Cảnh ở đây",episodeLabel:"Tập",timeLabel:"Mốc thời gian",movementLabel:"Chuyển động",placeLabel:"Địa điểm",moodLabel:"Không khí",cameraLabel:"Máy quay",withLabel:"Nhân vật",stopLabel:"Điểm dừng"}
 };
 CHROME.en.heroReal = "12 episodes · 191 scenes · 158 real stills — from the notes";
 CHROME.en.browseEps = "Browse the 12 episodes ↓";
@@ -638,7 +678,7 @@ const NEW_UI = {
     episodesTitle:"Episodes",episodesNote:"12 episodes, real notes ↓",
     episodesIntro:"All 12 episodes, from the camera-movement notes. Story lines are the notes' own synthesis paragraphs; punchlines are the scene beats, quoted with timestamps. Episodes 6-12 have no synthesis paragraph in the notes, and episodes 8-12 have no Headline lines — those fields are marked incomplete, not invented.",
     coverageNote:"Scenes: 191 scene records (ep01-ep12). Stills: 158 real stills in the repo (24 featured + contact sheet on home; all 159 browsable).",
-    placesTitle:"Places and Maps",placesIntro:"Places from the notes and foundation track (35 total: 17 story/map places + 18 filming locations). Seoul places keep their cute-map numbers; international places are in a schematic place index, not to scale.",
+    placesTitle:"Places and Maps",placesIntro:"Places from the notes and the foundation track (35 total: 17 story/map places + 18 filming locations). Five cute maps — Seoul, Myeongdong walk, Japan, Canada, Italy — all schematic, not to scale; every numbered place keeps its map number.",
     coordNote:"Coordinates are approximate Seoul centre only, 37.55886, 126.99989, city-level geocoding. Do not use them for navigation. Fictional and unverified filming places have no coordinates.",
     interactiveMap:"Interactive map",clickMarker:"Click a marker for its place",filterByEpisode:"Filter by episode",allEpisodes:"All episodes",
     worldIndexTitle:"International places — schematic index",schematicNote:"Schematic place index, not to scale — no world map drawn, no geography invented.",
@@ -655,7 +695,7 @@ const NEW_UI = {
     beat:"Beat / punchline",summary:"Setup — summary",framing:"Framing",subjects:"Subjects",moveType:"Camera move",purpose:"Camera purpose",confidence:"Confidence",transition:"Transition",transfer:"Transfer note",timestamp:"Timestamp",sourceFile:"Source file (repo)",
     stillInRepo:"Still in repo (see Stills page)",noStill:"No still for this scene in the notes.",notesBeats:"Notes beats",episodesLabel:"Episodes",regionLabel:"Region",formatLabel:"File format",provenance:"Provenance",sceneLabel:"Scene",
     showing:"Showing",of:"of",allScenes:"All scenes",episodeHeading:"Episode",epShort:"Ep",inRepo:"in repo",curatedHere:"featured",sourcePrefix:"Source",
-    noHeadlinesNote:"No Headline lines in notes.md for this episode. Nothing invented in their place.",contactSheetTitle:"Contact sheet — all episodes",contactSheetSub:"All episodes",fictionalSuffix:" · fictional",noCoordsLabel:"No coordinates",mapMarkerLabel:"Map marker",
+    noHeadlinesNote:"No Headline lines in notes.md for this episode. Nothing invented in their place.",contactSheetTitle:"Contact sheet — all episodes",contactSheetSub:"All episodes",fictionalSuffix:" · fictional",noCoordsLabel:"No coordinates",mapMarkerLabel:"Map marker",unresolvedLabel:"UNRESOLVED",
     whatLabel:"What",sceneField:"Scene",movementField:"Movement",readingField:"Reading",shotDetailTitle:"Shot detail",movementDetailTitle:"Movement detail",
     featuredOnly:"Featured (25)",showAllStills:"All stills (159)",searchScenesPh:"Search scenes — try Civita, locked, confession…",
     prodTitle:"Production & Craft",recTitle:"Reception",gapsTitle:"Data gaps",auroraTitle:"Aurora lake conflict",hongTitle:"Hong sisters (writers)",locsTitle:"Filming locations (18)"
@@ -671,7 +711,7 @@ const NEW_UI = {
     episodesTitle:"Các tập",episodesNote:"12 tập phim, ghi chú thật ↓",
     episodesIntro:"Đủ 12 tập phim, trích từ ghi chú chuyển động máy quay. Mạch chính (story line) là các đoạn tổng hợp nguyên văn từ ghi chú; điểm nhấn (punchline) là từng nhịp cảnh trích kèm mốc thời gian. Tập 6-12 không có đoạn tổng hợp trong ghi chú, và tập 8-12 không có dòng Tiêu đề (Headline). Các mục đó được đánh dấu chưa đầy đủ chứ không tự bịa.",
     coverageNote:"Cảnh phim: 191 hồ sơ cảnh (ep01-ep12). Ảnh tĩnh: 158 ảnh thật trong kho (24 ảnh tiêu biểu + bảng tổng hợp ở trang chủ; xem đủ 159 ở mục Ảnh tĩnh).",
-    placesTitle:"Địa điểm và Bản đồ",placesIntro:"Các địa điểm từ ghi chú và hồ sơ nền (35 điểm: 17 địa điểm cốt truyện/bản đồ + 18 bối cảnh quay thật). Các điểm ở Seoul giữ nguyên số thứ tự trên bản đồ minh họa; các điểm quốc tế nằm trong mục lục sơ đồ.",
+    placesTitle:"Địa điểm và Bản đồ",placesIntro:"Các địa điểm từ ghi chú và hồ sơ nền (35 điểm: 17 địa điểm cốt truyện/bản đồ + 18 bối cảnh quay thật). Năm bản đồ minh họa — Seoul, phố Myeongdong, Nhật Bản, Canada, Ý — đều mang tính sơ đồ, không đúng tỉ lệ; mọi địa điểm có số trên bản đồ đều giữ nguyên số.",
     coordNote:"Tọa độ chỉ là mức ước lượng trung tâm Seoul (37.55886, 126.99989), định vị cấp thành phố. Không dùng để dẫn đường. Địa điểm hư cấu và bối cảnh chưa xác minh không có tọa độ.",
     interactiveMap:"Bản đồ tương tác",clickMarker:"Nhấn vào ghim để xem địa điểm",filterByEpisode:"Lọc theo tập",allEpisodes:"Tất cả các tập",
     worldIndexTitle:"Địa điểm quốc tế — mục lục sơ đồ",schematicNote:"Mục lục địa điểm dạng sơ đồ, không theo tỉ lệ. Không vẽ bản đồ thế giới, không tự bịa địa lý.",
@@ -688,7 +728,7 @@ const NEW_UI = {
     beat:"Điểm nhấn (Beat)",summary:"Tóm tắt bố cục",framing:"Cỡ cảnh",subjects:"Chủ thể",moveType:"Chuyển động máy",purpose:"Mục đích máy quay",confidence:"Mức xác thực",transition:"Chuyển cảnh",transfer:"Ghi chú chuyển thể",timestamp:"Mốc thời gian",sourceFile:"Tệp nguồn (repo)",
     stillInRepo:"Có ảnh trong kho (xem trang Ảnh tĩnh)",noStill:"Không có ảnh tĩnh cho cảnh này trong ghi chú.",notesBeats:"Nhịp ghi chú",episodesLabel:"Các tập",regionLabel:"Khu vực",formatLabel:"Định dạng tệp",provenance:"Nguồn gốc",sceneLabel:"Cảnh phim",
     showing:"Đang hiện",of:"trên",allScenes:"Tất cả cảnh phim",episodeHeading:"Tập",epShort:"Tập",inRepo:"trong kho",curatedHere:"tiêu biểu",sourcePrefix:"Nguồn",
-    noHeadlinesNote:"Không có dòng Tiêu đề trong notes.md cho tập này. Không tự bịa bổ sung.",contactSheetTitle:"Bảng tổng hợp khung hình — tất cả các tập",contactSheetSub:"Tất cả các tập",fictionalSuffix:" · hư cấu",noCoordsLabel:"Không có tọa độ",mapMarkerLabel:"Ghim bản đồ",
+    noHeadlinesNote:"Không có dòng Tiêu đề trong notes.md cho tập này. Không tự bịa bổ sung.",contactSheetTitle:"Bảng tổng hợp khung hình — tất cả các tập",contactSheetSub:"Tất cả các tập",fictionalSuffix:" · hư cấu",noCoordsLabel:"Không có tọa độ",mapMarkerLabel:"Ghim bản đồ",unresolvedLabel:"CHƯA NGÃ NGŨ",
     whatLabel:"Định nghĩa",sceneField:"Cảnh",movementField:"Chuyển động",readingField:"Diễn giải",shotDetailTitle:"Chi tiết cú máy",movementDetailTitle:"Chi tiết chuyển động",
     featuredOnly:"Tiêu biểu (25)",showAllStills:"Tất cả ảnh (159)",searchScenesPh:"Tìm cảnh phim — thử Civita, locked, confession…",
     prodTitle:"Sản xuất & Tay nghề",recTitle:"Đón nhận",gapsTitle:"Khoảng trống dữ liệu",auroraTitle:"Mâu thuẫn hồ cực quang",hongTitle:"Chị em Hong (biên kịch)",locsTitle:"Bối cảnh quay (18)"
@@ -736,6 +776,9 @@ function cacheDom(){
   DOM.mapFilter = document.getElementById('map-filter');
   DOM.seoulStage = document.getElementById('seoul-map-stage');
   DOM.walkStage = document.getElementById('walk-map-stage');
+  DOM.japanStage = document.getElementById('japan-map-stage');
+  DOM.canadaStage = document.getElementById('canada-map-stage');
+  DOM.italyStage = document.getElementById('italy-map-stage');
 }
 
 function get(obj, path){
@@ -1053,7 +1096,7 @@ function applyMapFilterClasses(){
   DOM.mapFilter.querySelectorAll('.filterbtn').forEach(function(b){
     b.setAttribute('aria-pressed', parseInt(b.dataset.mep, 10) === mapEpFilter);
   });
-  [DOM.seoulStage, DOM.walkStage].forEach(function(stage){
+  [DOM.seoulStage, DOM.walkStage, DOM.japanStage, DOM.canadaStage, DOM.italyStage].forEach(function(stage){
     stage.querySelectorAll('.marker-btn').forEach(function(btn){
       const p = PLACE_BY_ID.get(btn.dataset.pid);
       const dim = !!(mapEpFilter && p && p.episodes.indexOf(mapEpFilter) === -1);
@@ -1071,7 +1114,7 @@ function showTip(stage, p){
   stage.querySelectorAll('.map-tip').forEach(function(x){ x.remove(); });
   const tip = document.createElement('div');
   tip.className = 'map-tip';
-  tip.textContent = pick(p.name, vPlace(p).name) + (p.episodes.length ? ' · ' + u('epShort') + ' ' + p.episodes.join(', ') : '') + (p.real ? '' : u('fictionalSuffix'));
+  tip.textContent = pick(p.name, vPlace(p).name) + (p.episodes.length ? ' · ' + u('epShort') + ' ' + p.episodes.join(', ') : '') + (p.real ? '' : u('fictionalSuffix')) + (p.conflict ? ' · ' + u('unresolvedLabel') : '');
   stage.appendChild(tip);
 }
 
@@ -1094,9 +1137,11 @@ function renderMarkers(stage, posMap, numbered){
     // Include visible label inside aria-label to satisfy WCAG 2.5.3 label-content-name-mismatch
     btn.setAttribute('aria-label', (numbered ? visLabel + ' — ' : '') + placeName + (p.episodes.length ? ' — ' + u('epShort') + ' ' + p.episodes.join(', ') : ''));
     if (mapEpFilter && p.episodes.indexOf(mapEpFilter) === -1) btn.classList.add('dim');
+    if (p.conflict) btn.classList.add('conflict');
     frag.appendChild(btn);
   });
   stage.appendChild(frag);
+  fixBadgeContrast(stage);
 }
 
 function renderPlacesHome(){
@@ -1104,6 +1149,9 @@ function renderPlacesHome(){
     DATA.episodes.map(function(e){ return '<button type="button" class="filterbtn" data-mep="' + e.n + '" aria-pressed="' + (mapEpFilter===e.n) + '">' + esc(epLabel(e.n)) + '</button>'; }).join('');
   renderMarkers(DOM.seoulStage, SEOUL_POS, true);
   renderMarkers(DOM.walkStage, WALK_POS, true);
+  renderMarkers(DOM.japanStage, JAPAN_POS, true);
+  renderMarkers(DOM.canadaStage, CANADA_POS, true);
+  renderMarkers(DOM.italyStage, ITALY_POS, true);
 
   const walk = DATA.walks[0];
   if (walk) {
@@ -1206,6 +1254,7 @@ function render(){
     renderHome();
     route();
   }
+  fixBadgeContrast();
 }
 
 /* ---------- detail pages + router ---------- */
@@ -1489,7 +1538,7 @@ function bindEvents(){
     mapEpFilter = parseInt(btn.dataset.mep, 10) || 0;
     applyMapFilterClasses();
   });
-  [DOM.seoulStage, DOM.walkStage].forEach(function(stage){
+  [DOM.seoulStage, DOM.walkStage, DOM.japanStage, DOM.canadaStage, DOM.italyStage].forEach(function(stage){
     stage.addEventListener('click', function(e){
       const btn = e.target.closest('.marker-btn');
       if (btn && btn.dataset.pid) location.hash = '#/places/' + btn.dataset.pid;
