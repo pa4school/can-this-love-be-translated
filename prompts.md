@@ -6,6 +6,10 @@
 - Font fix: Caveat has no Vietnamese subset and its stacked diacritics detach — verified by rendering the exact sentence "Cách máy quay chuyển động khi ngôn từ bất lực, và chuyển động đó đang làm gì trong từng cảnh phim." in headless Chromium. Itim and Dancing Script both render it correctly, every diacritic on its letter. Under `html[lang="vi"]` only: --font-hand is Itim, --font-note is Dancing Script 600, --font-mono is IBM Plex Mono, each falling back to Be Vietnam Pro / Noto Sans. English fonts unchanged (Patrick Hand, Caveat, Space Mono).
 - Nothing remains for Gemini except, if approved, the 195 held-back conflict fields.
 
+## v10 — Approved overwrite of held-back conflicts (2026-12-01)
+- User explicitly approved overwriting the 195 held-back conflicts with the Vietnamese from the uploaded chunks. Replaced in `i18n/vi.json`: 194 `notes_beats` (ep01 20, ep02 24, ep03 16, ep04 15, ep05 19, ep06 16, ep07 15, ep08 16, ep09 17, ep10 16, ep11 10, ep12 10) + `places.coordinate_note`. Every replaced string verified Vietnamese (diacritics present, differs from EN). No other string changed; parity still 3355/3355; empty VI still 5 (EN-empty ep08–ep12 headlines). Zero held-back conflicts remain.
+- Toggle check (headless browser, real button clicks, 25/25 passed): episode cards, episode detail pages, and Sheet 10 notes overview all switch headline and notes_beats to Vietnamese in VI mode and back to English in EN mode; no English leaks into VI mode except the EN-empty ep08–ep12 headlines, which correctly show the incomplete note. One extra fix found by the build: the Places coordinate-note paragraph renders from a UI string (`NEW_UI.vi.coordNote`), not the JSON blob — it was updated to the Vietnamese string too.
+
 # Prompts — Can This Love Be Translated, vi version
 
 Status 2026-12-01: vi translation COMPLETE for the original sections. User supplied `vietnamese_localization.md`, copied verbatim to `i18n/vi.json`. All 6 VietRisk `viDecision` values filled (see table below). Do not regenerate vi from en unless the user asks.
