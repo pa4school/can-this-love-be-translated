@@ -3351,100 +3351,100 @@
         "id": "ep05",
         "number": 5,
         "runtime": "1:05:31",
-        "headline": "",
-        "story_line": "",
-        "story_line_source": "",
-        "coverage_status": "",
+        "headline": "câu hỏi về chuyển động mở lại: tập 5 dùng cú bám theo (tracking) tới hai lần chỉ riêng nửa đầu, và sáng tạo một khung hình nơi máy quay của một ô di chuyển còn ô kia thì không. cực quang được chi trả bằng các khung khóa tĩnh: tập phim dành chuyển động cho ngày làm việc và dành cú chuyển mềm duy nhất cho một bóng ma. Toàn cảnh mặt hồ không phải cú giữ 55 giây, và đoạn kết là cắt thẳng sang đen chứ không phải mờ đen (fade).",
+        "story_line": "Tập phim chia đôi ngữ pháp của mình. Cho ngày làm việc, phim hào phóng chi dùng: hai cú bám theo (track), một cú tiến tới, và một màn hình chia đôi nơi hai ô bất đồng về chính chuyển động máy quay. Cho cao trào, phim lại kiềm chế: cực quang (điểm đến hẹn ước từ tập 3) được quay hoàn toàn bằng khung khóa tĩnh và cắt luân phiên, thời lượng dài nhất trao cho việc lắng nghe, còn hình ảnh mềm duy nhất không phải chuyển động mà là chồng lớp, cú chồng hình (double exposure) đặt anh trở lại lên trên toàn cảnh mà dựng phim vừa xóa anh khỏi đó. Qua năm tập, bảng thống kê chuyển cảnh hiện ghi: một cú mờ đen (tập 1), một cú chồng hình (tập 5), 0 hòa hình, và mọi độ mềm được báo cáo khác đều giải quyết thành trạng thái lấy nét, lỗi nguồn phát, nhát cắt bị nhìn nhầm thành mờ đen, hoặc câu hỏi mở. Máy quay của phim di chuyển cho công việc và đứng yên cho điều kỳ diệu.",
+        "story_line_source": "tổng hợp (synthesis)",
+        "coverage_status": "đầy đủ (complete)",
         "punchlines": [
           {
             "scene_id": "ctlt-ep05-0159-split-screen",
             "timestamp_start": "0:01:54",
-            "beat": ""
+            "beat": "Cùng một thời điểm nhưng không chung khung hình."
           },
           {
             "scene_id": "ctlt-ep05-0340-park-walk-track",
             "timestamp_start": "0:03:38",
-            "beat": ""
+            "beat": "Máy quay lại chi dùng chuyển động: dành cho công việc đang bước đi."
           },
           {
             "scene_id": "ctlt-ep05-0526-park-focus-reversed",
             "timestamp_start": "0:05:24",
-            "beat": ""
+            "beat": "Mặt phẳng sắc nét thuộc về người quan sát."
           },
           {
             "scene_id": "ctlt-ep05-0541-clover-macro",
             "timestamp_start": "0:05:41",
-            "beat": ""
+            "beat": "Vật thể nằm đúng địa chỉ thật của nó."
           },
           {
             "scene_id": "ctlt-ep05-0715-lobby-medium",
             "timestamp_start": "0:07:15",
-            "beat": ""
+            "beat": "Cú giữ hình lại là một trung cảnh."
           },
           {
             "scene_id": "ctlt-ep05-1838-sleeping-beat",
             "timestamp_start": "0:18:38",
-            "beat": ""
+            "beat": "Sự tĩnh lặng được gán cho người đứng ngắm."
           },
           {
             "scene_id": "ctlt-ep05-2055-diner-coverage",
             "timestamp_start": "0:20:55",
-            "beat": ""
+            "beat": "Cà phê trong ba cú máy khóa tĩnh."
           },
           {
             "scene_id": "ctlt-ep05-2448-approach-and-split",
             "timestamp_start": "0:24:47",
-            "beat": ""
+            "beat": "Phía anh di chuyển; phía cô đứng yên."
           },
           {
             "scene_id": "ctlt-ep05-3123-calgary-street",
             "timestamp_start": "0:31:18",
-            "beat": ""
+            "beat": "Một người thứ ba bằng xương bằng thịt, nhưng vẫn bị dàn dựng nhòe mờ."
           },
           {
             "scene_id": "ctlt-ep05-4334-listening-hold",
             "timestamp_start": "0:43:34",
-            "beat": ""
+            "beat": "Thời lượng lâu nhất của tập phim được dành cho việc lắng nghe."
           },
           {
             "scene_id": "ctlt-ep05-4515-reflection-insert",
             "timestamp_start": "0:45:15",
-            "beat": ""
+            "beat": "Vật thể sắc nét; con người chỉ là một bóng phản chiếu."
           },
           {
             "scene_id": "ctlt-ep05-4706-convoy-wides",
             "timestamp_start": "0:46:58",
-            "beat": ""
+            "beat": "Cuộc rời đi, hai lần, trước một máy quay từ chối đi theo."
           },
           {
             "scene_id": "ctlt-ep05-5307-papago-ecu",
             "timestamp_start": "0:52:55",
-            "beat": ""
+            "beat": "Tin nhắn chưa gửi, được giữ lâu như một gương mặt."
           },
           {
             "scene_id": "ctlt-ep05-5531-aurora-locked",
             "timestamp_start": "0:55:31",
-            "beat": ""
+            "beat": "Điểm đến hẹn ước, được ngắm nhìn từ sự đứng yên."
           },
           {
             "scene_id": "ctlt-ep05-5743-sleeping-return",
             "timestamp_start": "0:57:43",
-            "beat": ""
+            "beat": "Cùng khung hình ấy, nhưng bàn tay đã nhấc lên."
           },
           {
             "scene_id": "ctlt-ep05-5827-lake-wide-returns",
             "timestamp_start": "0:58:27",
-            "beat": ""
+            "beat": "Một sự vắng mặt được tạo ra bằng dựng phim."
           },
           {
             "scene_id": "ctlt-ep05-5938-double-exposure",
             "timestamp_start": "0:59:38",
-            "beat": ""
+            "beat": "Cắt anh ra khỏi toàn cảnh, rồi chồng lớp anh trở lại lên trên nó."
           },
           {
             "scene_id": "ctlt-ep05-6025-final-shot-cut-to-black",
             "timestamp_start": "1:00:25",
-            "beat": ""
+            "beat": "Nhánh cỏ bốn lá dưới ánh đèn pin, rồi màn đen bằng nhát cắt."
           }
         ],
         "notes_beats": [
@@ -3473,85 +3473,85 @@
         "id": "ep06",
         "number": 6,
         "runtime": "1:06:20",
-        "headline": "",
-        "story_line": "",
-        "story_line_source": "",
-        "coverage_status": "",
+        "headline": "việc đi bộ ở tập 6 diễn ra trong khung khóa tĩnh (các cú bám theo không tiếp diễn) và thời lượng của tập thuộc về hai con người bước xa khỏi một máy quay đứng yên, tay trong tay. ngữ pháp nửa sau là ngữ pháp của loạt phim ở độ chín nhất (chia ly và lắng nghe giữ trong khung khóa tĩnh) và chuyển động máy quay xác minh duy nhất lại đến, trên nguồn dự phòng, ở ngay cú quay cuối tập.",
+        "story_line": "0 hòa hình, 0 mờ đen xác minh được trên cả hai nguồn; lối ra bản kết movy là cắt thẳng xác minh ở bước 1 giây, lối ra bản kết FlyStream chưa đo được. Chuyển động: các cú bám theo (track) tập 5 không lặp lại; chuyển động xác minh duy nhất nửa sau là một vòng cung chậm, chi dùng (trên nguồn dự phòng) cho một người đàn ông bước đi một mình. Trên hồ sơ FlyStream, tập phim thay vào đó khép lại bằng một bố cục quay lại. Dù theo cách nào, loạt phim cũng dành thủ pháp hiếm nhất cho đoạn kết, và tập 6 là tập đầu tiên luồng này không thể phát biểu đoạn kết bằng một giọng duy nhất. Bảng thống kê loạt phim qua sáu tập: một cú mờ đen (tập 1), một cú chồng hình (tập 5), 0 hòa hình, và một đoạn kết có hai phiên bản.",
+        "story_line_source": "đoạn thống kê cuối mục (không có đoạn tổng hợp trong ghi chú)",
+        "coverage_status": "một phần: không có đoạn tổng hợp trong notes.md cho tập này (dùng đoạn thống kê cuối mục làm story_line)",
         "punchlines": [
           {
             "scene_id": "ctlt-ep06-0044-opening-rhyme",
             "timestamp_start": "0:00:44",
-            "beat": ""
+            "beat": "Câu hỏi và lời đáp nằm ngay trong đoạn mở đầu."
           },
           {
             "scene_id": "ctlt-ep06-1619-walks-locked",
             "timestamp_start": "0:16:19",
-            "beat": ""
+            "beat": "Tay trong tay, bước xa khỏi một máy quay đứng yên."
           },
           {
             "scene_id": "ctlt-ep06-1904-nose-touch",
             "timestamp_start": "0:19:04",
-            "beat": ""
+            "beat": "Hai gương mặt gần nhau nhất loạt phim, trong sự đứng yên tuyệt đối."
           },
           {
             "scene_id": "ctlt-ep06-2013-pub-contact",
             "timestamp_start": "0:20:07",
-            "beat": ""
+            "beat": "Bàn tay cuối cùng cũng đặt xuống, ngay trong lối quay thông thường."
           },
           {
             "scene_id": "ctlt-ep06-2457-listening-closeup",
             "timestamp_start": "0:24:57",
-            "beat": ""
+            "beat": "Lắng nghe, trong cùng căn phòng với cú chạm."
           },
           {
             "scene_id": "ctlt-ep06-3052-bedroom-alone",
             "timestamp_start": "0:28:30",
-            "beat": ""
+            "beat": "Một mình trong phòng; có bạn đồng hành trên màn hình."
           },
           {
             "scene_id": "ctlt-ep06-3505-car-closeups",
             "timestamp_start": "0:33:11",
-            "beat": ""
+            "beat": "Giữ lâu trên người cầm lái, chỉ chèn ngắn lên người ngồi cạnh."
           },
           {
             "scene_id": "ctlt-ep06-4109-airport-seat",
             "timestamp_start": "0:41:09",
-            "beat": ""
+            "beat": "Một chiếc ghế trống ở giữa họ."
           },
           {
             "scene_id": "ctlt-ep06-4609-theatre",
             "timestamp_start": "0:45:35",
-            "beat": ""
+            "beat": "Một mình trong rạp hát; bố cục đôi nằm trên màn ảnh."
           },
           {
             "scene_id": "ctlt-ep06-4725-runback-unverified",
             "timestamp_start": "0:47:25",
-            "beat": ""
+            "beat": "Cú chạy quay lại bị góc quay giấu đi."
           },
           {
             "scene_id": "ctlt-ep06-4824-crosswalk-farewell",
             "timestamp_start": "0:48:24",
-            "beat": ""
+            "beat": "Lời chia tay qua các cảnh đơn đối diện, rồi một người bước khỏi khung hình."
           },
           {
             "scene_id": "ctlt-ep06-5647-driving-closeup",
             "timestamp_start": "0:56:47",
-            "beat": ""
+            "beat": "Cú lấy nét mềm nhất tập phim, dành cho người cầm lái."
           },
           {
             "scene_id": "ctlt-ep06-5944-concert",
             "timestamp_start": "0:58:51",
-            "beat": ""
+            "beat": "Khán phòng được giữ yên, rồi một lối ra qua khung cửa."
           },
           {
             "scene_id": "ctlt-ep06-0119-final-shot-movy",
             "timestamp_start": "0:61:19",
-            "beat": ""
+            "beat": "[Hồ sơ movy.sx] Cú quay cuối: một vòng cung chậm quanh người đàn ông bước đi."
           },
           {
             "scene_id": "ctlt-ep06-6347-final-shot-flystream",
             "timestamp_start": "1:03:30",
-            "beat": ""
+            "beat": "[Hồ sơ FlyStream, qua bản đồ Storytelling] Cú quay cuối: bố cục mở đầu được hồi đáp."
           }
         ],
         "notes_beats": [
@@ -3577,80 +3577,80 @@
         "id": "ep07",
         "number": 7,
         "runtime": "1:09:17",
-        "headline": "",
-        "story_line": "",
-        "story_line_source": "",
-        "coverage_status": "",
+        "headline": "sau nấc thang ở tập 6, hệ thống khoảng cách tái lập trong máy quay cũng nhiều như trong câu chuyện: cả nửa tập là lối quay khóa tĩnh xuyên suốt, cú tiến tới tưởng chừng có chuyển động (cầu thang) được chứng minh bằng đo đạc là do diễn viên tự bước, và lần tiếp xúc duy trì duy nhất được quay bằng các góc khóa tĩnh luân phiên để sự tiếp xúc tồn tại qua nhát cắt chứ không nằm trong một cú quay đơn lẻ. các toàn cảnh đơn độc nửa sau đều khóa tĩnh và ngắn ngủi bên cạnh thời lượng của tập 6, thủ pháp táo bạo nhất buổi chụp ảnh là sự thay thế trên cùng góc máy bằng cắt cảnh, và bộ phim trong phim (chương cuối của tập) nói chính xác thứ ngữ pháp máy quay của loạt phim: hư cấu bên trong hư cấu không hề chuyển động khác đi.",
+        "story_line": "0 hòa hình (dissolve), 0 mờ đen (fade) xác minh được trong mọi chuyển cảnh quan sát ở cấp độ khung hình ở cả hai lượt xem, với mối nối từ thẻ tiêu đề sang đen và các khoảng tua tới nêu tên là giới hạn phạm vi. Không xác minh được chuyển động máy quay nào ở bất cứ đâu trong tập, cả loạt phim bên ngoài lẫn phim bên trong. Sau nấc thang ở tập 6 và (trên một nguồn phát) cảnh đơn cuối chuyển động, tập 7 là tập tĩnh nhất của loạt phim kể từ tập 2: sự tái lập của hệ thống khoảng cách diễn ra toàn diện, trong câu chuyện lẫn trong máy quay. Bảng thống kê loạt phim qua bảy tập: một cú mờ đen (tập 1), một cú chồng hình (tập 5), 0 hòa hình, một đoạn kết có hai phiên bản.",
+        "story_line_source": "đoạn thống kê cuối mục (không có đoạn tổng hợp trong ghi chú)",
+        "coverage_status": "một phần: không có đoạn tổng hợp trong notes.md cho tập này (dùng đoạn thống kê cuối mục làm story_line)",
         "punchlines": [
           {
             "scene_id": "ctlt-ep07-0046-pub-steadying",
             "timestamp_start": "0:00:46",
-            "beat": ""
+            "beat": "Từ vựng chạm của sổ ghi chép, dành trọn cho người anh em."
           },
           {
             "scene_id": "ctlt-ep07-0131-vigil-wide",
             "timestamp_start": "0:01:31",
-            "beat": ""
+            "beat": "Một đêm thức canh được giữ bởi máy quay bất động."
           },
           {
             "scene_id": "ctlt-ep07-0651-head-back",
             "timestamp_start": "0:05:10",
-            "beat": ""
+            "beat": "Một dáng nằm giữ yên, đi qua các khung hình siết chặt dần."
           },
           {
             "scene_id": "ctlt-ep07-1109-concert-substitution",
             "timestamp_start": "0:11:09",
-            "beat": ""
+            "beat": "Sự thay thế, và hai người cùng trong một khán phòng nhưng ở hai khung hình riêng biệt."
           },
           {
             "scene_id": "ctlt-ep07-2506-kitchen-ots",
             "timestamp_start": "0:25:06",
-            "beat": ""
+            "beat": "Nửa mét ngang căn bếp."
           },
           {
             "scene_id": "ctlt-ep07-3201-stairs-descent",
             "timestamp_start": "0:32:01",
-            "beat": ""
+            "beat": "Một cú tiến tới không phải đẩy máy (push-in), đã được chứng minh."
           },
           {
             "scene_id": "ctlt-ep07-3653-book",
             "timestamp_start": "0:36:53",
-            "beat": ""
+            "beat": "Đọc sách của nhà văn, trong sự tĩnh lặng lặp lại."
           },
           {
             "scene_id": "ctlt-ep07-4725-gift-wide",
             "timestamp_start": "0:47:23",
-            "beat": ""
+            "beat": "Một mình với món quà, kèm một đính chính chi tiết."
           },
           {
             "scene_id": "ctlt-ep07-5152-doorway-unobserved",
             "timestamp_start": "0:51:52",
-            "beat": ""
+            "beat": "Một cú quay trên bản đồ mà lượt xem này không tái lập được."
           },
           {
             "scene_id": "ctlt-ep07-5712-photo-shoot",
             "timestamp_start": "0:56:58",
-            "beat": ""
+            "beat": "Cùng một góc máy, hai gương mặt, nối bằng một nhát cắt."
           },
           {
             "scene_id": "ctlt-ep07-0100-edit-room",
             "timestamp_start": "1:00:19",
-            "beat": ""
+            "beat": "Những người khác đang xử lý cô như tư liệu phim."
           },
           {
             "scene_id": "ctlt-ep07-0104-film-within",
             "timestamp_start": "1:00:39",
-            "beat": ""
+            "beat": "Bộ phim trong phim cũng nói cùng ngữ pháp của chính loạt phim."
           },
           {
             "scene_id": "ctlt-ep07-0103-jar",
             "timestamp_start": "1:01:03",
-            "beat": ""
+            "beat": "Một người, một căn phòng, một chiếc lọ: sự đứng yên chứa một đường cong nhỏ bên trong."
           },
           {
             "scene_id": "ctlt-ep07-0427-exit-credits",
             "timestamp_start": "1:04:27",
-            "beat": ""
+            "beat": "Cắt thẳng sang thẻ tiêu đề; dạng chạy chữ hỗn hợp; kết tệp ở độ sáng đầy đủ."
           }
         ],
         "notes_beats": [
@@ -3676,79 +3676,79 @@
         "number": 8,
         "runtime": "1:04:46",
         "headline": "",
-        "story_line": "",
-        "story_line_source": "",
-        "coverage_status": "",
+        "story_line": "0 hòa hình (dissolve), 0 mờ đen (fade) xác minh được trong mọi chuyển cảnh quan sát thấy; không xác minh được chuyển động máy quay nào ở bất cứ đâu (ba ứng viên để ngỏ qua các lượt xem: cảnh đi bộ hành lang và vừa đi vừa nói ở lượt A, cùng cú nghiêng dọc có thể có ở đây). Tập phim không có thẻ tiêu đề cũng là tập mà mọi thủ pháp của loạt phim được chi dùng ở dạng tiết kiệm nhất: sự hiện diện bằng nhát cắt trên mí mắt, tấm bưu thiếp đứng yên, và một tam giác được lắp ghép rồi tháo dỡ bằng dựng phim dưới tiếng chuông. Bảng thống kê loạt phim qua tám tập: một cú mờ đen (tập 1), một cú chồng hình (tập 5), 0 hòa hình, một đoạn kết có hai phiên bản.",
+        "story_line_source": "đoạn thống kê cuối mục (không có đoạn tổng hợp trong ghi chú)",
+        "coverage_status": "một phần: không có dòng Tiêu đề (Headline) trong notes.md cho tập này; không có đoạn tổng hợp trong notes.md cho tập này (dùng đoạn thống kê cuối mục làm story_line)",
         "punchlines": [
           {
             "scene_id": "ctlt-ep08-0011-baptism",
             "timestamp_start": "0:11",
-            "beat": ""
+            "beat": "Lễ rửa tội: giáo đoàn dưới ánh sáng kính màu, người đàn ông bế đứa bé, Mu-hee đứng giữa lối đi"
           },
           {
             "scene_id": "ctlt-ep08-0502-confrontation",
             "timestamp_start": "5:02",
-            "beat": ""
+            "beat": "Màn đối đầu: nụ cười căng thẳng của cô trong cận cảnh trước kính màu, rồi cảnh đôi, rồi toàn cảnh từ phía sau hướng lên bàn thờ"
           },
           {
             "scene_id": "ctlt-ep08-0658-dorami-introduction",
             "timestamp_start": "6:30",
-            "beat": ""
+            "beat": "Một phụ nữ tự xưng là Do Ra-mi trong nhà, bị tranh cãi, bị đuổi ra; nhịp kết thúc bằng toàn cảnh ngoại cảnh ở cổng nhà"
           },
           {
             "scene_id": "ctlt-ep08-0906-night-street",
             "timestamp_start": "9:06",
-            "beat": ""
+            "beat": "Con phố đêm: cái ngoái nhìn qua vai của anh, cận cảnh lắng nghe của cô, một cảnh đôi, rồi tách ra các cảnh đơn khóa tĩnh"
           },
           {
             "scene_id": "ctlt-ep08-1955-cafe",
             "timestamp_start": "19:55",
-            "beat": ""
+            "beat": "Ho-jin một mình tại quán cà phê ban ngày, khoanh tay, tách trà chưa đụng tới; xen kẽ toàn cảnh phòng bệnh"
           },
           {
             "scene_id": "ctlt-ep08-2609-close-your-eyes",
             "timestamp_start": "26:09",
-            "beat": ""
+            "beat": "Mô-típ 'nhắm mắt lại': nhắm rồi mở ra là anh ở đó, dàn dựng hai lần bằng nhát cắt trên mí mắt"
           },
           {
             "scene_id": "ctlt-ep08-2937-mirror-two-shot",
             "timestamp_start": "27:37",
-            "beat": ""
+            "beat": "Cuộc trao đổi tình cảm quay bằng cận cảnh khóa tĩnh, và cảnh đôi duy nhất của nó nằm trong gương"
           },
           {
             "scene_id": "ctlt-ep08-3524-third-meal",
             "timestamp_start": "34:44",
-            "beat": ""
+            "beat": "Bữa ăn ven sông: quay bằng cận cảnh khóa tĩnh; cảnh đôi cả bàn chỉ dài khoảng sáu giây"
           },
           {
             "scene_id": "ctlt-ep08-4048-italy-enters",
             "timestamp_start": "40:28",
-            "beat": ""
+            "beat": "Nước Ý mở màn: Mu-hee một mình trên sân thượng Siena, đường chân trời phía sau; tấm bưu thiếp là một khung khóa tĩnh"
           },
           {
             "scene_id": "ctlt-ep08-4900-lounge",
             "timestamp_start": "48:41",
-            "beat": ""
+            "beat": "Phòng chờ khách sạn: kẻ sọc hồng và ngọc trai đối diện áo khoác nâu vàng qua bàn, rượu vang ở giữa"
           },
           {
             "scene_id": "ctlt-ep08-5355-steps",
             "timestamp_start": "53:55",
-            "beat": ""
+            "beat": "Pizza trên bậc thang Siena: miếng bánh được đưa ra, không được nhận rồi rút về, trọn trong một cảnh đôi khóa tĩnh"
           },
           {
             "scene_id": "ctlt-ep08-5649-eyes-return",
             "timestamp_start": "56:43",
-            "beat": ""
+            "beat": "Mô-típ mí mắt được ứng nghiệm ở Ý: vẫn nhát cắt trên mí mắt, kèm một nụ hôn trong ký ức giữa đoạn quảng trường"
           },
           {
             "scene_id": "ctlt-ep08-5913-piazza-bell",
             "timestamp_start": "59:09",
-            "beat": ""
+            "beat": "Tam giác quảng trường và tiếng chuông: toàn cảnh giữ khoảng mười giây, rồi dựng phim tháo dỡ sơ đồ từng người một"
           },
           {
             "scene_id": "ctlt-ep08-5955-exit-credits",
             "timestamp_start": "59:55",
-            "beat": ""
+            "beat": "Lối ra: cận cảnh cô, màn đen trước 1:00:06, cuộn chữ chạy trước 1:00:27; tập phim không có thẻ tiêu đề"
           }
         ],
         "notes_beats": [
@@ -3775,99 +3775,99 @@
         "number": 9,
         "runtime": "1:05:31",
         "headline": "",
-        "story_line": "",
-        "story_line_source": "",
-        "coverage_status": "",
+        "story_line": "0 hòa hình (dissolve), 0 mờ đen (fade) xác minh được; chỉ có một chuyển động máy quay được xác minh trong suốt 65 phút là cú bám theo lối đi (aisle track), chi dùng cho một màn bước vào theo đúng thói quen dùng chuyển động của loạt phim. Mọi thứ khác đều là khung hình khóa tĩnh, cắt thẳng và diễn xuất của diễn viên: một cái ôm ghép từ năm cú khóa tĩnh, một lời chia tay không bao giờ dàn dựng cảnh rời đi, và một lời thú nhận mà luồng này không tìm thấy những chiếc ghế bành của nó. Bảng thống kê loạt phim qua chín tập: một cú mờ đen (tập 1), một cú chồng hình (tập 5), 0 hòa hình, một đoạn kết có hai phiên bản.",
+        "story_line_source": "đoạn thống kê cuối mục (không có đoạn tổng hợp trong ghi chú)",
+        "coverage_status": "một phần: không có dòng Tiêu đề (Headline) trong notes.md cho tập này; không có đoạn tổng hợp trong notes.md cho tập này (dùng đoạn thống kê cuối mục làm story_line)",
         "punchlines": [
           {
             "scene_id": "ctlt-ep09-0029-aisle-track",
             "timestamp_start": "0:29",
-            "beat": ""
+            "beat": "Màn bước vào nhà hát opera: cú bám tiến (track-forward) sau lưng hai nhân vật chính, rồi toàn cảnh khóa tĩnh từ sân khấu đón họ"
           },
           {
             "scene_id": "ctlt-ep09-0121-gallery",
             "timestamp_start": "1:18",
-            "beat": ""
+            "beat": "Phòng điều khiển: nhà hát được nhìn qua màn hình, sự trung gian hóa thành cả một bức tường màn hình"
           },
           {
             "scene_id": "ctlt-ep09-0255-opera-seats",
             "timestamp_start": "2:55",
-            "beat": ""
+            "beat": "Trên hàng ghế: cảnh đôi gần giữ ~24 giây, rồi cảnh đơn của cô giữ quá 23 giây"
           },
           {
             "scene_id": "ctlt-ep09-0420-title-card",
             "timestamp_start": "4:16",
-            "beat": ""
+            "beat": "Thẻ tiêu đề tìm thấy giữa phân đoạn: nền vàng mù tạt ở ~4:20"
           },
           {
             "scene_id": "ctlt-ep09-0435-flashback",
             "timestamp_start": "4:25",
-            "beat": ""
+            "beat": "Hồi tưởng thời thơ ấu: phòng chiếu tatami, chiếc vương miện, máy ảnh trên bàn; quá khứ trong các góc máy khóa tĩnh"
           },
           {
             "scene_id": "ctlt-ep09-0929-dinner",
             "timestamp_start": "9:29",
-            "beat": ""
+            "beat": "Bữa tối của Hiro: góc máy qua bàn giữ ít nhất 30 giây giữa các cảnh đơn khóa tĩnh"
           },
           {
             "scene_id": "ctlt-ep09-1434-rome",
             "timestamp_start": "14:34",
-            "beat": ""
+            "beat": "Rome: không có bưu thiếp; khu tàn tích xuất hiện như một buổi ghi hình đang diễn ra"
           },
           {
             "scene_id": "ctlt-ep09-1955-descent",
             "timestamp_start": "19:42",
-            "beat": ""
+            "beat": "Bước chân đi xuống của cô: cầu thang đá dài, một mình, trong toàn cảnh khóa tĩnh với hậu cảnh bất biến làm bằng chứng"
           },
           {
             "scene_id": "ctlt-ep09-2232-terrace",
             "timestamp_start": "22:32",
-            "beat": ""
+            "beat": "Sân thượng lúc chạng vạng xanh: cảnh đôi trước, rồi sự cô độc; cảm giác xa cách tạo ra bằng cắt luân phiên"
           },
           {
             "scene_id": "ctlt-ep09-2540-note",
             "timestamp_start": "25:40",
-            "beat": ""
+            "beat": "Tấm thiệp: tay cô trên tấm thiệp, tay anh trên mặt bàn; khoảng trống âm của sổ đụng chạm, giữ ~5 giây"
           },
           {
             "scene_id": "ctlt-ep09-2813-armchairs-unobserved",
             "timestamp_start": "28:13",
-            "beat": ""
+            "beat": "Cảnh ghế bành (theo bản đồ): hai nhân vật chính ngồi cạnh nhau trên ghế bành, có khoảng trống giữa hai ghế, đối diện người thứ ba; KHÔNG TÁI LẬP ĐƯỢC qua hai lượt xem của luồng này"
           },
           {
             "scene_id": "ctlt-ep09-3311-steps-conversation",
             "timestamp_start": "33:11",
-            "beat": ""
+            "beat": "Cuộc trò chuyện trên bậc thang nhà thờ: phần tiếp nối của lời thú nhận ngoài trời, kết thúc bằng tư thế đứng đối mặt"
           },
           {
             "scene_id": "ctlt-ep09-3633-contact",
             "timestamp_start": "36:33",
-            "beat": ""
+            "beat": "CÚ CHẠM: cái ôm đầu tiên giữa hai nhân vật chính kể từ tập 6, ghép từ năm cú khóa tĩnh kèm cảnh cắt sang bữa tối ở giữa"
           },
           {
             "scene_id": "ctlt-ep09-4201-teal-twoshot",
             "timestamp_start": "42:01",
-            "beat": ""
+            "beat": "Cảnh đôi tường xanh mòng két: sau cú chạm là khoảng cách 0,5 m mỉm cười, và danh tính người mặc áo xanh lá còn tranh cãi"
           },
           {
             "scene_id": "ctlt-ep09-4410-confrontation",
             "timestamp_start": "42:16",
-            "beat": ""
+            "beat": "Đoạn đối chất tin đồn: cảnh đơn và cảnh đôi khóa tĩnh, buổi tiệc công khai, không có gì bất thường về máy quay"
           },
           {
             "scene_id": "ctlt-ep09-5219-tear",
             "timestamp_start": "52:19",
-            "beat": ""
+            "beat": "Giọt nước mắt của cô: đặc tả giữ ~20 giây, rồi bóng dáng cô trước cực quang"
           },
           {
             "scene_id": "ctlt-ep09-5844-farewell",
             "timestamp_start": "57:30",
-            "beat": ""
+            "beat": "Lời chia tay của Do Ra-mi: tuyên ngôn cất lên, cái ôm bắt đầu và không bao giờ kết thúc trên màn ảnh"
           },
           {
             "scene_id": "ctlt-ep09-6042-exit-credits",
             "timestamp_start": "60:42",
-            "beat": ""
+            "beat": "Lối ra: toàn cảnh cái ôm, đen hẳn trước 60:58, cuộn chữ chạy trước ~61:15"
           }
         ],
         "notes_beats": [
@@ -3895,94 +3895,94 @@
         "number": 10,
         "runtime": "1:22:32",
         "headline": "",
-        "story_line": "",
-        "story_line_source": "",
-        "coverage_status": "",
+        "story_line": "0 hòa hình (dissolve), 0 mờ đen (fade) xác minh được; chuyển động được chi dùng hai lần, cả hai đều cho công việc hoặc nỗi cô độc: các cú quay bám theo (track) đoàn xe sản xuất tới nơi (quan sát thấy) và một cú đẩy máy chậm (slow push-in) vào người đàn ông đứng một mình trong hầm rượu (đã xác minh). Tập phim có ba cái ôm: cái ôm trên cầu (khóa tĩnh, ~40 giây), cặp ôm trên cầu thang kèm nụ hôn, và toàn cảnh thị trấn ở khoảng cách tối đa. Sự đụng chạm được chi trả dưới ba dạng: thời lượng, độ gần và quy mô, gói trọn trong một tập sau chín tập kiềm chế. Bảng thống kê loạt phim qua mười tập: một cú mờ đen (tập 1), một cú chồng hình (tập 5), 0 hòa hình, một đoạn kết có hai phiên bản (tập 6), và một đoạn kết có hai bản ghi nhận (tập 10), được lưu hồ sơ theo cùng một cách.",
+        "story_line_source": "đoạn thống kê cuối mục (không có đoạn tổng hợp trong ghi chú)",
+        "coverage_status": "một phần: không có dòng Tiêu đề (Headline) trong notes.md cho tập này; không có đoạn tổng hợp trong notes.md cho tập này (dùng đoạn thống kê cuối mục làm story_line)",
         "punchlines": [
           {
             "scene_id": "ctlt-ep10-0011-cold-open",
             "timestamp_start": "0:11",
-            "beat": ""
+            "beat": "Đoạn mở đầu: cận cảnh của cô ở phòng trưng bày, toàn cảnh nhà tròn, rồi con phố ở khoảng cách tối đa"
           },
           {
             "scene_id": "ctlt-ep10-1405-winery-arrival",
             "timestamp_start": "14:00",
-            "beat": ""
+            "beat": "MÀN TỚI XƯỞNG RƯỢU VANG: con người trước, không gian bằng cảnh trên không, tấm bưu thiếp đứng thứ ba, rồi đoàn xe và lời chào đón"
           },
           {
             "scene_id": "ctlt-ep10-1718-notebook-unobserved",
             "timestamp_start": "17:18",
-            "beat": ""
+            "beat": "Nhịp cuốn sổ tay (theo bản đồ): Mu-hee viết ở bàn ngoài trời; KHÔNG TÁI LẬP ĐƯỢC trong lượt xem này"
           },
           {
             "scene_id": "ctlt-ep10-2233-kitchen-inserts",
             "timestamp_start": "22:34",
-            "beat": ""
+            "beat": "Các cảnh chèn nhà bếp: cận cảnh người mẹ, đặc tả cắt trứng cuộn, cảnh đôi nhà bếp; món hầm trên bản đồ không tái lập được"
           },
           {
             "scene_id": "ctlt-ep10-2451-scuffle",
             "timestamp_start": "24:00",
-            "beat": ""
+            "beat": "Cuộc cãi vã và xô xát: biến cố bị giấu đi, gương mặt được giữ lại, thương tích chỉ hiện ra sau đó"
           },
           {
             "scene_id": "ctlt-ep10-2739-sofa",
             "timestamp_start": "27:39",
-            "beat": ""
+            "beat": "Chiếc sofa hoa: cô lắng nghe, lưng anh quay lại; chỗ ngồi trò chuyện của xưởng rượu vang"
           },
           {
             "scene_id": "ctlt-ep10-3320-mother",
             "timestamp_start": "33:20",
-            "beat": ""
+            "beat": "Cận cảnh giữ lâu của người mẹ: chiếc ghế người nghe được thừa kế, với lưng con trai ở tiền cảnh"
           },
           {
             "scene_id": "ctlt-ep10-3715-bridge",
             "timestamp_start": "37:15",
-            "beat": ""
+            "beat": "CÂY CẦU: một khung hình khóa tĩnh lặp lại, nơi khoảng cách một sải tay khép lại thành cái ôm rồi giữ yên"
           },
           {
             "scene_id": "ctlt-ep10-4218-cellar-pushin",
             "timestamp_start": "42:18",
-            "beat": ""
+            "beat": "Uống rượu một mình: Ho-jin trong hầm rượu của mẹ, mang theo cú đẩy máy (push-in) xác minh duy nhất của tập"
           },
           {
             "scene_id": "ctlt-ep10-4507-living-room",
             "timestamp_start": "44:07",
-            "beat": ""
+            "beat": "Cảnh đôi phòng khách: đứng tách nhau qua chiếc bàn phụ, một góc máy lặp lại giữ ~72 giây"
           },
           {
             "scene_id": "ctlt-ep10-4949-declined-hug",
             "timestamp_start": "49:49",
-            "beat": ""
+            "beat": "Cái ôm bị từ chối: bước tiến gần dừng lại ở bàn tay đặt trên đầu cô, rồi khoảng cách được khôi phục trong toàn cảnh"
           },
           {
             "scene_id": "ctlt-ep10-5130-booth",
             "timestamp_start": "51:30",
-            "beat": ""
+            "beat": "CABIN PHIÊN DỊCH TRỞ LẠI: chức năng quay về dưới dạng các mặt phẳng lấy nét, cùng cận cảnh lắng nghe dài 98 giây"
           },
           {
             "scene_id": "ctlt-ep10-6044-corridor",
             "timestamp_start": "60:44",
-            "beat": ""
+            "beat": "Hành lang: cuốn chương trình, lời đính chính về đôi giày nói với lưng cô, và những gương mặt giữ lâu trong khoảng gần im lặng"
           },
           {
             "scene_id": "ctlt-ep10-6531-desaturated",
             "timestamp_start": "65:31",
-            "beat": ""
+            "beat": "Trường đoạn khử bão hòa màu: bức tường, cầu thang, toàn cảnh quảng trường và một cặp đôi hiện ra bên trong nó"
           },
           {
             "scene_id": "ctlt-ep10-7200-confession-faces",
             "timestamp_start": "71:24",
-            "beat": ""
+            "beat": "Lời thú nhận qua những gương mặt giữ lâu: hai cận cảnh khóa tĩnh dài, đặc tả siết chặt dần của cô, còn toàn cảnh xa trong bản đồ không tái lập được"
           },
           {
             "scene_id": "ctlt-ep10-1650-kiss-sequence",
             "timestamp_start": "76:31",
-            "beat": ""
+            "beat": "Chuỗi nụ hôn đoạn kết, đã chốt qua lượt phân xử: cắt xen kẽ giữa cực cận và quy mô cầu thang"
           },
           {
             "scene_id": "ctlt-ep10-7748-final-wide-unobserved",
             "timestamp_start": "76:54",
-            "beat": ""
+            "beat": "ĐOẠN KẾT SAU LƯỢT PHÂN XỬ: chuỗi nụ hôn đã chốt; toàn cảnh thị trấn đứng lại như một sai khác nguồn phát"
           }
         ],
         "notes_beats": [
@@ -4009,74 +4009,74 @@
         "number": 11,
         "runtime": "56:11",
         "headline": "",
-        "story_line": "",
-        "story_line_source": "",
-        "coverage_status": "",
+        "story_line": "0 hòa hình (dissolve), 0 mờ đen (fade) xác minh được; không xác minh được chuyển động máy quay nào ở bất cứ đâu (hai ứng viên không khẳng định: độ siết của cận cảnh tối và độ biến thiên qua nhiều mẫu của cảnh sofa, vì phép thử cách nhau vài giây mà cảnh sofa cần không bao giờ có cơ hội lặp lại). Các cú giữ hình xác minh được của tập phim chính là luận điểm của nó: một lớp phủ tích tụ trong khung khóa tĩnh (~40 giây), một toàn cảnh đôi khi mất điện (≥18 giây), một nụ hôn trong bóng tối, và màn độc thoại nhắm mắt dài chín phút (cú giữ lâu nhất loạt phim, dành cho lời nói của bóng ma). Bảng thống kê loạt phim qua mười một tập: một cú mờ đen (tập 1), một cú chồng hình (tập 5), 0 hòa hình, hai đoạn kết có hai phiên bản (tập 6, 10), và đoạn kết tập 11 đã được đo đạc trọn vẹn vì lần này có người xem liên tục.",
+        "story_line_source": "đoạn thống kê cuối mục (không có đoạn tổng hợp trong ghi chú)",
+        "coverage_status": "một phần: không có dòng Tiêu đề (Headline) trong notes.md cho tập này; không có đoạn tổng hợp trong notes.md cho tập này (dùng đoạn thống kê cuối mục làm story_line)",
         "punchlines": [
           {
             "scene_id": "ctlt-ep11-0011-ramen-open",
             "timestamp_start": "0:11",
-            "beat": ""
+            "beat": "Đoạn mở đầu là một chiếc TV: chương trình mì ramen Nhật Bản phát bên trong thế giới phim"
           },
           {
             "scene_id": "ctlt-ep11-0530-kitchen",
             "timestamp_start": "4:36",
-            "beat": ""
+            "beat": "Buổi sáng ở chỗ trọ: góc quay nhà bếp và quán cà phê bằng cảnh đơn và cảnh đôi; hai chiếc cốc trên bàn"
           },
           {
             "scene_id": "ctlt-ep11-0444-chat-overlay",
             "timestamp_start": "4:44",
-            "beat": ""
+            "beat": "Lớp tin nhắn phủ trên hình ở thời lượng giữ lâu nhất: cuộc trò chuyện chữ tích tụ bên trong một khung máy khóa tĩnh"
           },
           {
             "scene_id": "ctlt-ep11-0913-dark-room",
             "timestamp_start": "9:13",
-            "beat": ""
+            "beat": "CĂN PHÒNG TỐI: mất điện, ánh đèn điện thoại, và khoảng cách khép lại thành nụ hôn trong bóng tối"
           },
           {
             "scene_id": "ctlt-ep11-1100-black-frame",
             "timestamp_start": "10:59",
-            "beat": ""
+            "beat": "Phép thử khung đen: khung đen chưa chắc chắn ở ~11:00 trên bản đồ thực ra là cú sát sàn ở độ sáng đầy đủ, không phải mờ đen (fade)"
           },
           {
             "scene_id": "ctlt-ep11-1300-carry",
             "timestamp_start": "13:00",
-            "beat": ""
+            "beat": "Cõng nhau: Ho-jin cõng Mu-hee trên lưng trong ánh sáng xanh lạnh, cú chạm thuần chức năng của đêm đó"
           },
           {
             "scene_id": "ctlt-ep11-1500-sofa-unverified",
             "timestamp_start": "15:00",
-            "beat": ""
+            "beat": "Cận cảnh trên sofa siết chặt dần qua các mốc mẫu (ứng viên đẩy máy nhưng chưa khẳng định); cảnh đắp chăn không thấy trong quãng này"
           },
           {
             "scene_id": "ctlt-ep11-2019-blanket-unobserved",
             "timestamp_start": "20:19",
-            "beat": ""
+            "beat": "CHIẾC CHĂN: không tái lập được qua hai lượt tìm kiếm; ảnh chụp của bản đồ vẫn đứng vững"
           },
           {
             "scene_id": "ctlt-ep11-3007-go-game",
             "timestamp_start": "27:10",
-            "beat": ""
+            "beat": "Đoạn ở Hàn Quốc qua các khung hình: cảnh đơn đối đáp tại quán cà phê, rồi ván cờ vây dài tám phút cho bê bối không hề có cảnh chèn"
           },
           {
             "scene_id": "ctlt-ep11-3815-envoy",
             "timestamp_start": "38:05",
-            "beat": ""
+            "beat": "Sứ giả trở lại: không cánh cửa, không màn bước vào; cô được phát hiện đang quay lưng bên giá sách"
           },
           {
             "scene_id": "ctlt-ep11-4112-monologue",
             "timestamp_start": "41:12",
-            "beat": ""
+            "beat": "ĐỘC THOẠI: một cận cảnh khóa tĩnh, mắt nhắm nghiền, giữ ít nhất 8 phút 48 giây, cú giữ lâu nhất loạt phim"
           },
           {
             "scene_id": "ctlt-ep11-5004-ending-montage",
             "timestamp_start": "50:04",
-            "beat": ""
+            "beat": "Đoạn dựng kết tập: tàu hỏa và rạp chiếu phim cắt xen kẽ; cặp đôi khi là lữ khách, lúc là khán giả"
           },
           {
             "scene_id": "ctlt-ep11-5119-final-shot",
             "timestamp_start": "51:19",
-            "beat": ""
+            "beat": "Cú quay cuối, thẻ tiêu đề kết và phần chạy chữ: đoạn kết tập áp chót đã được đo đạc"
           }
         ],
         "notes_beats": [
@@ -4097,114 +4097,114 @@
         "number": 12,
         "runtime": "1:03:09",
         "headline": "",
-        "story_line": "",
-        "story_line_source": "",
-        "coverage_status": "",
+        "story_line": "1 cú mờ đen (fade) xác minh được, 0 hòa hình (dissolve); không xác minh được chuyển động máy quay nào ở bất cứ đâu (ba ứng viên để ngỏ chưa giải quyết: cú mở đầu sân thượng, độ siết ở thủy cung và mối nối mái vòm). BẢNG THỐNG KÊ LOẠT PHIM CHUNG CUỘC: hai cú mờ đen (tập 1 và tập 12, cả hai đều chi dùng cho một bản ngã chìm vào bóng tối), một cú chồng hình (tập 5), 0 hòa hình trong suốt mười hai tập; chuyển động máy quay xác minh được chỉ xuất hiện ở bốn tập (cú trôi trên không và cú lăn băng ca tập 1, cú bám tường cung điện và các cảnh đơn đẩy máy tập 3, cú bám ngày làm việc tập 5, cú bám lối đi tập 9, cú bám đoàn xe tới nơi và cú đẩy máy hầm rượu tập 10) đối trọng với tám tập không có chuyển động nào; hai đoạn kết có hai phiên bản (tập 6, 10), một cảnh có hai phiên bản góc quay (ghế sofa tập 12), và đoạn kết chung cuộc được xác minh trên cả hai nguồn phát. Các cú giữ hình lâu nhất của loạt phim: bài độc thoại của sứ giả (≥8:48, tập 11), cảnh đơn trên sofa của Mu-hee (~100 giây, tập 12), cận cảnh lắng nghe trong cabin (~98 giây, tập 10). Hình ảnh cuối cùng của phim chính là bố cục đầu tiên nhưng ở giá trị đối nghịch của mọi phép đo: hai bóng lưng, không khoảng trống, dưới bầu trời trong trẻo nhất cả loạt phim.",
+        "story_line_source": "đoạn thống kê cuối mục (không có đoạn tổng hợp trong ghi chú)",
+        "coverage_status": "một phần: không có dòng Tiêu đề (Headline) trong notes.md cho tập này; không có đoạn tổng hợp trong notes.md cho tập này (dùng đoạn thống kê cuối mục làm story_line)",
         "punchlines": [
           {
             "scene_id": "ctlt-ep12-0000-recap",
             "timestamp_start": "0:00",
-            "beat": ""
+            "beat": "Đoạn tóm tắt: loạt phim tự chiếu lại kho lưu trữ của mình bên trong một khung viền phim cố định"
           },
           {
             "scene_id": "ctlt-ep12-0337-train",
             "timestamp_start": "3:37",
-            "beat": ""
+            "beat": "Con tàu quay trở lại: ngồi cạnh nhau trong ánh xanh lạnh, bằng chứng bê bối được xử lý như chuyện hậu cần"
           },
           {
             "scene_id": "ctlt-ep12-0502-aquarium",
             "timestamp_start": "5:02",
-            "beat": ""
+            "beat": "Thủy cung: bài nói nhắm mắt của anh trước bể cá, qua các cảnh đơn và cảnh đôi"
           },
           {
             "scene_id": "ctlt-ep12-0937-station",
             "timestamp_start": "9:09",
-            "beat": ""
+            "beat": "Nhà ga: góc chủ khóa tĩnh dưới mái kính vòm, và toàn cảnh nắm tay trước bức tường kính màu"
           },
           {
             "scene_id": "ctlt-ep12-1049-library",
             "timestamp_start": "10:49",
-            "beat": ""
+            "beat": "Cuộc gặp trong thư viện: căn phòng của nhà văn, các góc máy luân phiên quanh ghế sofa da đen"
           },
           {
             "scene_id": "ctlt-ep12-1533-lift",
             "timestamp_start": "15:33",
-            "beat": ""
+            "beat": "NHẤC BỔNG: sự đụng chạm như một trò đùa trong một trung cảnh duy nhất, còn lúc đặt xuống bị giấu đi"
           },
           {
             "scene_id": "ctlt-ep12-1829-proposal",
             "timestamp_start": "18:29",
-            "beat": ""
+            "beat": "Màn cầu hôn: băng ghế của cặp chính trong các cảnh đơn, khoảnh khắc của cặp phụ dàn dựng ngoài vùng nét"
           },
           {
             "scene_id": "ctlt-ep12-2305-therapy",
             "timestamp_start": "22:55",
-            "beat": ""
+            "beat": "Tuyến tâm lý học khép lại: chiếc ghế đỏ, trong cú giữ mộc mạc nhất loạt phim"
           },
           {
             "scene_id": "ctlt-ep12-2631-mother",
             "timestamp_start": "26:28",
-            "beat": ""
+            "beat": "NGƯỜI MẸ: cách dàn dựng chiều sâu của bóng ma nay mang gương mặt thật; mẹ nét, con mờ, rồi đảo ngược"
           },
           {
             "scene_id": "ctlt-ep12-2855-flashback",
             "timestamp_start": "28:47",
-            "beat": ""
+            "beat": "Đoạn hồi tưởng: quá khứ là một khung hình khóa tĩnh duy nhất sau tấm rèm hồng"
           },
           {
             "scene_id": "ctlt-ep12-3128-mirror",
             "timestamp_start": "31:28",
-            "beat": ""
+            "beat": "Sự nhận diện trong gương: lưng cô quay về phòng, hình phản chiếu sắc nét, kèm bức ảnh tuổi thơ giữ lâu"
           },
           {
             "scene_id": "ctlt-ep12-3236-child-fade",
             "timestamp_start": "32:36",
-            "beat": ""
+            "beat": "CÚ MỜ ĐEN (FADE) thứ hai và đã xác minh của loạt phim: chiếc bánh sinh nhật tối dần qua các khung trung gian về màn đen"
           },
           {
             "scene_id": "ctlt-ep12-3450-waking",
             "timestamp_start": "34:42",
-            "beat": ""
+            "beat": "Tỉnh giấc: góc nhìn chủ quan (POV) thứ hai của loạt phim, từ trên giường nhìn lên những người cúi xuống cô"
           },
           {
             "scene_id": "ctlt-ep12-3652-gym",
             "timestamp_start": "36:52",
-            "beat": ""
+            "beat": "Đoạn kết của Hiro: phòng tập gym trong những cú cắt thẳng ngắn; tình địch khép lại như một người chuyên nghiệp"
           },
           {
             "scene_id": "ctlt-ep12-3823-sofa",
             "timestamp_start": "38:23",
-            "beat": ""
+            "beat": "GHẾ SOFA: cái ôm quay bằng góc gần trên nguồn này (cảnh đơn cô giữ ~100 giây); toàn cảnh qua cửa nằm trong sai khác nguồn phát"
           },
           {
             "scene_id": "ctlt-ep12-4211-video-call",
             "timestamp_start": "42:01",
-            "beat": ""
+            "beat": "CUỘC GỌI VIDEO: hình thái cuối cùng của cabin phiên dịch; các màn hình sắc nét, còn phiên dịch viên thành một lớp tiền cảnh mờ"
           },
           {
             "scene_id": "ctlt-ep12-4334-corridor-promenade",
             "timestamp_start": "43:34",
-            "beat": ""
+            "beat": "Giọng nói của riêng cô trong hành lang; giao kèo được thương lượng lại trên lối dạo ven sông, trong các khung khóa tĩnh"
           },
           {
             "scene_id": "ctlt-ep12-4715-mug",
             "timestamp_start": "47:15",
-            "beat": ""
+            "beat": "Chiếc cốc: xác minh sự lặp lại, nhưng cú giữ đơn dài trên bản đồ không tách biệt được"
           },
           {
             "scene_id": "ctlt-ep12-4921-christmas",
             "timestamp_start": "49:21",
-            "beat": ""
+            "beat": "Giáng sinh: quán cà phê, con phố tuyết rơi, bữa tiệc tối; thế giới ăn mừng xung quanh cặp đôi"
           },
           {
             "scene_id": "ctlt-ep12-5646-foreheads",
             "timestamp_start": "56:35",
-            "beat": ""
+            "beat": "CHẠM TRÁN: bố cục căn phòng tối quay trở lại; nụ hôn lắng xuống thành hai vầng trán tựa nhau, rồi toàn cảnh mái vòm"
           },
           {
             "scene_id": "ctlt-ep12-5744-final-bench",
             "timestamp_start": "57:44",
-            "beat": ""
+            "beat": "CÚ QUAY CUỐI CÙNG, thẻ tiêu đề kết và phần chạy chữ: đoạn kết loạt phim, xác minh trên hai nguồn phát"
           }
         ],
         "notes_beats": [
