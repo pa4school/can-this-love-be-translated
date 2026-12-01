@@ -1,0 +1,369 @@
+{
+  "_meta": {
+    "coordinate_note": "Geocoding returned CITY-level only for all three real places: 37.55886, 126.99989, matched_level CITY. That is Seoul centre, not a precise landmark coordinate. Do NOT present it as the coordinate of N Seoul Tower, Myeongdong, or the Han River. Real places below use that point only as an approximate Seoul centre, marked approximate. Fictional places have coordinates null.",
+    "maps": [
+      "assets/maps/media-generation-cute-seoul-map-0-04b73de8-392d-4c63-bda6-def9805b18d1.webp",
+      "assets/maps/media-generation-cute-myeongdong-walk-map-0-2a38e432-78c2-4796-9a7b-2c6bab57d278.webp"
+    ],
+    "note": "Places are organized by the number on the cute Seoul map, then by the Myeongdong walk stops. Real places are real places named in notes.md / scene JSONs. Fictional places are illustrative and have no real address. The 'scenes' field now holds real scene_ids from data/scenes.json (or [] where no real scene names the place). New places have coordinates null; the Seoul centre approximate from the earlier geocoding is kept only on the original Seoul places, marked city-level.",
+    "seoul_centre_approx": {
+      "lat": 37.55886,
+      "lon": 126.99989,
+      "precision": "city-level"
+    },
+    "source": "phuanh004/film-craft-lab",
+    "source_repo_path": "camera-movement/notes/can-this-love-be-translated",
+    "place_count": 17
+  },
+  "places": [
+    {
+      "coordinates": {
+        "lat": 37.55886,
+        "lon": 126.99989,
+        "note": "Approximate Seoul centre only. Geocoding was city-level, not the tower. Do not use for navigation.",
+        "precision": "city-level"
+      },
+      "description": "The tower on Namsan hill, seen at dusk in the location sheet. The dusk confession scene is set overlooking the city from up here.",
+      "en_name": "N Seoul Tower",
+      "id": "n-seoul-tower",
+      "images": [
+        "assets/sheets/media-generation-location-sheet-0-a92601eb-ce39-4f7a-b636-38a3452ac9c2.webp",
+        "assets/maps/media-generation-cute-seoul-map-0-04b73de8-392d-4c63-bda6-def9805b18d1.webp"
+      ],
+      "ko_name": "N서울타워",
+      "map": {
+        "icon": "star",
+        "marker_color": "sunny yellow",
+        "number": 1
+      },
+      "real": true,
+      "scenes": [
+        "ctlt-ep03-4813-palace-wall-track"
+      ],
+      "scenes_note": "N Seoul Tower scrolls past behind the leads in the palace-wall walk (scene ctlt-ep03-4813-palace-wall-track)."
+    },
+    {
+      "coordinates": {
+        "lat": 37.55886,
+        "lon": 126.99989,
+        "note": "Approximate Seoul centre only. Geocoding was city-level, not Myeongdong. Do not use for navigation.",
+        "precision": "city-level"
+      },
+      "description": "Shopping street with cherry blossoms. The blossom walk and the tracking shot down the street are set here.",
+      "en_name": "Myeongdong shopping street / cherry blossom street",
+      "id": "myeongdong",
+      "images": [
+        "assets/sheets/media-generation-location-sheet-0-a92601eb-ce39-4f7a-b636-38a3452ac9c2.webp",
+        "assets/maps/media-generation-cute-seoul-map-0-04b73de8-392d-4c63-bda6-def9805b18d1.webp",
+        "assets/maps/media-generation-cute-myeongdong-walk-map-0-2a38e432-78c2-4796-9a7b-2c6bab57d278.webp"
+      ],
+      "ko_name": "명동",
+      "map": {
+        "icon": "heart",
+        "marker_color": "pastel pink",
+        "number": 2
+      },
+      "real": true,
+      "scenes": [],
+      "scenes_note": "No scene JSON or notes.md passage names this place; kept from the illustrative location sheet with its map marker number."
+    },
+    {
+      "coordinates": null,
+      "description": "A small cafe with string lights and a striped awning. The first meeting and the translation mix-up are set at a table here. This cafe is fictional, there is no real address.",
+      "en_name": "Cozy Cafe",
+      "id": "cozy-cafe",
+      "images": [
+        "assets/sheets/media-generation-location-sheet-0-a92601eb-ce39-4f7a-b636-38a3452ac9c2.webp",
+        "assets/maps/media-generation-cute-seoul-map-0-04b73de8-392d-4c63-bda6-def9805b18d1.webp",
+        "assets/maps/media-generation-cute-myeongdong-walk-map-0-2a38e432-78c2-4796-9a7b-2c6bab57d278.webp"
+      ],
+      "ko_name": null,
+      "map": {
+        "icon": "star",
+        "marker_color": "sunny yellow",
+        "number": 3
+      },
+      "real": false,
+      "scenes": [],
+      "scenes_note": "No scene JSON or notes.md passage names this place; kept from the illustrative location sheet with its map marker number."
+    },
+    {
+      "coordinates": null,
+      "description": "A neon street in the rain, with shop signs and reflections. The rain umbrella scene is set here. This street is fictional, there is no real address.",
+      "en_name": "Rainy Neon Street",
+      "id": "rainy-neon-street",
+      "images": [
+        "assets/colorful/media-generation-colorful-poster-rain-0-4d54c53a-5dc1-4067-8562-1f3256005319.webp",
+        "assets/sheets/media-generation-location-sheet-0-a92601eb-ce39-4f7a-b636-38a3452ac9c2.webp",
+        "assets/maps/media-generation-cute-seoul-map-0-04b73de8-392d-4c63-bda6-def9805b18d1.webp"
+      ],
+      "ko_name": null,
+      "map": {
+        "icon": "heart",
+        "marker_color": "persimmon orange",
+        "number": 4
+      },
+      "real": false,
+      "scenes": [],
+      "scenes_note": "No scene JSON or notes.md passage names this place; kept from the illustrative location sheet with its map marker number."
+    },
+    {
+      "coordinates": null,
+      "description": "Stop 2 on the Myeongdong walk. A bakery with a yellow awning on Cherry Blossom Lane. Fictional, no real address.",
+      "en_name": "Bakery",
+      "id": "bakery",
+      "images": [
+        "assets/maps/media-generation-cute-myeongdong-walk-map-0-2a38e432-78c2-4796-9a7b-2c6bab57d278.webp"
+      ],
+      "ko_name": null,
+      "map": {
+        "icon": "heart",
+        "marker_color": "persimmon orange",
+        "number": 2,
+        "walk": "myeongdong-walk"
+      },
+      "real": false,
+      "scenes": [],
+      "scenes_note": "No scene JSON or notes.md passage names this place; kept from the illustrative location sheet with its map marker number."
+    },
+    {
+      "coordinates": null,
+      "description": "Stop 3 on the Myeongdong walk. A flower shop on Cherry Blossom Lane. Fictional, no real address.",
+      "en_name": "Flower Shop",
+      "id": "flower-shop",
+      "images": [
+        "assets/maps/media-generation-cute-myeongdong-walk-map-0-2a38e432-78c2-4796-9a7b-2c6bab57d278.webp"
+      ],
+      "ko_name": null,
+      "map": {
+        "icon": "heart",
+        "marker_color": "sage green",
+        "number": 3,
+        "walk": "myeongdong-walk"
+      },
+      "real": false,
+      "scenes": [],
+      "scenes_note": "No scene JSON or notes.md passage names this place; kept from the illustrative location sheet with its map marker number."
+    },
+    {
+      "coordinates": null,
+      "description": "Stop 4 on the Myeongdong walk. A convenience store with a blue awning. Fictional, no real address.",
+      "en_name": "Convenience Store",
+      "id": "convenience-store",
+      "images": [
+        "assets/maps/media-generation-cute-myeongdong-walk-map-0-2a38e432-78c2-4796-9a7b-2c6bab57d278.webp"
+      ],
+      "ko_name": null,
+      "map": {
+        "icon": "heart",
+        "marker_color": "Klein Blue",
+        "number": 4,
+        "walk": "myeongdong-walk"
+      },
+      "real": false,
+      "scenes": [],
+      "scenes_note": "No scene JSON or notes.md passage names this place; kept from the illustrative location sheet with its map marker number."
+    },
+    {
+      "id": "civita-di-bagnoregio",
+      "en_name": "Civita di Bagnoregio",
+      "region": "Italy",
+      "real": true,
+      "episodes": [
+        1
+      ],
+      "scene_ids": [
+        "ctlt-ep01-0053-civita-aerial-drift",
+        "ctlt-ep01-0826-tokyo-card-cut"
+      ],
+      "description": "Aerial wide over the bridge to Civita di Bagnoregio; the heroine a tiny green figure mid-bridge, the hilltop town above (scene ctlt-ep01-0053-civita-aerial-drift). The opening Civita aerial is the episode's one verified camera move in its first half hour: a slow drone drift/pull-back over the bridge, and 'movement, where this series spends it first, is on place, not people' (notes.md, Ep 1). Scene ctlt-ep01-0826-tokyo-card-cut cuts from her Civita close-up, mid-reaction, into the Tokyo flashback.",
+      "coordinates": null,
+      "map": {
+        "region_group": "Italy",
+        "label": "Civita di Bagnoregio"
+      }
+    },
+    {
+      "id": "tokyo",
+      "en_name": "Tokyo",
+      "region": "Japan",
+      "real": true,
+      "episodes": [
+        1
+      ],
+      "scene_ids": [
+        "ctlt-ep01-0826-tokyo-card-cut"
+      ],
+      "description": "Hard cut from her Civita close-up, mid-reaction, to a high Tokyo aerial (Tokyo Tower red at centre, pale sky above) under a large opaque pink location card centred over the tower (scene ctlt-ep01-0826-tokyo-card-cut). 'The cut carries everything: place, time, and the flashback's postcard treatment that Italy never got' (notes.md, Ep 1). A second pink time card follows at ~8:51 — '1 year ago, April' — over a taxi followed from behind under a bridge.",
+      "coordinates": null,
+      "map": {
+        "region_group": "Japan",
+        "label": "Tokyo"
+      }
+    },
+    {
+      "id": "seoul",
+      "en_name": "Seoul",
+      "region": "Korea",
+      "real": true,
+      "episodes": [
+        3
+      ],
+      "scene_ids": [
+        "ctlt-ep03-4813-palace-wall-track",
+        "ctlt-ep03-5257-ending-aurora"
+      ],
+      "description": "The city the leads are in for Ep 3's ending: 'the actual final narrative shot is the aurora over Seoul with the two of them in silhouette (~12s, locked) — the destination they agreed on, shown over the city they are in' (notes.md, Ep 3; scene ctlt-ep03-5257-ending-aurora). The palace-wall walk (scene ctlt-ep03-4813-palace-wall-track) is also set in Seoul, with the N Seoul Tower scrolling past behind the leads.",
+      "coordinates": null,
+      "map": {
+        "region_group": "Korea",
+        "label": "Seoul"
+      }
+    },
+    {
+      "id": "palace-wall-seoul",
+      "en_name": "Stone palace wall, Seoul",
+      "region": "Korea",
+      "real": true,
+      "episodes": [
+        3
+      ],
+      "scene_ids": [
+        "ctlt-ep03-4813-palace-wall-track"
+      ],
+      "description": "The night walk along the stone palace wall: 13 shots over ~3:54, the leads side by side ~1 m apart, both smiling (scene ctlt-ep03-4813-palace-wall-track). Shot 3 is a backward track: they walk toward the camera and hold their size and position while the wall, a streetlamp, a U-turn sign and the N Seoul Tower scroll past behind them. Notes.md does not name which palace; no palace name is given here.",
+      "coordinates": null,
+      "map": {
+        "region_group": "Korea",
+        "label": "Palace wall, Seoul"
+      }
+    },
+    {
+      "id": "banff",
+      "en_name": "Banff",
+      "region": "Canada",
+      "real": true,
+      "episodes": [
+        4
+      ],
+      "scene_ids": [
+        "ctlt-ep04-0218-banff-aerial",
+        "ctlt-ep04-4104-banff-walk-jiseon",
+        "ctlt-ep04-6410-final-shot-depth"
+      ],
+      "description": "'Banff arrives the way Civita did: the place gets the moving shot, not the people' (notes.md, Ep 4 headline). The Banff aerial is paired-verified moving: a high aerial with the location card (Canada, in Korean) overlaid in gold at 2:18, the card gone by 2:23 with the camera descended and pushed forward (scene ctlt-ep04-0218-banff-aerial). The side-by-side street walk with the pink bicycle is at 41:04, the pair Ho-jin and Ji-seon walking toward the camera (scene ctlt-ep04-4104-banff-walk-jiseon), and the closing composition is staged on a Banff street (scene ctlt-ep04-6410-final-shot-depth). Ep 12's credits crawl also lists Calgary/Banff/Canmore as locations (scene ctlt-ep12-5744-final-bench).",
+      "coordinates": null,
+      "map": {
+        "region_group": "Canada",
+        "label": "Banff"
+      }
+    },
+    {
+      "id": "calgary",
+      "en_name": "Calgary",
+      "region": "Canada",
+      "real": true,
+      "episodes": [
+        5,
+        6
+      ],
+      "scene_ids": [
+        "ctlt-ep05-3123-calgary-street",
+        "ctlt-ep06-4725-runback-unverified"
+      ],
+      "description": "The Calgary street three-shot at 31:23: Mu-hee centre, holding the tweed jacket, the ONLY sharp figure; the woman in the beige trench coat soft in the left foreground; Ho-jin soft in the right foreground (scene ctlt-ep05-3123-calgary-street). In Ep 6, Mu-hee walks toward camera in a city plaza (47:43, Calgary Tower at right) (scene ctlt-ep06-4725-runback-unverified). Ep 12's credits crawl also lists Calgary/Banff/Canmore as locations (scene ctlt-ep12-5744-final-bench).",
+      "coordinates": null,
+      "map": {
+        "region_group": "Canada",
+        "label": "Calgary"
+      }
+    },
+    {
+      "id": "canmore",
+      "en_name": "Canmore",
+      "region": "Canada",
+      "real": true,
+      "episodes": [
+        12
+      ],
+      "scene_ids": [
+        "ctlt-ep12-5744-final-bench"
+      ],
+      "description": "Named only in the Ep 12 credits location crawl: the rolling crawl lists locations including 'Calgary/Banff/Canmore' at 1:00:07 (scene ctlt-ep12-5744-final-bench). No scene in the notes is set in Canmore.",
+      "coordinates": null,
+      "map": {
+        "region_group": "Canada",
+        "label": "Canmore"
+      }
+    },
+    {
+      "id": "siena",
+      "en_name": "Siena",
+      "region": "Italy",
+      "real": true,
+      "episodes": [
+        8
+      ],
+      "scene_ids": [
+        "ctlt-ep08-4048-italy-enters",
+        "ctlt-ep08-5355-steps"
+      ],
+      "description": "'Italy enters locked. The Siena terrace wide — Mu-hee alone, pink plaid and pearls, gelato in hand, the Duomo and tower behind — is paired-verified locked (40:48/40:56, framing identical, she moving inside it)' (notes.md, Ep 8; scene ctlt-ep08-4048-italy-enters). 'Against the series' earlier postcards this is a change of spend: Civita's entrance (Ep 1) drifted, Banff's (Ep 4) descended — Siena's sits still and lets her move inside it, the postcard already inhabited rather than approached.' Side by side on the Siena steps, she holds a pizza slice toward him in a paired-verified locked two-shot (scene ctlt-ep08-5355-steps). Ep 1's news montage also mentions 'a family around a laptop on a Siena terrace' (notes.md, Ep 1).",
+      "coordinates": null,
+      "map": {
+        "region_group": "Italy",
+        "label": "Siena"
+      }
+    },
+    {
+      "id": "rome",
+      "en_name": "Rome",
+      "region": "Italy",
+      "real": true,
+      "episodes": [
+        9
+      ],
+      "scene_ids": [
+        "ctlt-ep09-1434-rome"
+      ],
+      "description": "'Rome arrives already working. No entrance wide appears in the samples: at 14:34 the ruins are a shoot in progress (her beige coat and phone, his blue coat and camera, crew around them)' (notes.md, Ep 9; scene ctlt-ep09-1434-rome). 'Against Siena's locked postcard, Rome doesn't even pose — Italy's grammar completes the turn the map names: postcard, then workplace.'",
+      "coordinates": null,
+      "map": {
+        "region_group": "Italy",
+        "label": "Rome"
+      }
+    },
+    {
+      "id": "han-river",
+      "en_name": "Han River",
+      "region": "Korea",
+      "real": true,
+      "episodes": [
+        8
+      ],
+      "scene_ids": [
+        "ctlt-ep08-3524-third-meal"
+      ],
+      "description": "'A white-clothed table with the Han River bridge through the window behind' (scene ctlt-ep08-3524-third-meal): the riverside third meal runs in locked shot/reverse-shot, and the two-shot that holds the table's width — white cloth, the bridge behind — is present at 35:24 and gone by ~35:30, a ~6-second hold (notes.md, Ep 8).",
+      "coordinates": null,
+      "map": {
+        "region_group": "Korea",
+        "label": "Han River"
+      }
+    }
+  ],
+  "walks": [
+    {
+      "description": "Cafe, Bakery, Flower Shop, Convenience Store, along Cherry Blossom Lane in Myeongdong. The 100m scale bar on the walk map is illustrative, not surveyed.",
+      "id": "myeongdong-walk",
+      "map": "assets/maps/media-generation-cute-myeongdong-walk-map-0-2a38e432-78c2-4796-9a7b-2c6bab57d278.webp",
+      "name": "Myeongdong walk",
+      "stops": [
+        "cozy-cafe",
+        "bakery",
+        "flower-shop",
+        "convenience-store"
+      ]
+    }
+  ]
+}
