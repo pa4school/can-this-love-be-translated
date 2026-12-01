@@ -2,6 +2,28 @@
 
 Status 2026-12-01: vi translation COMPLETE for the original sections. User supplied `vietnamese_localization.md`, copied verbatim to `i18n/vi.json`. All 6 VietRisk `viDecision` values filled (see table below). Do not regenerate vi from en unless the user asks.
 
+## v6 — VI chunks merged 2026-12-01 (scenes ep01-ep10 + core)
+User supplied 5 new VI chunks (JSON files with .md names, in `~/workspace/user/files/`). Merged into `i18n/vi.json` only, filling empty strings, never overwriting a non-empty VI string, never adding/renaming/deleting keys. All chunks passed `python -m json.tool`.
+- `vietnamese_localization.md` (original, 11K): already merged earlier; verified, 0 new strings, 0 conflicts.
+- `vietnamese_localization_core_places_images_stills.md` (33K, status vi-translation-chunk-core-places-images-stills): 164 filled (nav 5 incl. nav.episodes "Các tập", ui 18, places 84, images 30, stills 28, minus the 1 conflict below).
+- `vietnamese_localization_scenes_ep_01_ep_02.md` (46K): 219 filled (36 scenes ep01-ep02, 6 fields each + section strings).
+- `vietnamese_localization_scenes_ep_03_to_ep_05.md` (64K): 258 filled (43 scenes ep03-ep05).
+- `vietnamese_localization_scenes_ep_06_to_ep_08.md` (64K): 258 filled (43 scenes ep06-ep08).
+- `vietnamese_localization_scenes_ep_09_to_ep_10.md` (44K): 210 filled (35 scenes ep09-ep10).
+- Total filled: 1,110. Key parity en vs vi still 3355/3355, no missing or extra keys. Non-empty VI strings changed: 0. Unknown chunk keys: 0.
+- Empty VI strings: 1,556 before → 446 after. Remaining: `scenes` 204 (ep11 13 scenes + ep12 21 scenes, 6 fields each — no ep11-ep12 scenes chunk was supplied), `episodes` 242 (the whole episodes section: headlines, story lines, punchlines, notes beats — no episodes chunk was supplied).
+- One conflict, NOT merged per the no-overwrite rule: `places.coordinate_note` already held the English string in vi.json; the chunk's Vietnamese ("Tọa độ chỉ là mức ước lượng trung tâm Seoul…") was left out. It still shows English in VI mode. If the user wants it translated, say so and it can be applied as an explicit overwrite.
+- Gemini prompt for what remains: translate ONLY the still-empty keys in `i18n/vi.json` under `episodes` (all 12 items) and `scenes.items[157]`–`scenes.items[190]` (ep11-ep12), plus `places.coordinate_note` if approved. Keep every id, scene_id, timestamp, runtime, episode number, marker number, file path, and the `[INCOMPLETE — info not yet in notes]` marker unchanged. Do not invent story lines or punchlines: translate only what is in EN.
+
+## v6 addendum — two more VI chunks merged 2026-12-01
+- `vietnamese_localization_episodes_ep_01_ep_02.md` (44K): 47 filled (episodes title/intro/coverage_note, ep01–ep02 headlines, story lines, punchline beats). 38 already-same, 0 unknown keys.
+- `vietnamese_localization_scenes_ep_11_to_ep_12.md` (50K): 204 filled (34 scenes, ep11 13 + ep12 21, 6 fields each). 0 conflicts, 0 unknown keys.
+- Total filled this round: 251. Non-empty VI strings changed: 0. Key parity still 3355/3355.
+- Empty VI strings: 446 → 195, all in `episodes`. Scenes are now 0 empty (ep01–ep12 fully translated).
+- Episodes remaining empty, per episode: ep01 0, ep02 0, ep03 17, ep04 16, ep05 22, ep06 19, ep07 18, ep08 18, ep09 22, ep10 21, ep11 17, ep12 25. Each is headline + story_line + story_line_source (code) + coverage_status (code) + punchline beats. ep12's headline is empty in EN too (no headline in the notes), so that one is expected.
+- New conflicts, NOT merged per the no-overwrite rule: 44 `notes_beats` in ep01 (20) and ep02 (24). vi.json already holds the English notes_beats text there, so the chunk's Vietnamese was left out; they still show English in VI mode. Total held-back conflicts now: 45 (44 notes_beats + `places.coordinate_note`). Explicit user approval is needed to overwrite any of them.
+- The v6 artifact rebuild picked up the final merged vi.json (changed mid-build 12:54 UTC), so the live page already shows ep11–ep12 scenes and ep01–ep02 episode strings in VI mode.
+- What remains for Gemini: ONLY the still-empty `episodes` keys for ep03–ep12 (headline, story_line, punchline beats; the two code fields need no translation) and, if approved, the 45 held-back conflict fields.
 New 2026-12-01: places, scenes, and images sections added to both `i18n/en.json` and `i18n/vi.json`. EN is complete for them. VI is empty strings "" for ONLY those new keys (107 empty strings, all in the new sections), so Gemini can translate them. Existing vi strings are unchanged. Key parity is 361/361.
 
 Source of truth: `i18n/en.json` (English, complete first).
