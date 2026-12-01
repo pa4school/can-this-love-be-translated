@@ -1,3 +1,11 @@
+## v8/v9 — VI complete: episodes ep09-ep12 merged + Vietnamese font fix (2026-12-01)
+- `vietnamese_localization_episodes_ep_09_ep_10.md` (49K): 41 real fills (ep09 21, ep10 20; story_line, story_line_source, coverage_status, punchline beats). 33 conflicts held back, all `notes_beats` (ep09 17, ep10 16) — vi.json already holds the English text there.
+- `vietnamese_localization_episodes_ep_11_ep_12.md` (39K): 40 real fills (ep11 16, ep12 24). 20 conflicts held back, all `notes_beats` (ep11 10, ep12 10). The chunk as uploaded was NOT valid JSON: line 88 had two unescaped quotes around "cuộc trò chuyện sinh nhật" (cols 775, 801) and line 89 two more around "Romantic Trip" (cols 625, 639). Repaired by escaping only those 4 quotes; no other text changed; file now validates.
+- Key parity still 3355/3355. Non-empty VI strings changed: 0. Empty VI strings: 86 → 5, all `episodes` headlines for ep08–ep12, which are empty in EN too — there is nothing left to translate. Episodes ep01–ep12 are complete.
+- Total held-back conflicts now: 195 (142 + 53 here), all `notes_beats` plus `places.coordinate_note`. They still show English in VI mode; explicit user approval is needed to overwrite any of them.
+- Font fix: Caveat has no Vietnamese subset and its stacked diacritics detach — verified by rendering the exact sentence "Cách máy quay chuyển động khi ngôn từ bất lực, và chuyển động đó đang làm gì trong từng cảnh phim." in headless Chromium. Itim and Dancing Script both render it correctly, every diacritic on its letter. Under `html[lang="vi"]` only: --font-hand is Itim, --font-note is Dancing Script 600, --font-mono is IBM Plex Mono, each falling back to Be Vietnam Pro / Noto Sans. English fonts unchanged (Patrick Hand, Caveat, Space Mono).
+- Nothing remains for Gemini except, if approved, the 195 held-back conflict fields.
+
 # Prompts — Can This Love Be Translated, vi version
 
 Status 2026-12-01: vi translation COMPLETE for the original sections. User supplied `vietnamese_localization.md`, copied verbatim to `i18n/vi.json`. All 6 VietRisk `viDecision` values filled (see table below). Do not regenerate vi from en unless the user asks.
