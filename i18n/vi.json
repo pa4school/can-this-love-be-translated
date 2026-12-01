@@ -3169,75 +3169,75 @@
         "id": "ep03",
         "number": 3,
         "runtime": "58:35",
-        "headline": "",
-        "story_line": "",
-        "story_line_source": "",
-        "coverage_status": "",
+        "headline": "bảng thống kê giữ vững (0 hòa hình, 0 mờ đen, không bao giờ đổi nét trong cú quay), và dấu ấn của tập phim lộ diện: góc máy lặp lại đóng vai trò đơn vị cảm xúc. Sự tĩnh lặng ở tập 3 hiếm khi là một cú quay đơn kéo dài; đó là cùng một khung hình khóa tĩnh quay đi quay lại cho đến khi chính sự lặp lại trở thành ý nghĩa. máy quay bắt đầu di chuyển (đúng một lần cho cảnh đi bộ) và cú đẩy máy (push-in) xuất hiện. Tập 3 phá vỡ bảng thống kê chuyển động của loạt phim ở đúng hai chỗ: những cú đẩy máy chậm trên cảnh đơn (một thói quen mới, dịu nhẹ) và tại tường cung điện, những cú quay bám theo (tracking) xác minh đầu tiên của loạt phim, dành cho lần đầu hai nhân vật chính đi sóng đôi cùng hướng. Ngược lại, bảng thống kê chuyển cảnh khép lại ở 0 hòa hình và 0 mờ đen cho cả tập.",
+        "story_line": "Ngữ pháp mở rộng thêm hai thủ pháp, cả hai đều dành cho sự gần gũi. Cú đẩy máy (push-in) xuất hiện, chỉ dùng trên cảnh đơn, chậm rãi, dễ phủ nhận nếu xét riêng lẻ nhưng không thể nhầm lẫn khi thành quy luật, như thể máy quay đã bắt đầu nghiêng về phía những gương mặt mà trước đây nó chỉ cắt cảnh tới. Và cú bám theo (track) xuất hiện đúng một lần cho chuyến đi bộ cùng hướng: quỹ chuyển động của loạt phim, vốn tích trữ qua ba tập cho một chiếc băng ca, một chiếc taxi và một ô cửa xe, cuối cùng cũng được chi cho hai con người bước đi cùng nhau. Mọi thứ khác giữ nguyên: cắt thẳng ở khắp nơi (giấc mơ, lời phán quyết, cực quang), lấy nét bằng nhát cắt, tĩnh lặng bằng sự quay lại, và những đoạn kết từ chối cú quay cuối hiển nhiên. Tập 3 không khép lại trên gương mặt anh mà trên bầu trời họ đã hẹn nhau cùng đi ngắm.",
+        "story_line_source": "tổng hợp (synthesis)",
+        "coverage_status": "đầy đủ (complete)",
         "punchlines": [
           {
             "scene_id": "ctlt-ep03-0028-car-mirror",
             "timestamp_start": "0:00:28",
-            "beat": ""
+            "beat": "Xuất hiện hai lần: một lần nhòe mờ, một lần qua hình phản chiếu."
           },
           {
             "scene_id": "ctlt-ep03-0504-checkerboard-hold",
             "timestamp_start": "0:05:04",
-            "beat": ""
+            "beat": "Tư thế tạo dáng của danh tiếng, diễn trọn trong một cú máy đứng yên."
           },
           {
             "scene_id": "ctlt-ep03-0810-confession-coverage",
             "timestamp_start": "0:08:10",
-            "beat": ""
+            "beat": "Người nghe không có cận cảnh đơn: chỉ có hình mờ, toàn cảnh hoặc ký ức."
           },
           {
             "scene_id": "ctlt-ep03-1146-vending-return",
             "timestamp_start": "0:11:46",
-            "beat": ""
+            "beat": "Sự tĩnh lặng bằng cách quay lại: khung hình được dạy trước, rồi mới dùng."
           },
           {
             "scene_id": "ctlt-ep03-1646-look-back-alternation",
             "timestamp_start": "0:16:46",
-            "beat": ""
+            "beat": "Cái ngoái nhìn được trao hai lần ở hai cỡ cảnh."
           },
           {
             "scene_id": "ctlt-ep03-2644-between-returns",
             "timestamp_start": "0:26:44",
-            "beat": ""
+            "beat": "Vị thế ở giữa được giữ như một nhịp điệu."
           },
           {
             "scene_id": "ctlt-ep03-3004-viewfinder",
             "timestamp_start": "0:30:04",
-            "beat": ""
+            "beat": "Được phỏng vấn như một bản ghi hình, trong đúng một cú quay."
           },
           {
             "scene_id": "ctlt-ep03-3313-verdict-alternation",
             "timestamp_start": "0:32:53",
-            "beat": ""
+            "beat": "Lời phán quyết được lắng nghe theo từng phần 9 giây."
           },
           {
             "scene_id": "ctlt-ep03-3351-terrace-coverage",
             "timestamp_start": "0:33:51",
-            "beat": ""
+            "beat": "Khoảng cách hai mét trong toàn cảnh khóa tĩnh; các cảnh đơn bắt đầu biết nghiêng tới."
           },
           {
             "scene_id": "ctlt-ep03-4040-elevator-collapse",
             "timestamp_start": "0:39:27",
-            "beat": ""
+            "beat": "Dạng thứ ba của cú ngã: một cơn suy sụp, nhìn giữ từ trên cao."
           },
           {
             "scene_id": "ctlt-ep03-4303-younghwan-study",
             "timestamp_start": "0:43:03",
-            "beat": ""
+            "beat": "Quá khứ, tràn khung hình và đứng yên."
           },
           {
             "scene_id": "ctlt-ep03-4813-palace-wall-track",
             "timestamp_start": "0:48:08",
-            "beat": ""
+            "beat": "Máy quay bước đi cùng họ: cú quay bám theo (tracking) đầu tiên của loạt phim, dành cho sự đồng hành."
           },
           {
             "scene_id": "ctlt-ep03-5257-ending-aurora",
             "timestamp_start": "0:52:02",
-            "beat": ""
+            "beat": "Không phải gương mặt anh, mà là bầu trời họ hẹn nhau cùng ngắm."
           }
         ],
         "notes_beats": [
@@ -3263,70 +3263,70 @@
         "id": "ep04",
         "number": 4,
         "runtime": "1:09:16",
-        "headline": "",
-        "story_line": "",
-        "story_line_source": "",
-        "coverage_status": "",
+        "headline": "bảng thống kê vượt qua thử thách trực diện đầu tiên (cú hòa hình được báo cáo hóa ra là một trạng thái lấy nét, không phải hòa trộn) và Banff xuất hiện theo đúng cách của Civita: không gian được hưởng cú quay chuyển động, không phải con người. cú bám theo chỉ là khoản chi đơn lẻ (tập 4 quay về khung khóa tĩnh và chuyển động của chủ thể) và cách dàn dựng cú kết được xác nhận khớp hệt bản đồ, còn lối ra trung thực để chưa giải quyết.",
+        "story_line": "Cú bám theo không trở thành thói quen: chuyển động xác minh được ở tập 4 thuộc về xe cộ và ký ức của một cú bay trên không, còn việc đi bộ diễn ra trong các khung khóa tĩnh (con người đi ngang, tiến tới, bước về phía ống kính trong khi máy quay đứng yên). Thứ phát triển thay vào đó là ngữ pháp lấy nét: phỏng vấn hậu trường nét mềm, tách nét điều hướng giữa ba người trong một phòng, và cú kết dùng quỹ độ mờ cho một bóng người thứ ba đặt sâu giữa hai góc nghiêng sắc nét. Chuyển cảnh của tập vẫn là cắt thẳng ở mọi chỗ phân giải được, kèm hai ngoại lệ trung thực bỏ ngỏ do giới hạn công cụ chứ không do phim: khả năng có cú hòa hình dưới 10 giây ở mối nối mở đầu, và lối ra của cú quay cuối. Bảng thống kê sau bốn tập: một cú mờ đen (tập 1), 0 hòa hình, và mọi độ mềm được báo cáo khác tới giờ đều giải quyết thành trạng thái lấy nét, lỗi nguồn phát hoặc câu hỏi mở.",
+        "story_line_source": "tổng hợp (synthesis)",
+        "coverage_status": "đầy đủ (complete)",
         "punchlines": [
           {
             "scene_id": "ctlt-ep04-0011-confessional-no-dissolve",
             "timestamp_start": "0:00:06",
-            "beat": ""
+            "beat": "Phép thử đầu tiên cho bảng thống kê hóa ra chỉ là một trạng thái lấy nét."
           },
           {
             "scene_id": "ctlt-ep04-0218-banff-aerial",
             "timestamp_start": "0:02:11",
-            "beat": ""
+            "beat": "Banff xuất hiện từ trên không; không gian là thứ được hưởng chuyển động."
           },
           {
             "scene_id": "ctlt-ep04-0740-filter-closeup-return",
             "timestamp_start": "0:07:09",
-            "beat": ""
+            "beat": "Một lời từ chối, đặt trong góc máy mà tập phim liên tục quay lại."
           },
           {
             "scene_id": "ctlt-ep04-1127-high-five",
             "timestamp_start": "0:11:27",
-            "beat": ""
+            "beat": "Cú chạm duy nhất của tập phim là một cử chỉ công việc."
           },
           {
             "scene_id": "ctlt-ep04-2042-night-conversation",
             "timestamp_start": "0:20:42",
-            "beat": ""
+            "beat": "Năm phút cắt luân phiên, không phải cú giữ hình chín phút."
           },
           {
             "scene_id": "ctlt-ep04-2635-control-room",
             "timestamp_start": "0:26:35",
-            "beat": ""
+            "beat": "Lắng nghe như một công việc: chiếc bàn, tai nghe và cả bức tường hình ảnh của cô."
           },
           {
             "scene_id": "ctlt-ep04-4104-banff-walk-jiseon",
             "timestamp_start": "0:41:04",
-            "beat": ""
+            "beat": "Chuyến đi bộ kiểu bưu thiếp, nhưng đi cùng người phụ nữ khác."
           },
           {
             "scene_id": "ctlt-ep04-4555-street-argument",
             "timestamp_start": "0:45:55",
-            "beat": ""
+            "beat": "Lời thú nhận việc lọc lời dịch, trong nhịp cắt luân phiên khóa tĩnh."
           },
           {
             "scene_id": "ctlt-ep04-5059-insert-not-observed",
             "timestamp_start": "0:50:41",
-            "beat": ""
+            "beat": "Một ghi nhận vắng mặt, giới hạn theo khung giờ và nhịp lấy mẫu."
           },
           {
             "scene_id": "ctlt-ep04-5640-badlands-split",
             "timestamp_start": "0:56:40",
-            "beat": ""
+            "beat": "Một mặt phẳng bước đi; mặt phẳng còn lại giữ nguyên sắc nét."
           },
           {
             "scene_id": "ctlt-ep04-6124-hiro-room-focus",
             "timestamp_start": "1:01:24",
-            "beat": ""
+            "beat": "Tiêu điểm được điều hướng giữa ba người trong cùng một căn phòng."
           },
           {
             "scene_id": "ctlt-ep04-6410-final-shot-depth",
             "timestamp_start": "1:04:10",
-            "beat": ""
+            "beat": "Hai góc nghiêng sắc nét; tri giác của cô, nhòe mờ, đứng giữa họ."
           }
         ],
         "notes_beats": [
