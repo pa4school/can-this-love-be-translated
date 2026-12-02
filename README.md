@@ -13,7 +13,7 @@ A hand-drawn, deconstructed-industrial study site: camera movements, episodes wi
 - `data/scenes.json` — 191 scene records from the study notes (timestamp, beat, setup, camera move, transition)
 - `data/stills.json` — 159 still records (158 real stills + contact sheet) in `assets/real-stills/`, with provenance
 - `data/places.json` — 35 places (17 story/map places + 18 foundation filming locations)
-- `data/foundation.json` — production dossier, reception data, data gaps, aurora lake conflict, Hong sisters profile, 18 filming locations
+- `data/foundation.json` — production dossier, reception data, data gaps, aurora lake (resolved to Upper Kananaskis Lake), Hong sisters profile, 18 filming locations
 - `data/images.json` — written record of every generated image: prompt, style, colors, usage, caveats
 - `assets/illustrations/`, `assets/colorful/`, `assets/sheets/`, `assets/maps/` — generated art, stickers, character/scene sheets, cute Seoul and Myeongdong maps
 - `assets/real-stills/` — real frames from the show, curated from the private study notes in `phuanh004/film-craft-lab` (`camera-movement/notes/can-this-love-be-translated/stills/`), used here for study

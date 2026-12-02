@@ -8,7 +8,7 @@
       "assets/maps/media-generation-cute-canada-map-v2-0-abec77ac-5812-4bc6-a303-e1f2963ca718.webp",
       "assets/maps/media-generation-cute-italy-map-0-91930fe0-e868-4f57-8438-6f3f4d91cc8c.webp"
     ],
-    "note": "Places are organized by the number on the cute Seoul map, then by the Myeongdong walk stops. Real places are real places named in notes.md / scene JSONs. Fictional places are illustrative and have no real address. The 'scenes' field now holds real scene_ids from data/scenes.json (or [] where no real scene names the place). New places have coordinates null; the Seoul centre approximate from the earlier geocoding is kept only on the original Seoul places, marked city-level. 18 foundation filming locations added 2026-12-01 from foundation/locations/can-this-love-be-translated.locations.json (coords null throughout in the source; no pin guessed). They are real filming locations, kept distinct from the in-story Seoul places and the fictional cute-map places. Three more cute maps added 2026-12-01 (v13): Japan (Kamakura/Enoshima/Tokyo), Canada (Calgary/Canmore/Banff, aurora candidates A+B both flagged unresolved), Italy (Civita/Montalcino/Siena & Florence/Rome). All five maps are schematic, not to scale; positions are illustrative, coordinates null throughout.",
+    "note": "Places are organized by the number on the cute Seoul map, then by the Myeongdong walk stops. Real places are real places named in notes.md / scene JSONs. Fictional places are illustrative and have no real address. The 'scenes' field now holds real scene_ids from data/scenes.json (or [] where no real scene names the place). New places have coordinates null; the Seoul centre approximate from the earlier geocoding is kept only on the original Seoul places, marked city-level. 18 foundation filming locations added 2026-12-01 from foundation/locations/can-this-love-be-translated.locations.json (coords null throughout in the source; no pin guessed). They are real filming locations, kept distinct from the in-story Seoul places and the fictional cute-map places. Three more cute maps added 2026-12-01 (v13): Japan (Kamakura/Enoshima/Tokyo), Canada (Calgary/Canmore/Banff, aurora resolved to Upper Kananaskis Lake, marker 7; Lake Louise, marker 8, is a separate filmed location, not the aurora site), Italy (Civita/Montalcino/Siena & Florence/Rome). All five maps are schematic, not to scale; positions are illustrative, coordinates null throughout.",
     "seoul_centre_approx": {
       "lat": 37.55886,
       "lon": 126.99989,
@@ -741,8 +741,8 @@
     },
     {
       "coordinates": null,
-      "description": "Placed as the aurora scene's location by JoongAng Ilbo and the Calgary Herald; Go Youn-jung is quoted saying the cast saw a real aurora the night they filmed in Kananaskis. CONFLICTS with the Korea Times' Lake Louise claim — recorded unresolved. [Status: unverified in the dossier.] [Aurora location conflict — recorded unresolved.] Source: JoongAng Ilbo, 2026-02-20.",
-      "en_name": "Upper Kananaskis Lake — aurora scene (candidate A)",
+      "description": "Placed as the aurora scene's location by JoongAng Ilbo and the Calgary Herald; Go Youn-jung is quoted saying the cast saw a real aurora the night they filmed in Kananaskis. Resolved to Upper Kananaskis Lake: JoongAng Ilbo, Calgary Herald, Wikipedia, 4filming, kwaveinsider and vntravellive place the aurora here, against the Korea Times (2026-01-30) for Lake Louise — and the remaining Lake Louise claims look like fan/travel roundups conflating on-screen setting with filming location, so the Korea Times claim is recorded as superseded, not erased. Honest limit: Wikipedia and 4filming may be derivative of the same JoongAng/Herald reporting rather than fully independent corroboration — a strengthened case and a clear lean, not definitive proof; no primary source (production listing, Alberta guide, or BTS) confirms it yet. Source: JoongAng Ilbo, 2026-02-20.",
+      "en_name": "Upper Kananaskis Lake — aurora scene",
       "id": "f-upper-kananaskis-lake",
       "images": [],
       "ko_name": null,
@@ -754,9 +754,9 @@
       "real": true,
       "foundation": true,
       "kind": "filming-location",
-      "status": "unverified",
+      "status": "open",
       "map_global": "https://www.google.com/maps/search/?api=1&query=Upper%20Kananaskis%20Lake",
-      "conflict": true,
+      "conflict": false,
       "spoiler": true,
       "refs": [
         "Canada block — aurora turning point"
@@ -772,8 +772,8 @@
     },
     {
       "coordinates": null,
-      "description": "Named as the aurora scene's location by the Korea Times locations list, which also relays the real-aurora account. CONFLICTS with JoongAng Ilbo / Calgary Herald (Upper Kananaskis Lake) — recorded unresolved. [Status: unverified in the dossier.] [Aurora location conflict — recorded unresolved.] Source: Korea Times, 2026-01-30.",
-      "en_name": "Lake Louise — aurora scene (candidate B)",
+      "description": "Lake Louise, kept as its own filmed location in the Banff / Lake Louise unit: the town, the Cascade of Time Garden and the pedestrian bridge (Banff unit, filmed 8–9 Oct 2024 — see Banff, marker 5). It is NOT the aurora site: the Korea Times' 2026-01-30 claim that the aurora was filmed here is superseded; the aurora scene is at Upper Kananaskis Lake (marker 7). Source: Korea Times, 2026-01-30.",
+      "en_name": "Lake Louise",
       "id": "f-lake-louise",
       "images": [],
       "ko_name": null,
@@ -785,12 +785,12 @@
       "real": true,
       "foundation": true,
       "kind": "filming-location",
-      "status": "unverified",
+      "status": "open",
       "map_global": "https://www.google.com/maps/search/?api=1&query=Lake%20Louise%20Alberta",
-      "conflict": true,
+      "conflict": false,
       "spoiler": true,
       "refs": [
-        "Canada block — aurora turning point"
+        "Canada block (filmed 8–9 Oct 2024)"
       ],
       "source": {
         "outlet": "Korea Times",

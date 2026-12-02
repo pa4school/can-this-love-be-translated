@@ -727,12 +727,12 @@
       },
       {
         "id": "f-upper-kananaskis-lake",
-        "name": "Upper Kananaskis Lake — aurora scene (candidate A)",
+        "name": "Upper Kananaskis Lake — aurora scene",
         "region": "Kananaskis, Alberta, Canada",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "Placed as the aurora scene's location by JoongAng Ilbo and the Calgary Herald; Go Youn-jung is quoted saying the cast saw a real aurora the night they filmed in Kananaskis. CONFLICTS with the Korea Times' Lake Louise claim — recorded unresolved. [Status: unverified in the dossier.] [Aurora location conflict — recorded unresolved.] Source: JoongAng Ilbo, 2026-02-20.",
+        "description": "Placed as the aurora scene's location by JoongAng Ilbo and the Calgary Herald; Go Youn-jung is quoted saying the cast saw a real aurora the night they filmed in Kananaskis. Resolved to Upper Kananaskis Lake: JoongAng Ilbo, Calgary Herald, Wikipedia, 4filming, kwaveinsider and vntravellive place the aurora here, against the Korea Times (2026-01-30) for Lake Louise — and the remaining Lake Louise claims look like fan/travel roundups conflating on-screen setting with filming location, so the Korea Times claim is recorded as superseded, not erased. Honest limit: Wikipedia and 4filming may be derivative of the same JoongAng/Herald reporting rather than fully independent corroboration — a strengthened case and a clear lean, not definitive proof; no primary source (production listing, Alberta guide, or BTS) confirms it yet. Source: JoongAng Ilbo, 2026-02-20.",
         "episodes": [],
         "scene_ids": [],
         "coordinates": null,
@@ -740,19 +740,19 @@
         "marker": 7,
         "marker_color": null,
         "icon": "pin",
-        "status": "unverified",
+        "status": "open",
         "map_global": "https://www.google.com/maps/search/?api=1&query=Upper%20Kananaskis%20Lake",
-        "conflict": true,
+        "conflict": false,
         "spoiler": true
       },
       {
         "id": "f-lake-louise",
-        "name": "Lake Louise — aurora scene (candidate B)",
+        "name": "Lake Louise",
         "region": "Banff National Park, Alberta, Canada",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "Named as the aurora scene's location by the Korea Times locations list, which also relays the real-aurora account. CONFLICTS with JoongAng Ilbo / Calgary Herald (Upper Kananaskis Lake) — recorded unresolved. [Status: unverified in the dossier.] [Aurora location conflict — recorded unresolved.] Source: Korea Times, 2026-01-30.",
+        "description": "Lake Louise, kept as its own filmed location in the Banff / Lake Louise unit: the town, the Cascade of Time Garden and the pedestrian bridge (Banff unit, filmed 8–9 Oct 2024 — see Banff, marker 5). It is NOT the aurora site: the Korea Times' 2026-01-30 claim that the aurora was filmed here is superseded; the aurora scene is at Upper Kananaskis Lake (marker 7). Source: Korea Times, 2026-01-30.",
         "episodes": [],
         "scene_ids": [],
         "coordinates": null,
@@ -760,9 +760,9 @@
         "marker": 8,
         "marker_color": null,
         "icon": "pin",
-        "status": "unverified",
+        "status": "open",
         "map_global": "https://www.google.com/maps/search/?api=1&query=Lake%20Louise%20Alberta",
-        "conflict": true,
+        "conflict": false,
         "spoiler": true
       },
       {
@@ -6115,7 +6115,7 @@
         "No official per-episode runtime list exists in tier sources; runtimes are lane-verified episode by episode.",
         "Production design credit not found anywhere checked.",
         "Cinematography and editing credits rest on the series' own credits; no tier-press citation retrieved.",
-        "Aurora scene location: Upper Kananaskis Lake vs Lake Louise — tier sources conflict; unresolved.",
+        "Aurora scene location: resolved to Upper Kananaskis Lake (see the aurora note); the Korea Times' Lake Louise claim is superseded. No primary source confirms it yet.",
         "Japan unit dates, Italy locations beyond Tuscany/Civita (Perugia, Rome), and Korea domestic location lists rest on non-tier location guides only.",
         "The 2019–2023 dormancy detail (intermediate working title, the planned China shoot) rests on non-tier summaries; the 2019 tvN attachment and the COVID halt are directly sourced.",
         "No tier source states a production budget, or the title's official subtitle/dub language provision.",
@@ -6123,11 +6123,11 @@
       ]
     },
     "aurora": {
-      "title": "Aurora lake — conflict, unresolved",
-      "note": "JoongAng Ilbo and the Calgary Herald place the aurora scene at Upper Kananaskis Lake; the Korea Times locations list says Lake Louise. Both are tier-level and mutually inconsistent; the locations file carries both entries, flagged. (JoongAng Ilbo, 2026-02-20; Calgary Herald, 2026-01-29; Korea Times, 2026-01-30)",
-      "candidate_a": "Upper Kananaskis Lake (JoongAng Ilbo, 2026-02-20; Calgary Herald, 2026-01-29)",
-      "candidate_b": "Lake Louise (Korea Times, 2026-01-30)",
-      "status": "unresolved"
+      "title": "Aurora lake — resolved: Upper Kananaskis Lake",
+      "note": "Resolved to Upper Kananaskis Lake. JoongAng Ilbo and the Calgary Herald place the aurora scene there; the Korea Times locations list said Lake Louise. Tally: JoongAng Ilbo, Calgary Herald, Wikipedia, 4filming, kwaveinsider and vntravellive for Upper Kananaskis Lake vs the Korea Times for Lake Louise; the remaining Lake Louise claims look like fan/travel roundups conflating on-screen setting with filming location, so the Korea Times claim (2026-01-30) is recorded as superseded, not erased. Honest limit: Wikipedia and 4filming may be derivative of the same JoongAng/Herald reporting rather than fully independent corroboration — a strengthened case and a clear lean, not definitive proof; no primary source (production listing, Alberta guide, or BTS) confirms it yet. (JoongAng Ilbo, 2026-02-20; Calgary Herald, 2026-01-29; Korea Times, 2026-01-30)",
+      "candidate_a": "Upper Kananaskis Lake — aurora scene (JoongAng Ilbo, 2026-02-20; Calgary Herald, 2026-01-29)",
+      "candidate_b": "Lake Louise — not the aurora site; the Korea Times claim is superseded (Korea Times, 2026-01-30)",
+      "status": "resolved"
     },
     "people": {
       "title": "People — the writers",
@@ -6161,7 +6161,7 @@
     "locations": {
       "title": "Filming Locations",
       "intro": "18 real filming locations from the foundation locations file. Coordinates are null throughout — no tier source states them, and no pin was guessed. Map links are map searches for the named places.",
-      "conflict_note": "The aurora scene location is disputed between tier sources (Upper Kananaskis Lake vs Lake Louise) and is carried as two flagged candidates, unresolved."
+      "conflict_note": "The aurora scene is resolved to Upper Kananaskis Lake (marker 7). Lake Louise (marker 8) is a separate filmed location, not the aurora site; the Korea Times' Lake Louise claim is recorded as superseded, not erased."
     }
   }
 }

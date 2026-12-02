@@ -727,12 +727,12 @@
       },
       {
         "id": "f-upper-kananaskis-lake",
-        "name": "Hồ Upper Kananaskis: cảnh cực quang (ứng viên A)",
+        "name": "",
         "region": "Kananaskis, Alberta, Canada",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "Được JoongAng Ilbo và Calgary Herald xác định là bối cảnh quay cảnh cực quang; Go Youn-jung kể đoàn phim đã thấy cực quang thật vào đêm quay tại Kananaskis. MÂU THUẪN với thông tin Hồ Louise của Korea Times, ghi nhận là chưa ngã ngũ. [Status: unverified in the dossier.] [Aurora location conflict — recorded unresolved.] Nguồn: JoongAng Ilbo, 2026-02-20.",
+        "description": "",
         "episodes": [],
         "scene_ids": [],
         "coordinates": null,
@@ -740,19 +740,19 @@
         "marker": 7,
         "marker_color": null,
         "icon": "pin",
-        "status": "unverified",
+        "status": "open",
         "map_global": "https://www.google.com/maps/search/?api=1&query=Upper%20Kananaskis%20Lake",
-        "conflict": true,
+        "conflict": false,
         "spoiler": true
       },
       {
         "id": "f-lake-louise",
-        "name": "Hồ Louise: cảnh cực quang (ứng viên B)",
+        "name": "",
         "region": "Vườn Quốc gia Banff, Alberta, Canada",
         "real": true,
         "foundation": true,
         "kind": "filming-location",
-        "description": "Được danh sách địa điểm của Korea Times nêu là nơi quay cảnh cực quang và cũng nhắc lại chuyện thấy cực quang thật. MÂU THUẪN với JoongAng Ilbo / Calgary Herald (Hồ Upper Kananaskis), ghi nhận là chưa ngã ngũ. [Status: unverified in the dossier.] [Aurora location conflict — recorded unresolved.] Nguồn: Korea Times, 2026-01-30.",
+        "description": "",
         "episodes": [],
         "scene_ids": [],
         "coordinates": null,
@@ -760,9 +760,9 @@
         "marker": 8,
         "marker_color": null,
         "icon": "pin",
-        "status": "unverified",
+        "status": "open",
         "map_global": "https://www.google.com/maps/search/?api=1&query=Lake%20Louise%20Alberta",
-        "conflict": true,
+        "conflict": false,
         "spoiler": true
       },
       {
@@ -6115,7 +6115,7 @@
         "Không có bảng thời lượng từng tập chính thức từ nguồn chính thống; thời lượng được kiểm chứng từng tập theo luồng nghiên cứu.",
         "Chưa tìm thấy ghi nhận vị trí thiết kế mỹ thuật ở các nguồn đã kiểm tra.",
         "Thông tin quay phim và dựng phim lấy từ credit của chính loạt phim; chưa tìm thấy bài báo chính thống trích dẫn.",
-        "Địa điểm quay cảnh cực quang: Hồ Upper Kananaskis hay Hồ Louise, các nguồn chính thống mâu thuẫn nhau và chưa ngã ngũ.",
+        "",
         "Ngày quay của tổ Nhật Bản, các điểm tại Ý ngoài Tuscany/Civita (Perugia, Rome) và danh sách điểm quay nội địa Hàn Quốc chỉ dựa vào cẩm nang ngoài nhóm chính thống.",
         "Chi tiết giai đoạn tạm dừng 2019–2023 (tên dự kiến trung gian, kế hoạch quay ở Trung Quốc) chỉ từ nguồn tóm tắt thứ cấp; việc gắn với tvN năm 2019 và hoãn do COVID có nguồn trực tiếp.",
         "Không có nguồn chính thống nào công bố kinh phí sản xuất hay danh sách ngôn ngữ phụ đề/lồng tiếng chính thức.",
@@ -6123,11 +6123,11 @@
       ]
     },
     "aurora": {
-      "title": "Hồ cực quang: mâu thuẫn chưa ngã ngũ",
-      "note": "JoongAng Ilbo và Calgary Herald đặt cảnh cực quang tại Hồ Upper Kananaskis; danh sách của Korea Times lại ghi Hồ Louise. Cả hai đều thuộc nguồn uy tín nhưng mâu thuẫn nhau; tệp địa điểm giữ cả hai ứng viên kèm gắn cờ. (JoongAng Ilbo, 2026-02-20; Calgary Herald, 2026-01-29; Korea Times, 2026-01-30)",
-      "candidate_a": "Hồ Upper Kananaskis (JoongAng Ilbo, 2026-02-20; Calgary Herald, 2026-01-29)",
-      "candidate_b": "Hồ Louise (Korea Times, 2026-01-30)",
-      "status": "unresolved"
+      "title": "",
+      "note": "",
+      "candidate_a": "",
+      "candidate_b": "",
+      "status": "resolved"
     },
     "people": {
       "title": "Nhân vật hậu trường: hai biên kịch",
@@ -6161,7 +6161,7 @@
     "locations": {
       "title": "Bối cảnh quay",
       "intro": "18 bối cảnh quay thật trích từ tệp địa điểm hồ sơ nền. Tọa độ đều để trống (null) vì không có nguồn chính thống nào cung cấp và dự án không tự đoán ghim. Liên kết bản đồ là tìm kiếm theo tên địa điểm.",
-      "conflict_note": "Địa điểm quay cảnh cực quang đang có mâu thuẫn giữa các nguồn chính thống (Hồ Upper Kananaskis vs. Hồ Louise) và được giữ nguyên cả hai ứng viên kèm gắn cờ chưa ngã ngũ."
+      "conflict_note": ""
     }
   }
 }
