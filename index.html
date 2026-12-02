@@ -119,10 +119,14 @@ img{max-width:100%;display:block}
 .topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb, var(--paper) 97%, transparent);backdrop-filter:blur(10px);border-bottom:2.5px solid var(--ink)}
 .topbar-in{display:flex;align-items:center;gap:10px 12px;flex-wrap:wrap;padding-block:10px}
 .brand{font-family:var(--font-mono);font-size:.76rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap;flex:0 0 auto}
-.brand strong{color:var(--ink);background:var(--sunny-soft);border:2px solid var(--ink);border-radius:var(--wob3);padding:2px 8px;box-shadow:var(--hard-sm)}
+.brand strong{color:var(--ink);background:var(--sunny-soft);border:2px solid var(--ink);border-radius:var(--wob3);padding:2px 8px;box-shadow:var(--hard-sm);display:inline-block}
+.brand a{color:inherit;text-decoration:none}
+.brand a:hover strong{transform:translate(-1px,-1px)}
 nav.mainnav{order:3;flex:0 0 100%;width:100%;display:flex;gap:4px 6px;flex-wrap:wrap;justify-content:flex-start}
 nav.mainnav a{color:var(--ink);text-decoration:none;font-family:var(--font-hand);font-size:.96rem;padding:4px 10px;border:2px solid transparent;border-radius:var(--wob3);white-space:nowrap}
 nav.mainnav a:hover{border-color:var(--ink);background:var(--card);box-shadow:var(--hard-sm)}
+nav.mainnav a.active{border-color:var(--ink);background:var(--klein);color:#fff;box-shadow:var(--hard-sm)}
+@media (prefers-color-scheme: dark){ nav.mainnav a.active{color:#10142a} }
 .langtoggle{margin-left:auto;display:flex;flex:0 0 auto;background:var(--card);border:2.5px solid var(--ink);border-radius:var(--wob3);padding:3px;gap:3px;box-shadow:var(--hard-sm)}
 .langtoggle button{border:0;background:transparent;border-radius:var(--wob3);padding:5px 14px;font-family:var(--font-hand);font-size:.95rem;cursor:pointer;color:var(--ink-2);min-height:36px}
 .langtoggle button[aria-pressed="true"]{background:var(--klein);color:#fff}
@@ -324,7 +328,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
 </head>
 <body>
 <header class="topbar"><div class="wrap topbar-in">
-  <div class="brand"><strong>Film Craft Lab</strong> · <span data-chrome="brandUnit">Camera Movement · Unit C-01</span></div>
+  <div class="brand"><a href="#/" id="brand-home"><strong>Film Craft Lab</strong></a> · <span data-chrome="brandUnit">Camera Movement · Unit C-01</span></div>
   <nav class="mainnav" aria-label="Sections">
     <a href="#overview" data-i18n="nav.overview">Overview</a>
     <a href="#foundation" data-ui="navFoundation">Foundation</a>
@@ -1494,16 +1498,29 @@ function simplePage(kind, id){
   return '';
 }
 
+function setActiveNav(id, isDetail){
+  const target = id ? '#' + (id === 'characters' ? 'cast' : id.replace(/^#/, '')) : '';
+  document.querySelectorAll('nav.mainnav a').forEach(function(a){
+    const match = target && a.getAttribute('href') === target;
+    a.classList.toggle('active', !!match);
+    if (match) a.setAttribute('aria-current', isDetail ? 'page' : 'location');
+    else a.removeAttribute('aria-current');
+  });
+}
+
 function showHome(){
   DOM.homeMain.classList.remove('hidden');
   DOM.detailMain.classList.add('hidden');
   if (homeDirty) { homeDirty = false; renderHome(); }
+  const h = (location.hash || '').replace(/^#\/?/, '');
+  setActiveNav(h || '', false);
 }
 function showDetail(html, backHash){
   DOM.homeMain.classList.add('hidden');
   DOM.detailMain.classList.remove('hidden');
   DOM.detailContent.innerHTML = html;
   DOM.detailBack.setAttribute('href', backHash || '#/');
+  setActiveNav((backHash || '').replace(/^#\/?/, ''), true);
   window.scrollTo({top:0});
 }
 
@@ -1603,7 +1620,19 @@ function bindEvents(){
     e.preventDefault();
     window.scrollTo({top:0, behavior:'smooth'});
   });
+  document.getElementById('brand-home').addEventListener('click', function(){
+    if (!location.hash || location.hash === '#/' || location.hash === '#') window.scrollTo({top:0, behavior:'smooth'});
+  });
   window.addEventListener('hashchange', route);
+  if ('IntersectionObserver' in window) {
+    const navObs = new IntersectionObserver(function(entries){
+      if (DOM.homeMain.classList.contains('hidden')) return;
+      entries.forEach(function(en){
+        if (en.isIntersecting) setActiveNav(en.target.id, false);
+      });
+    }, { rootMargin: '-25% 0px -65% 0px', threshold: 0 });
+    document.querySelectorAll('#home-main > section[id]').forEach(function(sec){ navObs.observe(sec); });
+  }
 }
 
 async function init(){
