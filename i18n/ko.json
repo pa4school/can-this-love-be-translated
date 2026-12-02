@@ -1,0 +1,6167 @@
+{
+  "_meta": {
+    "locale": "",
+    "note": "",
+    "source": "",
+    "status": ""
+  },
+  "footer": {
+    "source": "",
+    "text": ""
+  },
+  "glossary": {
+    "intro": "",
+    "terms": [
+      {
+        "context": "",
+        "en": "",
+        "id": "interpreter",
+        "risk": "",
+        "viDecision": ""
+      },
+      {
+        "context": "",
+        "en": "",
+        "id": "translator",
+        "risk": "",
+        "viDecision": ""
+      },
+      {
+        "context": "",
+        "en": "",
+        "id": "honorific",
+        "risk": "",
+        "viDecision": ""
+      },
+      {
+        "context": "",
+        "en": "",
+        "id": "confession",
+        "risk": "",
+        "viDecision": ""
+      },
+      {
+        "context": "",
+        "en": "",
+        "id": "lost-in-translation",
+        "risk": "",
+        "viDecision": ""
+      },
+      {
+        "context": "",
+        "en": "",
+        "id": "dolly-vs-zoom",
+        "risk": "",
+        "viDecision": ""
+      }
+    ],
+    "title": ""
+  },
+  "hero": {
+    "kicker": "",
+    "lede": "",
+    "subtitle": "",
+    "title": "이 사랑 통역 되나요?"
+  },
+  "meta": {
+    "description": "",
+    "title": "이 사랑 통역 되나요? — 카메라 움직임 연구 노트"
+  },
+  "movement": {
+    "intro": "",
+    "title": "",
+    "types": [
+      {
+        "id": "static",
+        "group": "locked",
+        "title": "",
+        "what": "",
+        "why": "",
+        "example": ""
+      },
+      {
+        "id": "dolly",
+        "group": "moving",
+        "title": "",
+        "what": "",
+        "why": "",
+        "example": ""
+      },
+      {
+        "id": "tracking",
+        "group": "moving",
+        "title": "",
+        "what": "",
+        "why": "",
+        "example": ""
+      },
+      {
+        "id": "aerial",
+        "group": "moving",
+        "title": "",
+        "what": "",
+        "why": "",
+        "example": ""
+      }
+    ]
+  },
+  "nav": {
+    "glossary": "",
+    "languageLabel": "",
+    "movement": "",
+    "notes": "",
+    "overview": "",
+    "shots": "",
+    "places": "",
+    "maps": "",
+    "scenes": "",
+    "episodes": "",
+    "stills": "",
+    "foundation": ""
+  },
+  "notes": {
+    "intro": "",
+    "items": [
+      "",
+      "",
+      ""
+    ],
+    "title": ""
+  },
+  "overview": {
+    "body": "",
+    "cards": [
+      {
+        "body": "",
+        "id": "premise",
+        "title": ""
+      },
+      {
+        "body": "",
+        "id": "movement-thesis",
+        "title": ""
+      },
+      {
+        "body": "",
+        "id": "watch-for",
+        "title": ""
+      }
+    ],
+    "title": ""
+  },
+  "shots": {
+    "intro": "",
+    "items": [
+      {
+        "id": "shot-01",
+        "title": "",
+        "scene": "",
+        "movement": "",
+        "reading": ""
+      },
+      {
+        "id": "shot-02",
+        "title": "",
+        "scene": "",
+        "movement": "",
+        "reading": ""
+      },
+      {
+        "id": "shot-03",
+        "title": "",
+        "scene": "",
+        "movement": "",
+        "reading": ""
+      }
+    ],
+    "title": ""
+  },
+  "ui": {
+    "backToTop": "",
+    "en": "",
+    "language": "",
+    "missing": "",
+    "placeholderNote": "",
+    "sourceLabel": "",
+    "sourceValue": "",
+    "vi": "",
+    "seeMore": "",
+    "seeLess": "",
+    "backToList": "",
+    "episodeDetail": "",
+    "placeDetail": "",
+    "sceneDetail": "",
+    "interactiveMap": "",
+    "filterByEpisode": "",
+    "allEpisodes": "",
+    "clickMarker": "",
+    "incompleteNote": "",
+    "storyLine": "",
+    "punchline": "",
+    "realStill": "",
+    "schematicNote": "",
+    "coverage": "",
+    "scenesCount": "",
+    "stillsCount": "",
+    "foundationDetail": "",
+    "featuredStills": "",
+    "allStills": "",
+    "noSceneStill": "",
+    "formatNote": ""
+  },
+  "places": {
+    "title": "",
+    "intro": "",
+    "coordinate_note": "",
+    "items": [
+      {
+        "id": "n-seoul-tower",
+        "name": "",
+        "region": "",
+        "real": true,
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "N서울타워",
+        "marker": 1,
+        "marker_color": "",
+        "icon": ""
+      },
+      {
+        "id": "myeongdong",
+        "name": "",
+        "region": "",
+        "real": true,
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "명동",
+        "marker": 2,
+        "marker_color": "",
+        "icon": ""
+      },
+      {
+        "id": "cozy-cafe",
+        "name": "",
+        "region": "",
+        "real": false,
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "marker": 3,
+        "marker_color": "",
+        "icon": ""
+      },
+      {
+        "id": "rainy-neon-street",
+        "name": "",
+        "region": "",
+        "real": false,
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "marker": 4,
+        "marker_color": "",
+        "icon": ""
+      },
+      {
+        "id": "bakery",
+        "name": "",
+        "region": "",
+        "real": false,
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "marker": 2,
+        "marker_color": "",
+        "icon": ""
+      },
+      {
+        "id": "flower-shop",
+        "name": "",
+        "region": "",
+        "real": false,
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "marker": 3,
+        "marker_color": "",
+        "icon": ""
+      },
+      {
+        "id": "convenience-store",
+        "name": "",
+        "region": "",
+        "real": false,
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "marker": 4,
+        "marker_color": "",
+        "icon": ""
+      },
+      {
+        "id": "civita-di-bagnoregio",
+        "name": "",
+        "region": "",
+        "real": true,
+        "description": "",
+        "episodes": [
+          1
+        ],
+        "scene_ids": [
+          "",
+          ""
+        ],
+        "coordinates": null,
+        "region_group": "",
+        "label": ""
+      },
+      {
+        "id": "tokyo",
+        "name": "",
+        "region": "",
+        "real": true,
+        "description": "",
+        "episodes": [
+          1
+        ],
+        "scene_ids": [
+          ""
+        ],
+        "coordinates": null,
+        "region_group": "",
+        "label": ""
+      },
+      {
+        "id": "seoul",
+        "name": "",
+        "region": "",
+        "real": true,
+        "description": "",
+        "episodes": [
+          3
+        ],
+        "scene_ids": [
+          "",
+          ""
+        ],
+        "coordinates": null,
+        "region_group": "",
+        "label": ""
+      },
+      {
+        "id": "palace-wall-seoul",
+        "name": "",
+        "region": "",
+        "real": true,
+        "description": "",
+        "episodes": [
+          3
+        ],
+        "scene_ids": [
+          ""
+        ],
+        "coordinates": null,
+        "region_group": "",
+        "label": ""
+      },
+      {
+        "id": "banff",
+        "name": "",
+        "region": "",
+        "real": true,
+        "description": "",
+        "episodes": [
+          4
+        ],
+        "scene_ids": [
+          "",
+          "",
+          ""
+        ],
+        "coordinates": null,
+        "region_group": "",
+        "label": ""
+      },
+      {
+        "id": "calgary",
+        "name": "",
+        "region": "",
+        "real": true,
+        "description": "",
+        "episodes": [
+          5,
+          6
+        ],
+        "scene_ids": [
+          "",
+          ""
+        ],
+        "coordinates": null,
+        "region_group": "",
+        "label": ""
+      },
+      {
+        "id": "canmore",
+        "name": "",
+        "region": "",
+        "real": true,
+        "description": "",
+        "episodes": [
+          12
+        ],
+        "scene_ids": [
+          ""
+        ],
+        "coordinates": null,
+        "region_group": "",
+        "label": ""
+      },
+      {
+        "id": "siena",
+        "name": "",
+        "region": "",
+        "real": true,
+        "description": "",
+        "episodes": [
+          8
+        ],
+        "scene_ids": [
+          "",
+          ""
+        ],
+        "coordinates": null,
+        "region_group": "",
+        "label": ""
+      },
+      {
+        "id": "rome",
+        "name": "",
+        "region": "",
+        "real": true,
+        "description": "",
+        "episodes": [
+          9
+        ],
+        "scene_ids": [
+          ""
+        ],
+        "coordinates": null,
+        "region_group": "",
+        "label": "",
+        "marker": 4
+      },
+      {
+        "id": "han-river",
+        "name": "",
+        "region": "",
+        "real": true,
+        "description": "",
+        "episodes": [
+          8
+        ],
+        "scene_ids": [
+          ""
+        ],
+        "coordinates": null,
+        "region_group": "",
+        "label": ""
+      },
+      {
+        "id": "f-enoshima",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [
+          1
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "江の島・片瀬漁港",
+        "marker": 1,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Katase%20Port%20Enoshima%20Fujisawa",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-kamakura",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [
+          1
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "御霊神社・極楽寺",
+        "marker": 2,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Goryo%20Shrine%20Kamakura",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-tokyo-opera-city-galleria",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [
+          1
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "東京オペラシティ",
+        "marker": 3,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Opera%20City",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-civita-di-bagnoregio",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [
+          1
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": 1,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Civita%20di%20Bagnoregio",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-montalcino-fortress-fortezza-di-montalcino",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [
+          1
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "Fortezza di Montalcino",
+        "marker": 2,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Fortezza%20di%20Montalcino",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-siena-and-florence-tuscany-unit",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": 3,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Siena%20Italy",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-lougheed-house",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": 1,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Lougheed%20House%20Calgary",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-heritage-park-historical-village",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": 2,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Heritage%20Park%20Calgary",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-rotary-park-mt-pleasant-viewpoint-crescent-heights",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": 3,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Rotary%20Park%20Crescent%20Heights%20Calgary",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-quarry-lake-canmore",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": 4,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Quarry%20Lake%20Canmore",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-banff",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": 5,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Cascade%20of%20Time%20Garden%20Banff",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-horseshoe-canyon-drumheller-badlands",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": 6,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Horseshoe%20Canyon%20Drumheller",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-upper-kananaskis-lake",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": 7,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Upper%20Kananaskis%20Lake",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-lake-louise",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": null,
+        "marker": 8,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Lake%20Louise%20Alberta",
+        "conflict": false,
+        "spoiler": true
+      },
+      {
+        "id": "f-lotte-world-aquarium",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [
+          12
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "롯데월드 아쿠아리움",
+        "marker": null,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Lotte%20World%20Aquarium%20Seoul",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-88-grilled-fish-88",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [
+          12
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "88생선구이",
+        "marker": null,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=88%EC%83%9D%EC%84%A0%EA%B5%AC%EC%9D%B4",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-aloha-boxing-gym",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [
+          12
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "알로하복싱짐",
+        "marker": null,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=Aloha%20Boxing%20Gym%20Korea",
+        "conflict": false,
+        "spoiler": false
+      },
+      {
+        "id": "f-the-dark-sky-observatory-finale",
+        "name": "",
+        "region": "",
+        "real": true,
+        "foundation": true,
+        "kind": "",
+        "description": "",
+        "episodes": [
+          12
+        ],
+        "scene_ids": [],
+        "coordinates": null,
+        "ko_name": "천문대",
+        "marker": null,
+        "marker_color": null,
+        "icon": "",
+        "status": "",
+        "map_global": "https://www.google.com/maps/search/?api=1&query=dark%20sky%20observatory%20Korea",
+        "conflict": false,
+        "spoiler": false
+      }
+    ],
+    "walks": [
+      {
+        "id": "myeongdong-walk",
+        "name": "",
+        "description": "",
+        "stops": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  "scenes": {
+    "title": "",
+    "intro": "",
+    "source_note": "",
+    "items": [
+      {
+        "id": "ctlt-ep01-0053-civita-aerial-drift",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep01-0826-tokyo-card-cut",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep01-1310-train-interior-locked",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep01-1650-counter-twoshot-locked",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep01-2717-threeway-between",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep01-3039-focus-by-cut",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep01-3145-embrace-shielding",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep01-3653-listening-ots-hold",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep01-4215-bench-wide-brief",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep01-4537-barrier-band",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep01-5201-fall-coverage",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep01-5351-fade-to-black",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep01-5428-gurney-pov-roll",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep01-5648-red-glass-and-final",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep01-5718-credits-static-cards",
+        "episode": 1,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-0111-taxi-profile-hold",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-0118-glass-flash",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-0330-title-card",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-0537-alley-stare",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-0845-dressing-room-correction",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-1406-study-ladder-empty",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-1505-bar-overlay-take",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-2038-listening-reciprocal",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-2538-interview-absence",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-3309-lean-in-locked",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-3405-her-held-closeup",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-3514-reaching-hand",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-3716-ward-frame",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-3819-car-ride-locked",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-3854-dream-inserts-hard-cuts",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-4606-night-street-holds",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-4940-glass-table-shared",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-10026-falling-dream",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-6153-standoff",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-6203-corridor-unverified",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep02-6311-final-profile",
+        "episode": 2,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep03-0028-car-mirror",
+        "episode": 3,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep03-0504-checkerboard-hold",
+        "episode": 3,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep03-0810-confession-coverage",
+        "episode": 3,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep03-1146-vending-return",
+        "episode": 3,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep03-1646-look-back-alternation",
+        "episode": 3,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep03-2644-between-returns",
+        "episode": 3,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep03-3004-viewfinder",
+        "episode": 3,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep03-3313-verdict-alternation",
+        "episode": 3,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep03-3351-terrace-coverage",
+        "episode": 3,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep03-4040-elevator-collapse",
+        "episode": 3,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep03-4303-younghwan-study",
+        "episode": 3,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep03-4813-palace-wall-track",
+        "episode": 3,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep03-5257-ending-aurora",
+        "episode": 3,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep04-0011-confessional-no-dissolve",
+        "episode": 4,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep04-0218-banff-aerial",
+        "episode": 4,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep04-0740-filter-closeup-return",
+        "episode": 4,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep04-1127-high-five",
+        "episode": 4,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep04-2042-night-conversation",
+        "episode": 4,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep04-2635-control-room",
+        "episode": 4,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep04-4104-banff-walk-jiseon",
+        "episode": 4,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep04-4555-street-argument",
+        "episode": 4,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep04-5059-insert-not-observed",
+        "episode": 4,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep04-5640-badlands-split",
+        "episode": 4,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep04-6124-hiro-room-focus",
+        "episode": 4,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep04-6410-final-shot-depth",
+        "episode": 4,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-0159-split-screen",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-0340-park-walk-track",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-0526-park-focus-reversed",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-0541-clover-macro",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-0715-lobby-medium",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-1838-sleeping-beat",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-2055-diner-coverage",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-2448-approach-and-split",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-3123-calgary-street",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-4334-listening-hold",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-4515-reflection-insert",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-4706-convoy-wides",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-5307-papago-ecu",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-5531-aurora-locked",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-5743-sleeping-return",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-5827-lake-wide-returns",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-5938-double-exposure",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep05-6025-final-shot-cut-to-black",
+        "episode": 5,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-0044-opening-rhyme",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-1619-walks-locked",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-1904-nose-touch",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-2013-pub-contact",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-2457-listening-closeup",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-3052-bedroom-alone",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-3505-car-closeups",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-4109-airport-seat",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-4609-theatre",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-4725-runback-unverified",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-4824-crosswalk-farewell",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-5647-driving-closeup",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-5944-concert",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-0119-final-shot-movy",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep06-6347-final-shot-flystream",
+        "episode": 6,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep07-0046-pub-steadying",
+        "episode": 7,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep07-0131-vigil-wide",
+        "episode": 7,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep07-0651-head-back",
+        "episode": 7,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep07-1109-concert-substitution",
+        "episode": 7,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep07-2506-kitchen-ots",
+        "episode": 7,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep07-3201-stairs-descent",
+        "episode": 7,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep07-3653-book",
+        "episode": 7,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep07-4725-gift-wide",
+        "episode": 7,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep07-5152-doorway-unobserved",
+        "episode": 7,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep07-5712-photo-shoot",
+        "episode": 7,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep07-0100-edit-room",
+        "episode": 7,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep07-0104-film-within",
+        "episode": 7,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep07-0103-jar",
+        "episode": 7,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep07-0427-exit-credits",
+        "episode": 7,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep08-0011-baptism",
+        "episode": 8,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep08-0502-confrontation",
+        "episode": 8,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep08-0658-dorami-introduction",
+        "episode": 8,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep08-0906-night-street",
+        "episode": 8,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep08-1955-cafe",
+        "episode": 8,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep08-2609-close-your-eyes",
+        "episode": 8,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep08-2937-mirror-two-shot",
+        "episode": 8,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep08-3524-third-meal",
+        "episode": 8,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep08-4048-italy-enters",
+        "episode": 8,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep08-4900-lounge",
+        "episode": 8,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep08-5355-steps",
+        "episode": 8,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep08-5649-eyes-return",
+        "episode": 8,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep08-5913-piazza-bell",
+        "episode": 8,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep08-5955-exit-credits",
+        "episode": 8,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-0029-aisle-track",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-0121-gallery",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-0255-opera-seats",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-0420-title-card",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-0435-flashback",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-0929-dinner",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-1434-rome",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-1955-descent",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-2232-terrace",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-2540-note",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-2813-armchairs-unobserved",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-3311-steps-conversation",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-3633-contact",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-4201-teal-twoshot",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-4410-confrontation",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-5219-tear",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-5844-farewell",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep09-6042-exit-credits",
+        "episode": 9,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-0011-cold-open",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-1405-winery-arrival",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-1718-notebook-unobserved",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-2233-kitchen-inserts",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-2451-scuffle",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-2739-sofa",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-3320-mother",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-3715-bridge",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-4218-cellar-pushin",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-4507-living-room",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-4949-declined-hug",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-5130-booth",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-6044-corridor",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-6531-desaturated",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-7200-confession-faces",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-1650-kiss-sequence",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep10-7748-final-wide-unobserved",
+        "episode": 10,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep11-0011-ramen-open",
+        "episode": 11,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep11-0530-kitchen",
+        "episode": 11,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep11-0444-chat-overlay",
+        "episode": 11,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep11-0913-dark-room",
+        "episode": 11,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep11-1100-black-frame",
+        "episode": 11,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep11-1300-carry",
+        "episode": 11,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep11-1500-sofa-unverified",
+        "episode": 11,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep11-2019-blanket-unobserved",
+        "episode": 11,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep11-3007-go-game",
+        "episode": 11,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep11-3815-envoy",
+        "episode": 11,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep11-4112-monologue",
+        "episode": 11,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep11-5004-ending-montage",
+        "episode": 11,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep11-5119-final-shot",
+        "episode": 11,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-0000-recap",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-0337-train",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-0502-aquarium",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-0937-station",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-1049-library",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-1533-lift",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-1829-proposal",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-2305-therapy",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-2631-mother",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-2855-flashback",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-3128-mirror",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-3236-child-fade",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-3450-waking",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-3652-gym",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-3823-sofa",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-4211-video-call",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-4334-corridor-promenade",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-4715-mug",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-4921-christmas",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-5646-foreheads",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      },
+      {
+        "id": "ctlt-ep12-5744-final-bench",
+        "episode": 12,
+        "timestamp_start": "",
+        "timestamp_end": "",
+        "beat": "",
+        "summary": "",
+        "framing": "",
+        "move_type": "",
+        "purpose": "",
+        "confidence": ""
+      }
+    ]
+  },
+  "images": {
+    "title": "",
+    "intro": "",
+    "items": [
+      {
+        "id": "hero-interpreter",
+        "title": "",
+        "caption": "",
+        "file": "assets/illustrations/media-generation-hero-interpreter-0-e77f8fff-9cf1-4e73-817a-337d2c9361df.webp",
+        "group": "illustrations"
+      },
+      {
+        "id": "dolly-vs-zoom",
+        "title": "",
+        "caption": "",
+        "file": "assets/illustrations/media-generation-dolly-vs-zoom-0-11f4352d-8703-4969-9cb7-59185ec396c7.webp",
+        "group": "illustrations"
+      },
+      {
+        "id": "tracking-storyboard",
+        "title": "",
+        "caption": "",
+        "file": "assets/illustrations/media-generation-tracking-storyboard-0-cb5ca67d-e085-40a7-9da8-483a8dca126a.webp",
+        "group": "illustrations"
+      },
+      {
+        "id": "lost-in-translation",
+        "title": "",
+        "caption": "",
+        "file": "assets/illustrations/media-generation-lost-in-translation-0-fc95f958-4870-4ea1-85ed-c4382976c0f2.webp",
+        "group": "illustrations"
+      },
+      {
+        "id": "colorful-hero-couple",
+        "title": "",
+        "caption": "",
+        "file": "assets/colorful/media-generation-colorful-hero-couple-0-c21bf108-5161-489e-b586-9d2b23a18dd0.webp",
+        "group": "colorful"
+      },
+      {
+        "id": "colorful-bg-pattern",
+        "title": "",
+        "caption": "",
+        "file": "assets/colorful/media-generation-colorful-bg-pattern-0-4db48bfc-aca9-40df-b864-46f4d2e73570.webp",
+        "group": "colorful"
+      },
+      {
+        "id": "colorful-sticker-sheet",
+        "title": "",
+        "caption": "",
+        "file": "assets/colorful/media-generation-colorful-sticker-sheet-0-33def1eb-9d5b-4823-ac7b-a0b37e7e4e32.webp",
+        "group": "colorful"
+      },
+      {
+        "id": "colorful-poster-rain",
+        "title": "",
+        "caption": "",
+        "file": "assets/colorful/media-generation-colorful-poster-rain-0-4d54c53a-5dc1-4067-8562-1f3256005319.webp",
+        "group": "colorful"
+      },
+      {
+        "id": "character-sheet",
+        "title": "",
+        "caption": "",
+        "file": "assets/sheets/media-generation-character-sheet-0-96881632-30ec-44b6-a487-372b9e2341a6.webp",
+        "group": "sheets"
+      },
+      {
+        "id": "scene-sheet",
+        "title": "",
+        "caption": "",
+        "file": "assets/sheets/media-generation-scene-sheet-0-3247afb9-31af-4c70-80e2-5053629177e2.webp",
+        "group": "sheets"
+      },
+      {
+        "id": "expression-outfit-sheet",
+        "title": "",
+        "caption": "",
+        "file": "assets/sheets/media-generation-expression-outfit-sheet-0-0ea7474a-91eb-4fa4-8003-8283ded0d23d.webp",
+        "group": "sheets"
+      },
+      {
+        "id": "location-sheet",
+        "title": "",
+        "caption": "",
+        "file": "assets/sheets/media-generation-location-sheet-0-a92601eb-ce39-4f7a-b636-38a3452ac9c2.webp",
+        "group": "sheets"
+      },
+      {
+        "id": "cute-seoul-map",
+        "title": "",
+        "caption": "",
+        "file": "assets/maps/media-generation-cute-seoul-map-0-04b73de8-392d-4c63-bda6-def9805b18d1.webp",
+        "group": "maps"
+      },
+      {
+        "id": "cute-myeongdong-walk-map",
+        "title": "",
+        "caption": "",
+        "file": "assets/maps/media-generation-cute-myeongdong-walk-map-0-2a38e432-78c2-4796-9a7b-2c6bab57d278.webp",
+        "group": "maps"
+      }
+    ]
+  },
+  "episodes": {
+    "title": "",
+    "intro": "",
+    "coverage_note": "",
+    "items": [
+      {
+        "id": "ep01",
+        "number": 1,
+        "runtime": "1:02:01",
+        "headline": "",
+        "story_line": "",
+        "story_line_source": "",
+        "coverage_status": "",
+        "punchlines": [
+          {
+            "scene_id": "ctlt-ep01-0053-civita-aerial-drift",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep01-0826-tokyo-card-cut",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep01-1310-train-interior-locked",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep01-1650-counter-twoshot-locked",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep01-2717-threeway-between",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep01-3039-focus-by-cut",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep01-3145-embrace-shielding",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep01-3653-listening-ots-hold",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep01-4215-bench-wide-brief",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep01-4537-barrier-band",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep01-5201-fall-coverage",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep01-5351-fade-to-black",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep01-5428-gurney-pov-roll",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep01-5648-red-glass-and-final",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep01-5718-credits-static-cards",
+            "timestamp_start": "",
+            "beat": ""
+          }
+        ],
+        "notes_beats": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "ep02",
+        "number": 2,
+        "runtime": "1:08:03",
+        "headline": "",
+        "story_line": "",
+        "story_line_source": "",
+        "coverage_status": "",
+        "punchlines": [
+          {
+            "scene_id": "ctlt-ep02-0111-taxi-profile-hold",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-0118-glass-flash",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-0330-title-card",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-0537-alley-stare",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-0845-dressing-room-correction",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-1406-study-ladder-empty",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-1505-bar-overlay-take",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-2038-listening-reciprocal",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-2538-interview-absence",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-3309-lean-in-locked",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-3405-her-held-closeup",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-3514-reaching-hand",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-3716-ward-frame",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-3819-car-ride-locked",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-3854-dream-inserts-hard-cuts",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-4606-night-street-holds",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-4940-glass-table-shared",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-10026-falling-dream",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-6153-standoff",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-6203-corridor-unverified",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep02-6311-final-profile",
+            "timestamp_start": "",
+            "beat": ""
+          }
+        ],
+        "notes_beats": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "ep03",
+        "number": 3,
+        "runtime": "58:35",
+        "headline": "",
+        "story_line": "",
+        "story_line_source": "",
+        "coverage_status": "",
+        "punchlines": [
+          {
+            "scene_id": "ctlt-ep03-0028-car-mirror",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep03-0504-checkerboard-hold",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep03-0810-confession-coverage",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep03-1146-vending-return",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep03-1646-look-back-alternation",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep03-2644-between-returns",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep03-3004-viewfinder",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep03-3313-verdict-alternation",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep03-3351-terrace-coverage",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep03-4040-elevator-collapse",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep03-4303-younghwan-study",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep03-4813-palace-wall-track",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep03-5257-ending-aurora",
+            "timestamp_start": "",
+            "beat": ""
+          }
+        ],
+        "notes_beats": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "ep04",
+        "number": 4,
+        "runtime": "1:09:16",
+        "headline": "",
+        "story_line": "",
+        "story_line_source": "",
+        "coverage_status": "",
+        "punchlines": [
+          {
+            "scene_id": "ctlt-ep04-0011-confessional-no-dissolve",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep04-0218-banff-aerial",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep04-0740-filter-closeup-return",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep04-1127-high-five",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep04-2042-night-conversation",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep04-2635-control-room",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep04-4104-banff-walk-jiseon",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep04-4555-street-argument",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep04-5059-insert-not-observed",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep04-5640-badlands-split",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep04-6124-hiro-room-focus",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep04-6410-final-shot-depth",
+            "timestamp_start": "",
+            "beat": ""
+          }
+        ],
+        "notes_beats": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "ep05",
+        "number": 5,
+        "runtime": "1:05:31",
+        "headline": "",
+        "story_line": "",
+        "story_line_source": "",
+        "coverage_status": "",
+        "punchlines": [
+          {
+            "scene_id": "ctlt-ep05-0159-split-screen",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-0340-park-walk-track",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-0526-park-focus-reversed",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-0541-clover-macro",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-0715-lobby-medium",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-1838-sleeping-beat",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-2055-diner-coverage",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-2448-approach-and-split",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-3123-calgary-street",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-4334-listening-hold",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-4515-reflection-insert",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-4706-convoy-wides",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-5307-papago-ecu",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-5531-aurora-locked",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-5743-sleeping-return",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-5827-lake-wide-returns",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-5938-double-exposure",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep05-6025-final-shot-cut-to-black",
+            "timestamp_start": "",
+            "beat": ""
+          }
+        ],
+        "notes_beats": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "ep06",
+        "number": 6,
+        "runtime": "1:06:20",
+        "headline": "",
+        "story_line": "",
+        "story_line_source": "",
+        "coverage_status": "",
+        "punchlines": [
+          {
+            "scene_id": "ctlt-ep06-0044-opening-rhyme",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep06-1619-walks-locked",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep06-1904-nose-touch",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep06-2013-pub-contact",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep06-2457-listening-closeup",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep06-3052-bedroom-alone",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep06-3505-car-closeups",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep06-4109-airport-seat",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep06-4609-theatre",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep06-4725-runback-unverified",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep06-4824-crosswalk-farewell",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep06-5647-driving-closeup",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep06-5944-concert",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep06-0119-final-shot-movy",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep06-6347-final-shot-flystream",
+            "timestamp_start": "",
+            "beat": ""
+          }
+        ],
+        "notes_beats": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "ep07",
+        "number": 7,
+        "runtime": "1:09:17",
+        "headline": "",
+        "story_line": "",
+        "story_line_source": "",
+        "coverage_status": "",
+        "punchlines": [
+          {
+            "scene_id": "ctlt-ep07-0046-pub-steadying",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep07-0131-vigil-wide",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep07-0651-head-back",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep07-1109-concert-substitution",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep07-2506-kitchen-ots",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep07-3201-stairs-descent",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep07-3653-book",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep07-4725-gift-wide",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep07-5152-doorway-unobserved",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep07-5712-photo-shoot",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep07-0100-edit-room",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep07-0104-film-within",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep07-0103-jar",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep07-0427-exit-credits",
+            "timestamp_start": "",
+            "beat": ""
+          }
+        ],
+        "notes_beats": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "ep08",
+        "number": 8,
+        "runtime": "1:04:46",
+        "headline": "",
+        "story_line": "",
+        "story_line_source": "",
+        "coverage_status": "",
+        "punchlines": [
+          {
+            "scene_id": "ctlt-ep08-0011-baptism",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep08-0502-confrontation",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep08-0658-dorami-introduction",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep08-0906-night-street",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep08-1955-cafe",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep08-2609-close-your-eyes",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep08-2937-mirror-two-shot",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep08-3524-third-meal",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep08-4048-italy-enters",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep08-4900-lounge",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep08-5355-steps",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep08-5649-eyes-return",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep08-5913-piazza-bell",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep08-5955-exit-credits",
+            "timestamp_start": "",
+            "beat": ""
+          }
+        ],
+        "notes_beats": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "ep09",
+        "number": 9,
+        "runtime": "1:05:31",
+        "headline": "",
+        "story_line": "",
+        "story_line_source": "",
+        "coverage_status": "",
+        "punchlines": [
+          {
+            "scene_id": "ctlt-ep09-0029-aisle-track",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-0121-gallery",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-0255-opera-seats",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-0420-title-card",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-0435-flashback",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-0929-dinner",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-1434-rome",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-1955-descent",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-2232-terrace",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-2540-note",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-2813-armchairs-unobserved",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-3311-steps-conversation",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-3633-contact",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-4201-teal-twoshot",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-4410-confrontation",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-5219-tear",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-5844-farewell",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep09-6042-exit-credits",
+            "timestamp_start": "",
+            "beat": ""
+          }
+        ],
+        "notes_beats": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "ep10",
+        "number": 10,
+        "runtime": "1:22:32",
+        "headline": "",
+        "story_line": "",
+        "story_line_source": "",
+        "coverage_status": "",
+        "punchlines": [
+          {
+            "scene_id": "ctlt-ep10-0011-cold-open",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-1405-winery-arrival",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-1718-notebook-unobserved",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-2233-kitchen-inserts",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-2451-scuffle",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-2739-sofa",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-3320-mother",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-3715-bridge",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-4218-cellar-pushin",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-4507-living-room",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-4949-declined-hug",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-5130-booth",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-6044-corridor",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-6531-desaturated",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-7200-confession-faces",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-1650-kiss-sequence",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep10-7748-final-wide-unobserved",
+            "timestamp_start": "",
+            "beat": ""
+          }
+        ],
+        "notes_beats": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "ep11",
+        "number": 11,
+        "runtime": "56:11",
+        "headline": "",
+        "story_line": "",
+        "story_line_source": "",
+        "coverage_status": "",
+        "punchlines": [
+          {
+            "scene_id": "ctlt-ep11-0011-ramen-open",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep11-0530-kitchen",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep11-0444-chat-overlay",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep11-0913-dark-room",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep11-1100-black-frame",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep11-1300-carry",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep11-1500-sofa-unverified",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep11-2019-blanket-unobserved",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep11-3007-go-game",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep11-3815-envoy",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep11-4112-monologue",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep11-5004-ending-montage",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep11-5119-final-shot",
+            "timestamp_start": "",
+            "beat": ""
+          }
+        ],
+        "notes_beats": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "ep12",
+        "number": 12,
+        "runtime": "1:03:09",
+        "headline": "",
+        "story_line": "",
+        "story_line_source": "",
+        "coverage_status": "",
+        "punchlines": [
+          {
+            "scene_id": "ctlt-ep12-0000-recap",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-0337-train",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-0502-aquarium",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-0937-station",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-1049-library",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-1533-lift",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-1829-proposal",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-2305-therapy",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-2631-mother",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-2855-flashback",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-3128-mirror",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-3236-child-fade",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-3450-waking",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-3652-gym",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-3823-sofa",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-4211-video-call",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-4334-corridor-promenade",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-4715-mug",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-4921-christmas",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-5646-foreheads",
+            "timestamp_start": "",
+            "beat": ""
+          },
+          {
+            "scene_id": "ctlt-ep12-5744-final-bench",
+            "timestamp_start": "",
+            "beat": ""
+          }
+        ],
+        "notes_beats": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  "stills": {
+    "title": "",
+    "intro": "",
+    "source_note": "",
+    "items": [
+      {
+        "file": "ep01-0110-civita-bridge.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-0053-civita-aerial-drift",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep01-0232-control-truck.png",
+        "episode": 1,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep01-0826-japan-card.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-0826-tokyo-card-cut",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep01-1834-first-twoshot.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-1650-counter-twoshot-locked",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep01-2715-threeway.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-2717-threeway-between",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep01-3128-embrace.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-3145-embrace-shielding",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep01-4213-bench-fuji.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-4215-bench-wide-brief",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep01-5234-wire.png",
+        "episode": 1,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep01-5315-fall-closeup.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-5201-fall-coverage",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep01-5646-red-glass.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-5648-red-glass-and-final",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep01-5659-fan-messages.png",
+        "episode": 1,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep01-5715-title-card.png",
+        "episode": 1,
+        "scene_id": "ctlt-ep01-5718-credits-static-cards",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep02-0024-airport-trolley.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-0111-taxi-profile-hold",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep02-0118-shop-glass.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-0118-glass-flash",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep02-0355-post-closeup.png",
+        "episode": 2,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep02-0533-neon-alley.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-0537-alley-stare",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep02-0841-dressing-room.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-0845-dressing-room-correction",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep02-1500-bar-post.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-1505-bar-overlay-take",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep02-1729-photoshoot.png",
+        "episode": 2,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep02-2804-interview-set.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-2538-interview-absence",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep02-3203-dinner.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-3405-her-held-closeup",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep02-3309-phone-hands.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-3309-lean-in-locked",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep02-3514-reaching-hand.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-3514-reaching-hand",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep02-3804-hospital.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-3716-ward-frame",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep02-4526-night-street.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-4606-night-street-holds",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep02-6153-standoff.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-6153-standoff",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep02-6315-final-profile.png",
+        "episode": 2,
+        "scene_id": "ctlt-ep02-6311-final-profile",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep03-0000-red-carpet-wide.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-0028-car-mirror",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep03-0506-checkerboard.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-0504-checkerboard-hold",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep03-0816-leather-jacket.png",
+        "episode": 3,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep03-1122-confession.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-0810-confession-coverage",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep03-1433-night-street.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-1146-vending-return",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep03-1742-look-back.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-1646-look-back-alternation",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep03-2054-meeting.png",
+        "episode": 3,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep03-2658-between.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-2644-between-returns",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep03-3004-viewfinder.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-3004-viewfinder",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep03-3310-verdict.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-3313-verdict-alternation",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep03-3617-terrace.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-3351-terrace-coverage",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep03-4237-corridor.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-4040-elevator-collapse",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep03-4548-younghwan-study.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-4303-younghwan-study",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep03-4854-palace-wall.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-4813-palace-wall-track",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep03-5301-final-closeup.png",
+        "episode": 3,
+        "scene_id": "ctlt-ep03-5257-ending-aurora",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep03-5353-title-card.png",
+        "episode": 3,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep04-0013-interview-muhee.png",
+        "episode": 4,
+        "scene_id": "ctlt-ep04-0011-confessional-no-dissolve",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep04-0031-banff-walk.png",
+        "episode": 4,
+        "scene_id": "ctlt-ep04-0218-banff-aerial",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep04-0035-interview-hojin.png",
+        "episode": 4,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep04-10034-lounge.png",
+        "episode": 4,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep04-10136-hiro-robe.png",
+        "episode": 4,
+        "scene_id": "ctlt-ep04-6124-hiro-room-focus",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep04-1026-listening.png",
+        "episode": 4,
+        "scene_id": "ctlt-ep04-0740-filter-closeup-return",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep04-10303-interview-gesture.png",
+        "episode": 4,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep04-10417-final-shot.png",
+        "episode": 4,
+        "scene_id": "ctlt-ep04-6410-final-shot-depth",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep04-2046-night-twoshot.png",
+        "episode": 4,
+        "scene_id": "ctlt-ep04-2042-night-conversation",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep04-3104-control-room.png",
+        "episode": 4,
+        "scene_id": "ctlt-ep04-2635-control-room",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep04-4031-candy-shop.png",
+        "episode": 4,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep04-5059-interview-soft.png",
+        "episode": 4,
+        "scene_id": "ctlt-ep04-5059-insert-not-observed",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep05-0000-clover.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-0541-clover-macro",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep05-0159-split-screen.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-0159-split-screen",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep05-0524-park-clover.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-0340-park-walk-track",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep05-0616-confessional.png",
+        "episode": 5,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep05-0806-lobby.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-0715-lobby-medium",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep05-1849-sleeping.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-1838-sleeping-beat",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep05-2125-diner.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-2055-diner-coverage",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep05-3118-calgary-street.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-3123-calgary-street",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep05-4518-reflection.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-4515-reflection-insert",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep05-5307-papago.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-5307-papago-ecu",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep05-5533-aurora.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-4706-convoy-wides",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep05-5638-hands.png",
+        "episode": 5,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep05-5743-sleeping-return.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-5743-sleeping-return",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep05-5835-lake-wide.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-5938-double-exposure",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep05-5930-lake-alone.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-5827-lake-wide-returns",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep05-6047-final-shot.png",
+        "episode": 5,
+        "scene_id": "ctlt-ep05-6025-final-shot-cut-to-black",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep06-0012-aurora-wide.png",
+        "episode": 6,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep06-0043-face-to-face.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-0044-opening-rhyme",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep06-0428-cabin-doorway.png",
+        "episode": 6,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep06-0940-camera-figure.png",
+        "episode": 6,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep06-10023-concert.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-5944-concert",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep06-10347-final-embrace.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-6347-final-shot-flystream",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep06-1451-on-set.png",
+        "episode": 6,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep06-1939-lake-profile.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-1619-walks-locked",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep06-2011-pub-contact.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-2013-pub-contact",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep06-2522-fairy-lights.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-2457-listening-closeup",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep06-3044-bedroom.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-3052-bedroom-alone",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep06-3603-car-ecu.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-3505-car-closeups",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep06-4115-airport-seat.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-4109-airport-seat",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep06-4626-theatre.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-4609-theatre",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep06-5136-autumn.png",
+        "episode": 6,
+        "scene_id": "ctlt-ep06-4824-crosswalk-farewell",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep07-0047-pub.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-0046-pub-steadying",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep07-0124-living-room.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-0131-vigil-wide",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep07-0652-head-back.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-0651-head-back",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep07-10019-edit-room.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-0100-edit-room",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep07-10104-jar.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-0103-jar",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep07-10419-film-frame.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-0104-film-within",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep07-1104-concert.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-1109-concert-substitution",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep07-1823-concert-muhee.png",
+        "episode": 7,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep07-2501-kitchen.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-2506-kitchen-ots",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep07-3154-stairs.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-3201-stairs-descent",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep07-3654-book.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-3653-book",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep07-4722-gift.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-4725-gift-wide",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep07-5207-doorway.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-5152-doorway-unobserved",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep07-5710-photo-shoot.png",
+        "episode": 7,
+        "scene_id": "ctlt-ep07-5712-photo-shoot",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep08-0000-church.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-0011-baptism",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep08-0500-confrontation.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-0502-confrontation",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep08-0910-night-street.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-0906-night-street",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep08-1923-cafe.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-1955-cafe",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep08-2425-closeup.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-2609-close-your-eyes",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep08-3515-restaurant.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-3524-third-meal",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep08-4020-siena-terrace.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-4048-italy-enters",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep08-4835-lounge.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-4900-lounge",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep08-5350-pizza-steps.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-5355-steps",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep08-5905-piazza.png",
+        "episode": 8,
+        "scene_id": "ctlt-ep08-5913-piazza-bell",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep09-0000-doors.png",
+        "episode": 9,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep09-0029-aisle.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-0029-aisle-track",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep09-0118-gallery.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-0121-gallery",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep09-0254-opera-seats.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-0255-opera-seats",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep09-0636-tatami.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-0435-flashback",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep09-1436-ruins.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-1434-rome",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep09-2001-steps.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-1955-descent",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep09-2249-terrace.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-2232-terrace",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep09-2540-cafe-card.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-2540-note",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep09-2813-armchairs.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-2813-armchairs-unobserved",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep09-3037-bridge.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-3311-steps-conversation",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep09-3628-contact.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-3633-contact",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep09-4144-teal-twoshot.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-4201-teal-twoshot",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep09-5219-tear.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-5219-tear",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep09-5732-his-closeup.png",
+        "episode": 9,
+        "scene_id": "ctlt-ep09-5844-farewell",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep10-0044-street.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-0011-cold-open",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep10-1718-notebook.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-1718-notebook-unobserved",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep10-2739-sofa.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-2739-sofa",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep10-3256-mother.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-3320-mother",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep10-3708-bridge.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-3715-bridge",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep10-5506-terrace.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-5130-booth",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep10-6019-programme.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-6044-corridor",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep10-6535-desaturated.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-6531-desaturated",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep10-7049-long-shot.png",
+        "episode": 10,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep10-7606-tears.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-7200-confession-faces",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep10-7748-final-embrace.png",
+        "episode": 10,
+        "scene_id": "ctlt-ep10-7748-final-wide-unobserved",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep11-0000-phone.png",
+        "episode": 11,
+        "scene_id": "ctlt-ep11-0444-chat-overlay",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep11-0955-dark-floor.png",
+        "episode": 11,
+        "scene_id": "ctlt-ep11-1100-black-frame",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep11-1055-phone-light.png",
+        "episode": 11,
+        "scene_id": "ctlt-ep11-0913-dark-room",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep11-2019-blanket.png",
+        "episode": 11,
+        "scene_id": "ctlt-ep11-2019-blanket-unobserved",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep11-3500-scandal-talk.png",
+        "episode": 11,
+        "scene_id": "ctlt-ep11-3007-go-game",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep11-4112-fraud-or-liar.png",
+        "episode": 11,
+        "scene_id": "ctlt-ep11-4112-monologue",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep12-0000-recap-running.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-0000-recap",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep12-0230-train.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-0337-train",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep12-0700-aquarium.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-0502-aquarium",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep12-1430-lift.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-1533-lift",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep12-1900-proposal.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-1829-proposal",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep12-2300-therapy.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-2305-therapy",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep12-2730-mother.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-2631-mother",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep12-3200-little-muhee.png",
+        "episode": 12,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep12-3300-crying-ecu.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-3236-child-fade",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep12-3500-hospital.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-3450-waking",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep12-4030-sofa-embrace.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-3823-sofa",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep12-4200-video-call.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-4211-video-call",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep12-5530-clover.png",
+        "episode": 12,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "ep12-5630-foreheads.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-5646-foreheads",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep12-5730-final-bench.png",
+        "episode": 12,
+        "scene_id": "ctlt-ep12-5744-final-bench",
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      },
+      {
+        "file": "ep12-5810-title-card.png",
+        "episode": 12,
+        "scene_id": null,
+        "timestamp_start": "",
+        "beat": "",
+        "format": "",
+        "local_path": "",
+        "beat_source": ""
+      },
+      {
+        "file": "contact-sheet.jpg",
+        "episode": null,
+        "scene_id": null,
+        "timestamp_start": null,
+        "beat": "",
+        "format": "",
+        "local_path": ""
+      }
+    ]
+  },
+  "foundation": {
+    "title": "",
+    "intro": "",
+    "source_note": "",
+    "metadata": {
+      "title": "",
+      "directors": "",
+      "writers": "",
+      "studios": "",
+      "composer": "",
+      "source_material": "",
+      "episodes": "",
+      "episode_1_runtime": "",
+      "release": "",
+      "ratings": "",
+      "directors_value": "",
+      "writers_value": "",
+      "studios_value": "",
+      "composer_value": "",
+      "source_material_value": "",
+      "episodes_value": "",
+      "episode_1_runtime_value": "",
+      "release_value": "",
+      "ratings_value": ""
+    },
+    "production": {
+      "title": "",
+      "development_title": "",
+      "development": [
+        "",
+        "",
+        ""
+      ],
+      "writers_concept_title": "",
+      "writers_concept": "",
+      "companies_title": "",
+      "companies": "",
+      "cast": "",
+      "preparation_title": "",
+      "preparation": "",
+      "filming": "",
+      "locations_title": "",
+      "locations_summary": "",
+      "craft_title": "",
+      "craft": ""
+    },
+    "reception": {
+      "title": "",
+      "gate_note": "",
+      "charts_title": "",
+      "charts": [
+        "",
+        "",
+        ""
+      ],
+      "reviews_title": "",
+      "reviews": "",
+      "awards_title": "",
+      "awards": "",
+      "afterlife_title": "",
+      "afterlife": ""
+    },
+    "gaps": {
+      "title": "",
+      "intro": "",
+      "items": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    "aurora": {
+      "title": "",
+      "note": "",
+      "candidate_a": "",
+      "candidate_b": "",
+      "status": ""
+    },
+    "people": {
+      "title": "",
+      "name": "",
+      "korean": "",
+      "role": "",
+      "who": "",
+      "filmography_title": "",
+      "filmography": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "method_title": "",
+      "method": "",
+      "in_this_series_title": "",
+      "in_this_series": ""
+    },
+    "locations": {
+      "title": "",
+      "intro": "",
+      "conflict_note": ""
+    }
+  }
+}

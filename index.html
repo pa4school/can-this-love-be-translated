@@ -31,7 +31,7 @@ function wsrvFallback(img){
   img.src = img.getAttribute('src');
 }
 </script>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Caveat:wght@500;600;700&family=Dancing+Script:wght@600&family=IBM+Plex+Mono:wght@400;700&family=Itim&family=Noto+Sans:wght@400;500;600;700;800&family=Patrick+Hand&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Caveat:wght@500;600;700&family=Dancing+Script:wght@600&family=IBM+Plex+Mono:wght@400;700&family=Itim&family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;600;700&family=Patrick+Hand&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{
   color-scheme: light dark;
@@ -79,6 +79,11 @@ html[lang="vi"]{
   --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
 }
 html[lang="vi"] .note, html[lang="vi"] .hero-sub{font-weight:600}
+html[lang="ko"]{
+  --font-hand: "Noto Sans KR", "Noto Sans", sans-serif;
+  --font-note: "Noto Sans KR", "Noto Sans", sans-serif;
+  --font-sans: "Noto Sans KR", "Noto Sans", system-ui, sans-serif;
+}
 @media (prefers-color-scheme: dark){
   :root{
     --paper: #161a2c; --paper-2: #1d2240; --card: #20263f;
@@ -132,6 +137,7 @@ nav.mainnav a.active{border-color:var(--ink);background:var(--klein);color:#fff;
 .langtoggle button[aria-pressed="true"]{color:#fff;font-weight:700;border:1.5px solid var(--ink)}
 #btn-en[aria-pressed="true"]{background:radial-gradient(circle at 21% 27%,rgba(255,255,255,.42) 0 12%,rgba(255,255,255,.14) 24%,transparent 48%),linear-gradient(180deg,#0a3161 0 54%,transparent 54%) 0 0/44% 100% no-repeat,linear-gradient(90deg,rgba(15,20,40,.22) 0 100%),repeating-linear-gradient(180deg,#b22234 0 3px,#fff8ee 3px 6px);text-shadow:0 1px 2px rgba(10,16,38,.95),0 0 6px rgba(10,16,38,.9)}
 #btn-vi[aria-pressed="true"]{background:radial-gradient(circle at 50% 50%,rgba(255,205,0,.88) 0 20%,rgba(255,205,0,.34) 36%,transparent 60%),linear-gradient(135deg,#da251d,#b81b14);text-shadow:0 1px 2px rgba(80,0,0,.95),0 0 6px rgba(110,0,0,.9)}
+#btn-kr[aria-pressed="true"]{background:radial-gradient(circle at 50% 50%,transparent 0 42%,#fff 43% 100%),conic-gradient(from 125deg at 50% 50%,#cd2e3a 0 180deg,#0047a0 180deg 360deg);box-shadow:inset 4px 4px 0 -2px #1b1a26,inset -4px -4px 0 -2px #1b1a26,inset 4px -4px 0 -2px #1b1a26,inset -4px 4px 0 -2px #1b1a26;text-shadow:0 1px 2px rgba(10,16,38,.95),0 0 6px rgba(10,16,38,.95)}
 @media (prefers-color-scheme: dark){ .langtoggle button[aria-pressed="true"]{color:#fff} }
 .hero{padding:var(--s6) 0 var(--s4)}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:var(--s4);align-items:center}
@@ -350,6 +356,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
   <div class="langtoggle" role="group" aria-label="Language">
     <button type="button" id="btn-en" aria-pressed="true">EN</button>
     <button type="button" id="btn-vi" aria-pressed="false">VI</button>
+    <button type="button" id="btn-kr" aria-pressed="false">KR</button>
   </div>
 </div></header>
 
@@ -696,6 +703,7 @@ CHROME.en.heroReal = "12 episodes · 191 scenes · 158 real stills — from the 
 CHROME.en.browseEps = "Browse the 12 episodes ↓";
 CHROME.vi.heroReal = "12 tập · 191 cảnh · 158 ảnh tĩnh thật — từ ghi chú";
 CHROME.vi.browseEps = "Xem 12 tập ↓";
+CHROME.ko = {brandUnit:"카메라 움직임 · 유닛 C-01",navFiles:"파일",browse:"움직임 유형 보기 ↓",getFiles:"i18n 파일 받기",stamp:"한국어 UI 연결됨",heroNote:"통역사가 함께 걷는다 ↑",stickerFig:"스티커 시트 ×10",ovNote:"포스터부터 ↓",honesty:"위에 지어낸 줄거리는 없습니다. 모든 블록은 노트에서 가져왔습니다.",posterSpec:"우산 하나, 두 사람, 통역사 한 명",mvNote:"네 가지 움직임 ↓",shotNote:"말은 엉키고, 카메라는 풀어낸다",knotSpec:"말이 들어가고 나오며, 가운데에 마음이 있다",glossNote:"6개 용어 확정",thTerm:"용어 (EN)",thContext:"맥락",thRisk:"번역 유의점",thDecision:"결정",glossFoot:"용어집 기준",notesNote:"연필 먼저, 잉크는 나중",dollySpec:"레일 위 카메라, 감색/주황 화살표",filesTitle:"다국어 파일",filesStamp:"KR 스캐폴드",filesIntro:"영어가 기준 파일입니다. JSON과 프롬프트 파일 링크입니다.",enCard:"영어 원본. 키를 변경하지 마세요.",viCard:"베트남어 버전.",mdCard:"Gemini 프롬프트 및 용어집.",dlEn:"en.json 받기",dlVi:"vi.json 받기",dlMd:"prompts.md 받기",copyBtn:"Gemini 텍스트 복사",previewSum:"미리보기 — Gemini 텍스트",howSum:"i18n 작동 방식",chip:"EN 완료 · VI 준비됨 · KR 스캐폴드",searchPh:"움직임 검색 — dolly, tracking, locked…",fAll:"전체",fLocked:"고정 / 회전",fMoving:"카메라 이동",fLens:"렌즈만",why:"왜 중요한가",example:"예시",empty:"일치하는 움직임 유형이 없습니다.",fromNotes:"노트 출처",bannerSuffix:"개 문자열이 ko.json에 비어 있어 영어로 표시됩니다.",copied:"복사됨.",copyBlocked:"복사가 차단됨.",navCast:"인물 & 장면",castTitle:"인물과 장면",castNote:"역할만 표기",castIntro:"세 역할(통역사, 그녀, 그)의 디자인 시트입니다.",role1:"통역사 — 헤드폰, 수첩, 세이지",role2:"그녀 — 핑크 리본, 파스텔 핑크",role3:"그 — 클라인 모자, 커피, 노란 백팩",charSpec:"정면 / 측면 / 미소 · 소품",sceneSpec:"1 카페 · 2 오해 · 3 벚꽃길 · 4 트래킹 · 5 우산 · 6 황혼 고백",exprSpec:"기쁨 · 혼란 · 수줍음 · 놀람 · 웃음",locSpec:"카페 · 명동 벚꽃 · 황혼의 타워 · 빗속 네온",placesNote:"번호를 따라가세요 ↓",seoulMapSpec:"1 타워 · 2 명동 · 3 카페 · 4 네온 거리 · 비축척",walkMapSpec:"벚꽃길 · 4개 지점 · 100m 눈금은 예시",japanMapSpec:"1 에노시마 · 2 가마쿠라 · 3 도쿄 오페라 시티 · 비축척",canadaMapSpec:"1–6 캘거리–밴프 · 7 어퍼 카나나스키스 호수(오로라) · 8 레이크 루이스 · 비축척",italyMapSpec:"1 치비타 · 2 몬탈치노 · 3 시에나·피렌체 · 4 로마 · 비축척",scenesNote:"실제 장면 191개 ↓",realTag:"실제 장소",fictionalTag:"가상 장소",filmingTag:"촬영지",noCoord:"좌표 없음 — 가상",noCoordVerify:"좌표 미확인",approxCoord:"≈ 37.55886, 126.99989 · 서울 중심부",scenesLabel:"이곳의 장면",episodeLabel:"에피소드",timeLabel:"타임스탬프",movementLabel:"움직임",placeLabel:"장소",moodLabel:"분위기",cameraLabel:"카메라",withLabel:"등장인물",stopLabel:"지점",heroReal:"12부작 · 191개 장면 · 158장 실제 스틸",browseEps:"12개 에피소드 보기 ↓"};
 
 const NEW_UI = {
   en:{
@@ -763,13 +771,29 @@ const NEW_UI = {
     whatLabel:"Định nghĩa",sceneField:"Cảnh",movementField:"Chuyển động",readingField:"Diễn giải",shotDetailTitle:"Chi tiết cú máy",movementDetailTitle:"Chi tiết chuyển động",
     featuredOnly:"Tiêu biểu (25)",showAllStills:"Tất cả ảnh (159)",searchScenesPh:"Tìm cảnh phim — thử Civita, locked, confession…",
     prodTitle:"Sản xuất & Tay nghề",recTitle:"Đón nhận",gapsTitle:"Khoảng trống dữ liệu",auroraTitle:"Hồ cực quang — đã xác định",hongTitle:"Chị em Hong (biên kịch)",locsTitle:"Bối cảnh quay (18)"
+  },
+  ko:{
+    seeMore:"더 보기 →",seeMoreEps:"전체 12부작 보기",backToList:"목록으로 돌아가기",
+    navFoundation:"기초 자료",foundationTitle:"기초 자료 & 도시에",foundationNote:"작품 정보, 홍자매, 촬영지 18곳 ↓",
+    navCraft:"3개 연구 트랙",craftTitle:"세 가지 크래프트 레인",craftNote:"레슨 26–37, 복선 22개, 말장난 210개 ↓",
+    episodesTitle:"에피소드",episodesNote:"12부작, 실제 노트 ↓",
+    placesTitle:"장소와 지도",scenesTitle:"장면",scenesNote:"실제 장면 191개 ↓",
+    stillsTitle:"실제 스틸컷",stillsNote:"대표 24장 + 콘택트 시트 · 총 159장 ↓",
+    incompleteNote:"[미완성 — 노트에 아직 정보 없음]",storyLine:"스토리 라인",punchlines:"펀치라인",headline:"헤드라인",runtime:"러닝타임",coverage:"데이터 범위",
+    scenesCount:"장면",stillsCount:"스틸컷",realStill:"노트의 실제 스틸컷",episodeDetail:"에피소드 상세",placeDetail:"장소 상세",sceneDetail:"장면 상세",stillDetail:"스틸 상세",
+    showing:"표시 중",of:"/",allScenes:"전체 장면",episodeHeading:"제",epShort:"EP",inRepo:"저장소",curatedHere:"선별",sourcePrefix:"출처",
+    whatLabel:"정의",sceneField:"장면",movementField:"움직임",readingField:"해석",shotDetailTitle:"샷 상세",movementDetailTitle:"움직임 상세",
+    featuredOnly:"대표 (25)",showAllStills:"전체 스틸 (159)",searchScenesPh:"장면 검색 — Civita, locked, confession…",
+    prodTitle:"제작 & 크래프트",recTitle:"반응 & 성과",gapsTitle:"데이터 공백",auroraTitle:"오로라 호수 — 확정",hongTitle:"홍자매 (극본)",locsTitle:"촬영지 (18)"
   }
 };
 
 let EN = null, VI = null, FOUNDATION = null, CRAFT = null;
+const LOCALE_CACHE = { vi: null, ko: null };
+const LOCALE_PROMISE = { vi: null, ko: null };
 let DATA = { episodes: [], scenes: [], places: [], walks: [], stills: [] };
 let lang = 'en';
-let viPromise = null, craftPromise = null;
+let craftPromise = null;
 let VI_MISSING_COUNT = 0;
 let homeDirty = false;
 
@@ -800,6 +824,7 @@ function cacheDom(){
   DOM.banner = document.getElementById('fallback-banner');
   DOM.btnEn = document.getElementById('btn-en');
   DOM.btnVi = document.getElementById('btn-vi');
+  DOM.btnKr = document.getElementById('btn-kr');
   DOM.parityChip = document.getElementById('parity-chip');
   DOM.mvSearch = document.getElementById('mv-search');
   DOM.scSearch = document.getElementById('sc-search');
@@ -817,12 +842,12 @@ function get(obj, path){
   return path.split('.').reduce(function(o,k){ return o==null ? undefined : o[k]; }, obj);
 }
 function pick(enVal, viVal){
-  if (lang==='vi' && typeof viVal==='string' && viVal.trim()!=='') return viVal;
+  if (lang!=='en' && typeof viVal==='string' && viVal.trim()!=='') return viVal;
   return typeof enVal==='string' ? enVal : '';
 }
 function t(path){ return pick(get(EN, path), VI ? get(VI, path) : undefined); }
 function c(key){ return (CHROME[lang] && CHROME[lang][key]) || CHROME.en[key] || ''; }
-function u(key){ return (lang==='vi' && NEW_UI.vi[key]) ? NEW_UI.vi[key] : (NEW_UI.en[key] || key); }
+function u(key){ return (NEW_UI[lang] && NEW_UI[lang][key]) || NEW_UI.en[key] || key; }
 function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 function md(s){
   let clean = String(s==null?'':s);
@@ -1000,18 +1025,19 @@ function indexVi(viObj){
   VI_MISSING_COUNT = countMissingVi(EN, VI);
 }
 
-async function ensureViLoaded(){
-  if (VI) return VI;
-  if (!viPromise) {
-    viPromise = fetch('i18n/vi.json').then(function(r){
+async function ensureLocaleLoaded(code){
+  if (LOCALE_CACHE[code]) { indexVi(LOCALE_CACHE[code]); return VI; }
+  if (!LOCALE_PROMISE[code]) {
+    LOCALE_PROMISE[code] = fetch('i18n/' + code + '.json').then(function(r){
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     }).then(function(json){
+      LOCALE_CACHE[code] = json;
       indexVi(json);
       return VI;
     });
   }
-  return viPromise;
+  return LOCALE_PROMISE[code];
 }
 
 function vScene(s){ return VI_SCENE.get(s.id) || {}; }
@@ -1266,14 +1292,15 @@ function renderChromeStrings(){
   DOM.chrome.forEach(function(el){ const val = c(el.getAttribute('data-chrome')); if (val) el.textContent = val; });
   DOM.ui.forEach(function(el){ el.textContent = u(el.getAttribute('data-ui')); });
 
-  if (lang === 'vi' && VI && VI_MISSING_COUNT > 0) {
-    DOM.banner.textContent = t('ui.missing') + ' — ' + VI_MISSING_COUNT + ' ' + c('bannerSuffix');
+  if (lang !== 'en' && VI && VI_MISSING_COUNT > 0) {
+    DOM.banner.textContent = (t('ui.missing') || 'Fallback to English') + ' — ' + VI_MISSING_COUNT + ' ' + c('bannerSuffix');
     DOM.banner.classList.add('show');
   } else {
     DOM.banner.classList.remove('show');
   }
   DOM.btnEn.setAttribute('aria-pressed', lang === 'en');
   DOM.btnVi.setAttribute('aria-pressed', lang === 'vi');
+  DOM.btnKr.setAttribute('aria-pressed', lang === 'ko');
   DOM.parityChip.textContent = c('chip');
   DOM.mvSearch.placeholder = c('searchPh');
   DOM.scSearch.placeholder = u('searchScenesPh');
@@ -1562,11 +1589,21 @@ function bindEvents(){
   DOM.btnEn.addEventListener('click', function(){ lang = 'en'; render(); });
   DOM.btnVi.addEventListener('click', async function(){
     try {
-      await ensureViLoaded();
+      await ensureLocaleLoaded('vi');
       lang = 'vi';
       render();
     } catch (err) {
       DOM.banner.textContent = 'Could not load i18n/vi.json (' + err.message + '). Serve over HTTP to enable dynamic i18n.';
+      DOM.banner.classList.add('show');
+    }
+  });
+  DOM.btnKr.addEventListener('click', async function(){
+    try {
+      await ensureLocaleLoaded('ko');
+      lang = 'ko';
+      render();
+    } catch (err) {
+      DOM.banner.textContent = 'Could not load i18n/ko.json (' + err.message + '). Serve over HTTP to enable dynamic i18n.';
       DOM.banner.classList.add('show');
     }
   });
