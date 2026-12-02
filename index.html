@@ -91,11 +91,11 @@ html[lang="vi"] .note, html[lang="vi"] .hero-sub{font-weight:600}
   }
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
 @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none !important} }
 body{margin:0;color:var(--ink);font-family:var(--font-sans);line-height:1.6;font-size:16px;background:var(--paper)}
-body::before{content:"";position:fixed;inset:0;z-index:0;background:url("assets/colorful/bg-pattern-520.webp") repeat;background-size:520px;opacity:.34;pointer-events:none}
-@media (prefers-color-scheme: dark){ body::before{opacity:.13} }
+body::before{content:"";position:fixed;inset:0;z-index:0;background:url("assets/colorful/bg-pattern-520.webp") repeat;background-size:520px;opacity:.22;pointer-events:none}
+@media (prefers-color-scheme: dark){ body::before{opacity:.10} }
 header,main,footer{position:relative;z-index:1}
 a{color:var(--klein-bright)}
 button,[role="button"],select,summary{min-height:2.25rem}
@@ -116,7 +116,7 @@ img{max-width:100%;display:block}
 .stamp{display:inline-block;font-family:var(--font-mono);font-weight:700;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--persimmon);border:2.5px dashed var(--persimmon);border-radius:var(--wob3);padding:5px 12px;transform:rotate(-2.5deg);background:color-mix(in srgb, var(--card) 82%, transparent)}
 .rivets{background-image:radial-gradient(circle 3.5px at 14px 14px, var(--ink-2) 3.5px, transparent 4.5px),radial-gradient(circle 3.5px at calc(100% - 14px) 14px, var(--ink-2) 3.5px, transparent 4.5px),radial-gradient(circle 3.5px at 14px calc(100% - 14px), var(--ink-2) 3.5px, transparent 4.5px),radial-gradient(circle 3.5px at calc(100% - 14px) calc(100% - 14px), var(--ink-2) 3.5px, transparent 4.5px)}
 .bluegrid{background-image:linear-gradient(var(--gridline) 1px,transparent 1px),linear-gradient(90deg,var(--gridline) 1px,transparent 1px);background-size:28px 28px}
-.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb, var(--paper) 93%, transparent);backdrop-filter:blur(8px);border-bottom:2.5px solid var(--ink)}
+.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb, var(--paper) 97%, transparent);backdrop-filter:blur(10px);border-bottom:2.5px solid var(--ink)}
 .topbar-in{display:flex;align-items:center;gap:10px 12px;flex-wrap:wrap;padding-block:10px}
 .brand{font-family:var(--font-mono);font-size:.76rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap;flex:0 0 auto}
 .brand strong{color:var(--ink);background:var(--sunny-soft);border:2px solid var(--ink);border-radius:var(--wob3);padding:2px 8px;box-shadow:var(--hard-sm)}
@@ -289,17 +289,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
 /* detail pages */
 #detail-main{padding:var(--s4) 0 var(--s6)}
 .crumb{display:inline-flex;align-items:center;gap:8px;margin-bottom:var(--s3)}
-.detail-head h1{font-size:clamp(2rem,5vw,3.2rem)}
+.detail-head{background:var(--card);border:2.5px solid var(--ink);border-radius:var(--wob1);box-shadow:var(--hard);padding:var(--s3) var(--s4);margin-bottom:var(--s4)}
+.detail-head h1{font-size:clamp(2rem,5vw,3.2rem);margin-top:.15em}
+.detail-head .lede{max-width:74ch}
 .punch-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.punch-list li{padding:12px 16px;display:flex;gap:14px;align-items:baseline}
+.punch-list li{padding:12px 16px;display:flex;gap:14px;align-items:baseline;background:var(--paper-2)}
 .punch-list .ts{font-family:var(--font-mono);font-size:.78rem;font-weight:700;color:var(--klein);white-space:nowrap}
-.detail-sec{margin-top:var(--s4)}
-.detail-sec>h2{font-size:1.7rem;margin-bottom:var(--s2)}
+.detail-sec{margin-top:var(--s4);background:var(--card);border:2.5px solid var(--ink);border-radius:var(--wob2);box-shadow:var(--hard-sm);padding:var(--s3) var(--s4)}
+.detail-sec>h2{font-size:1.7rem;margin:0 0 var(--s2)}
+.detail-sec>p{max-width:78ch;color:var(--ink-2)}
 .detail-img{width:100%;height:auto;border:2px solid var(--ink);border-radius:var(--wob3)}
-.notes-beats{margin:0;padding-left:1.3rem;display:grid;gap:10px;color:var(--ink-2);font-size:.95rem}
-.dl{display:grid;gap:10px;margin:0}
+.notes-beats{margin:0;padding-left:1.3rem;display:grid;gap:10px;color:var(--ink-2);font-size:.96rem;max-width:78ch}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px 24px;margin:0;background:var(--card);border:2.5px solid var(--ink);border-radius:var(--wob1);box-shadow:var(--hard-sm);padding:var(--s3) var(--s4)}
+.card .dl,.sketch .dl{background:transparent;border:0;border-radius:0;box-shadow:none;padding:0;grid-template-columns:1fr;gap:10px}
 .dl dt{font-family:var(--font-mono);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--klein)}
-.dl dd{margin:2px 0 0;color:var(--ink-2)}
+.dl dd{margin:2px 0 0;color:var(--ink)}
 @media (max-width: 900px){
   .hero-grid,.ov-grid,.shots-grid,.notes-grid{grid-template-columns:1fr}
   .cast-grid,.map-grid{grid-template-columns:1fr}
@@ -1323,7 +1327,7 @@ function foundationDetail(){
   const locs = DATA.places.filter(function(p){ return p.foundation; });
 
   return detailHead('Foundation / Dossier', pick(fEn.title, fVi.title) || u('foundationTitle'), esc(pick(fEn.intro, fVi.intro))) +
-    '<dl class="dl">' + metaRows + '</dl>' +
+    '<div class="ov-grid"><dl class="dl">' + metaRows + '</dl><figure class="plate sketch b2 taped" style="margin:0"><img src="assets/illustrations/foundation-dossier-v2.webp" alt="Colorful watercolor desk flatlay: open production dossier notebook, clapperboard, and four postage-stamp vignettes for Seoul, Japan, Canada, and Italy" width="1536" height="1024" loading="lazy" decoding="async"><figcaption><span class="fig">Dossier Plate — 4 Countries</span></figcaption></figure></div>' +
     '<div class="detail-sec"><h2>' + esc(pick(pEn.title, pVi.title) || u('prodTitle')) + '</h2>' +
       (devEn.length ? '<ul class="notes-beats">' + devEn.map(function(x,i){ return '<li>' + esc(pick(x, devVi[i])) + '</li>'; }).join('') + '</ul>' : '') +
       '<p style="max-width:72ch;margin-top:12px">' + esc(pick(pEn.writers_concept, pVi.writers_concept)) + '</p>' +
@@ -1449,6 +1453,7 @@ function craftDetail(){
     return '<li><strong>' + esc(t.id) + ':</strong> ' + esc(lang === 'vi' && t.vi ? t.vi : t.en) + '</li>';
   }).join('');
   return detailHead('Craft Lanes / film-craft-lab', u('craftTitle'), esc(u('craftIntro'))) +
+    '<figure class="plate sketch b2 taped" style="margin:0 0 var(--s4);max-width:640px"><img src="assets/illustrations/craft-lanes-v2.webp" alt="Colorful watercolor diagram: locked-off tripod, slow aerial drift, dolly rails, and two taped scene cards linked by a red heart-shaped thread" width="1536" height="1024" loading="lazy" decoding="async"><figcaption><span class="fig">Craft Lanes — Movement &amp; Payoffs</span></figcaption></figure>' +
     '<div class="detail-sec"><h2>' + esc(u('craftCmTitle')) + '</h2><div class="ov-stack">' + lessonsHtml + '</div></div>' +
     '<div class="detail-sec"><h2>' + esc(u('craftPlTitle')) + '</h2><p class="spec">' + esc(pl.subtitles || '') + '</p><ul class="notes-beats">' + taxHtml + '</ul></div>' +
     '<div class="detail-sec"><h2>' + esc(u('craftVsTitle')) + '</h2><div class="ov-stack">' + plantsHtml + '</div></div>';
@@ -1458,13 +1463,13 @@ function simplePage(kind, id){
   if (kind==='foundation') return foundationDetail();
   if (kind==='overview') {
     const viOv = (VI && VI.overview && VI.overview.cards) || [];
-    return detailHead('Sheet 01 / Overview', t('overview.title'), esc(t('overview.body'))) + '<figure class="plate sketch b2 taped" style="margin:0 0 var(--s3);max-width:520px">' + respImg('assets/colorful/media-generation-poster-rain-v2-0-4e2ebe87-198e-4cec-8f8e-ffae73497423.webp', '', 'Colorful watercolor poster, no text: a couple sharing one clear umbrella in the rain, the interpreter nearby, N Seoul Tower in the distance', [400,800,1120], '(max-width: 700px) 92vw, 460px', 'width="1120" height="2240" loading="lazy" decoding="async"') + '<figcaption><span class="fig">Fig. 02 — Rain poster</span><span class="spec">' + esc(c('posterSpec')) + '</span></figcaption></figure>' + '<div class="ov-stack">' + EN.overview.cards.map(function(card,i){ const viC = viOv[i]||{}; return '<article class="card sketch ' + (i===1?'b2':'b3') + '" style="--bar:' + BARS[i%BARS.length] + '"><span class="from-notes">' + esc(c('fromNotes')) + '</span><h3>' + esc(pick(card.title, viC.title)) + '</h3><p>' + esc(pick(card.body, viC.body)) + '</p></article>'; }).join('') + '</div>';
+    return detailHead('Sheet 01 / Overview', t('overview.title'), esc(t('overview.body'))) + '<div class="ov-grid"><div class="ov-stack">' + EN.overview.cards.map(function(card,i){ const viC = viOv[i]||{}; return '<article class="card sketch ' + (i===1?'b2':'b3') + '" style="--bar:' + BARS[i%BARS.length] + '"><span class="from-notes">' + esc(c('fromNotes')) + '</span><h3>' + esc(pick(card.title, viC.title)) + '</h3><p>' + esc(pick(card.body, viC.body)) + '</p></article>'; }).join('') + '</div><figure class="plate sketch b2 taped poster-plate" style="margin:0">' + respImg('assets/colorful/media-generation-poster-rain-v2-0-4e2ebe87-198e-4cec-8f8e-ffae73497423.webp', '', 'Colorful watercolor poster, no text: a couple sharing one clear umbrella in the rain, the interpreter nearby, N Seoul Tower in the distance', [400,800,1120], '(max-width: 700px) 92vw, 460px', 'width="1120" height="2240" loading="lazy" decoding="async"') + '<figcaption><span class="fig">Fig. 02 — Rain poster</span><span class="spec">' + esc(c('posterSpec')) + '</span></figcaption></figure></div>';
   }
   if (kind==='movement') {
     const m = MOVEMENT_BY_ID.get(id); if (!m) return listPage('episodes');
     const v = (VI && VI.movement && VI.movement.types && VI.movement.types[m._idx]) || {};
     const related = MOVEMENT_SCENES.get(id) || [];
-    return detailHead(u('movementDetailTitle'), pick(m.title, v.title), '') + '<dl class="dl">' + kv(u('whatLabel'), esc(pick(m.what, v.what))) + kv(c('why'), esc(pick(m.why, v.why))) + kv(c('example'), esc(pick(m.example, v.example))) + '</dl>' + (related.length ? '<div class="detail-sec"><h2>' + esc(u('scenesCount')) + ' — ' + esc(id) + '</h2><div class="scene-grid">' + related.map(sceneCard).join('') + '</div></div>' : '');
+    return detailHead(u('movementDetailTitle'), pick(m.title, v.title), '') + '<div class="ov-grid"><dl class="dl">' + kv(u('whatLabel'), esc(pick(m.what, v.what))) + kv(c('why'), esc(pick(m.why, v.why))) + kv(c('example'), esc(pick(m.example, v.example))) + '</dl><figure class="plate sketch b2 taped" style="margin:0">' + respImg('assets/illustrations/dolly-vs-zoom-v2.webp', '', 'Colorful watercolor two-panel comparison: camera on dolly rails vs. fixed tripod zoom', [480,960,1536], '(max-width: 900px) 92vw, 560px', 'width="1536" height="1024" loading="lazy" decoding="async"') + '<figcaption><span class="fig">Dolly vs. Zoom — Camera Mechanics</span></figcaption></figure></div>' + (related.length ? '<div class="detail-sec"><h2>' + esc(u('scenesCount')) + ' — ' + esc(id) + '</h2><div class="scene-grid">' + related.map(sceneCard).join('') + '</div></div>' : '');
   }
   if (kind==='shots') {
     const idx = EN.shots.items.findIndex(function(s){ return s.id===id; });
@@ -1477,11 +1482,11 @@ function simplePage(kind, id){
   }
   if (kind==='glossary') {
     const viGloss = (VI && VI.glossary && VI.glossary.terms) || [];
-    return detailHead('Sheet 09 / Glossary', t('glossary.title'), esc(t('glossary.intro'))) + '<div class="ov-stack">' + EN.glossary.terms.map(function(term,i){ const viT = viGloss[i]||{}; return '<article class="card sketch ' + (i%2?'b2':'b3') + '" style="--bar:' + BARS[i%BARS.length] + '"><h3>' + esc(term.en) + '</h3><dl class="dl">' + kv(c('thContext'), esc(pick(term.context, viT.context))) + kv(c('thRisk'), esc(pick(term.risk, viT.risk))) + kv(c('thDecision'), '<span class="badge" style="background:' + SOFTS[i%SOFTS.length] + '">' + esc((viT && viT.viDecision) || term.viDecision) + '</span>') + '</dl></article>'; }).join('') + '</div>';
+    return detailHead('Sheet 09 / Glossary', t('glossary.title'), esc(t('glossary.intro'))) + '<div class="ov-grid"><div class="ov-stack">' + EN.glossary.terms.map(function(term,i){ const viT = viGloss[i]||{}; return '<article class="card sketch ' + (i%2?'b2':'b3') + '" style="--bar:' + BARS[i%BARS.length] + '"><h3>' + esc(term.en) + '</h3><dl class="dl">' + kv(c('thContext'), esc(pick(term.context, viT.context))) + kv(c('thRisk'), esc(pick(term.risk, viT.risk))) + kv(c('thDecision'), '<span class="badge" style="background:' + SOFTS[i%SOFTS.length] + '">' + esc((viT && viT.viDecision) || term.viDecision) + '</span>') + '</dl></article>'; }).join('') + '</div><figure class="plate sketch b2 taped" style="margin:0"><img src="assets/illustrations/lost-in-translation-v2.webp" alt="Colorful watercolor illustration: two characters separated by a torn ribbon of paper, speech bubbles on one side and an empty bubble on the other" width="1536" height="1024" loading="lazy" decoding="async"><figcaption><span class="fig">Lost in Translation — VietRisk Glossary</span></figcaption></figure></div>';
   }
   if (kind==='notes') {
     const viNotes = (VI && VI.notes && VI.notes.items) || [];
-    return detailHead('Sheet 10 / Notes', t('notes.title'), esc(t('notes.intro'))) + '<ol class="notes-list sketch b3">' + EN.notes.items.map(function(n,i){ return '<li>' + esc(pick(n, viNotes[i])) + '</li>'; }).join('') + '</ol>' + DATA.episodes.map(function(e){ const viEp = VI_EP.get(e.id) || {}; return '<div class="detail-sec"><h2>' + esc(u('episodeHeading')) + ' ' + e.n + ' — ' + esc(u('notesBeats')) + ' (' + e.notes_beats.length + ')</h2><ul class="notes-beats">' + e.notes_beats.map(function(b, bi){ return '<li>' + md(String(pick(b, (viEp.notes_beats||[])[bi])).replace(/^-\s*/,'')) + '</li>'; }).join('') + '</ul><p style="margin-top:8px"><a class="btn sm" href="#/episodes/' + esc(e.id) + '">' + esc(u('episodeDetail')) + ' →</a></p></div>'; }).join('');
+    return detailHead('Sheet 10 / Notes', t('notes.title'), esc(t('notes.intro'))) + '<div class="notes-grid"><ol class="notes-list sketch b3">' + EN.notes.items.map(function(n,i){ return '<li>' + esc(pick(n, viNotes[i])) + '</li>'; }).join('') + '</ol><figure class="plate sketch b2 taped" style="margin:0"><img src="assets/illustrations/hero-interpreter-v2.webp" alt="Colorful watercolor illustration: an interpreter with headphones and notebook standing between a Korean couple with a dolly camera in front" width="1536" height="1024" loading="lazy" decoding="async"><figcaption><span class="fig">Interpreter &amp; Camera — Field Notes</span></figcaption></figure></div>' + DATA.episodes.map(function(e){ const viEp = VI_EP.get(e.id) || {}; return '<div class="detail-sec"><h2>' + esc(u('episodeHeading')) + ' ' + e.n + ' — ' + esc(u('notesBeats')) + ' (' + e.notes_beats.length + ')</h2><ul class="notes-beats">' + e.notes_beats.map(function(b, bi){ return '<li>' + md(String(pick(b, (viEp.notes_beats||[])[bi])).replace(/^-\s*/,'')) + '</li>'; }).join('') + '</ul><p style="margin-top:8px"><a class="btn sm" href="#/episodes/' + esc(e.id) + '">' + esc(u('episodeDetail')) + ' →</a></p></div>'; }).join('');
   }
   if (kind==='files') {
     return detailHead('Sheet 11 / Files', c('filesTitle'), esc(c('filesIntro'))) + '<div class="filegrid">' + REPO_FILES.map(function(f,i){ return '<div class="filecard sketch ' + (i%2?'b2':'b3') + '" style="--bar:' + BARS[i%BARS.length] + '"><code>' + esc(f[0]) + '</code><h3>' + esc(f[1]) + '</h3><a class="btn" href="' + esc(f[0]) + '" download>Download</a></div>'; }).join('') + '</div>';
