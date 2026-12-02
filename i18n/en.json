@@ -10,7 +10,7 @@
     "text": "Single-file study. English first. Vietnamese in i18n/vi.json."
   },
   "glossary": {
-    "intro": "Terms where a direct Vietnamese translation risks losing meaning. See prompts.md for the decision rules. A term is VietRisk when any of these apply: it is a Korean honorific or job title, a translation or interpreting term, an idiom, or a word whose Vietnamese equivalent changes the tone.",
+    "intro": "Terms where a direct Vietnamese translation risks losing meaning. See prompts.md for the decision rules. A term is flagged when any of these apply: it is a Korean honorific or job title, a translation or interpreting term, an idiom, or a word whose Vietnamese equivalent changes the tone.",
     "terms": [
       {
         "context": "A person translating speech live, as opposed to a translator working with text.",
@@ -55,7 +55,7 @@
         "viDecision": "PENDING"
       }
     ],
-    "title": "Glossary and VietRisk terms"
+    "title": "Glossary and Vietnamese terms"
   },
   "hero": {
     "kicker": "Film Craft Lab — Camera Movement Case Study",
@@ -3181,7 +3181,7 @@
       {
         "id": "dolly-vs-zoom",
         "title": "Dolly Vs Zoom",
-        "caption": "FE-053 Contemporary Literati Ink Cartoon. Dolly vs zoom diagram, Movement section, VietRisk glossary.",
+        "caption": "FE-053 Contemporary Literati Ink Cartoon. Dolly vs zoom diagram, Movement section, Vietnamese glossary.",
         "file": "assets/illustrations/media-generation-dolly-vs-zoom-0-11f4352d-8703-4969-9cb7-59185ec396c7.webp",
         "group": "illustrations"
       },

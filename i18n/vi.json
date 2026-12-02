@@ -10,7 +10,7 @@
     "text": "Tài liệu học tập một tệp. Tiếng Anh trước. Tiếng Việt nằm trong i18n/vi.json."
   },
   "glossary": {
-    "intro": "Các thuật ngữ dễ mất nghĩa nếu dịch thẳng sang tiếng Việt. Xem prompts.md để biết quy tắc chọn từ. Một thuật ngữ thuộc nhóm VietRisk khi rơi vào các trường hợp sau: kính ngữ hoặc chức danh tiếng Hàn, thuật ngữ biên phiên dịch, thành ngữ, hoặc từ có bản dịch tiếng Việt làm đổi sắc thái.",
+    "intro": "Các thuật ngữ dễ mất nghĩa nếu dịch thẳng sang Tiếng Việt. Xem prompts.md để biết quy tắc chọn từ. Một thuật ngữ cần lưu ý đặc biệt khi rơi vào các trường hợp sau: kính ngữ hoặc chức danh tiếng Hàn, thuật ngữ biên phiên dịch, thành ngữ, hoặc từ có bản dịch Tiếng Việt làm đổi sắc thái.",
     "terms": [
       {
         "context": "Người dịch lời nói trực tiếp, khác với người dịch văn bản viết.",
@@ -55,7 +55,7 @@
         "viDecision": "đẩy máy (dolly) vs. thu phóng (zoom). Phân biệt rõ chuyển động vật lý của máy quay với việc đổi tiêu cự ống kính."
       }
     ],
-    "title": "Bảng thuật ngữ và từ VietRisk"
+    "title": "Bảng thuật ngữ Tiếng Việt"
   },
   "hero": {
     "kicker": "Film Craft Lab: Nghiên cứu chuyển động máy quay",
@@ -3181,7 +3181,7 @@
       {
         "id": "dolly-vs-zoom",
         "title": "Đẩy máy (dolly) vs. Thu phóng (zoom)",
-        "caption": "Phong cách FE-053 Contemporary Literati Ink Cartoon. Sơ đồ đẩy máy và thu phóng cho mục Chuyển động và bảng thuật ngữ VietRisk.",
+        "caption": "Phong cách FE-053 Contemporary Literati Ink Cartoon. Sơ đồ đẩy máy và thu phóng cho mục Chuyển động và bảng thuật ngữ Tiếng Việt.",
         "file": "assets/illustrations/media-generation-dolly-vs-zoom-0-11f4352d-8703-4969-9cb7-59185ec396c7.webp",
         "group": "illustrations"
       },
